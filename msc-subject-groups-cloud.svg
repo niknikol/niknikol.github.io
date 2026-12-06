@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="516" viewBox="0 0 960 516" role="img" aria-labelledby="cloud-title cloud-desc">
   <title id="cloud-title">MSC 2020 subject groups</title>
-  <desc id="cloud-desc">Weighted frequencies for 20 MSC subject groups, with primary codes counting twice. The largest are 34M at 32 and 34E at 8, followed by 14H at 5 and 40G at 4.</desc>
+  <desc id="cloud-desc">23 MSC subject groups, sized by weighted frequency. Primary codes count twice.</desc>
   <defs>
     <linearGradient id="card-blue" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#192B61"/>
@@ -13,25 +13,28 @@
   <text x="46" y="55" fill="#C8D8F2" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RESEARCH AREAS</text>
   <text x="915" y="55" fill="#B5C7E9" font-family="Arial,Helvetica,sans-serif" text-anchor="end" font-size="12" letter-spacing="1.4">MSC subject groups</text>
   <g font-family="Arial,Helvetica,sans-serif" font-weight="650" text-anchor="middle">
-    <text x="287" y="169" fill="#F8FAFF" font-size="95" font-weight="750"><title>34M: ODEs in the complex domain — weighted 32</title>34M</text>
-    <text x="737" y="169" fill="#E5ECFA" font-size="65" font-weight="750"><title>34E: Asymptotic theory of ODEs — weighted 8</title>34E</text>
-    <text x="182" y="254" fill="#C9DBF8" font-size="46">40G</text>
-    <text x="471" y="254" fill="#D7E2F5" font-size="42">34A</text>
-    <text x="769" y="254" fill="#B5C8EF" font-size="42">30F</text>
-    <text x="139" y="328" fill="#B8CBEA" font-size="39">14D</text>
-    <text x="365" y="328" fill="#C9DBF8" font-size="50">14H</text>
-    <text x="584" y="328" fill="#A6BDE9" font-size="39">32G</text>
-    <text x="802" y="328" fill="#B8CBEA" font-size="35">32S</text>
-    <text x="143" y="402" fill="#A6BDE9" font-size="31">01A</text>
-    <text x="341" y="402" fill="#B8CBEA" font-size="31">53C</text>
-    <text x="545" y="402" fill="#91A9D6" font-size="31">58C</text>
-    <text x="770" y="402" fill="#A6BDE9" font-size="29">14M</text>
-    <text x="84" y="469" fill="#91A9D6" font-size="25">32A</text>
-    <text x="216" y="469" fill="#A6BDE9" font-size="25">32C</text>
-    <text x="348" y="469" fill="#B5C8EF" font-size="25">32L</text>
-    <text x="480" y="469" fill="#A6BDE9" font-size="25">32M</text>
-    <text x="612" y="469" fill="#A6BDE9" font-size="25">35C</text>
-    <text x="744" y="469" fill="#91A9D6" font-size="25">35Q</text>
-    <text x="876" y="469" fill="#B5C8EF" font-size="25">57K</text>
+    <text x="312.0" y="175" fill="#F8FAFF" font-size="94"><title>34M — Ordinary differential equations in the complex domain (weighted 32)</title>34M</text>
+    <text x="681.5" y="175" fill="#F8FAFF" font-size="65"><title>34E — Asymptotic theory for ordinary differential equations (weighted 8)</title>34E</text>
+    <text x="218.0" y="251" fill="#DFE9FF" font-size="47"><title>40G — Special methods of summability (weighted 4)</title>40G</text>
+    <text x="484.0" y="251" fill="#F8FAFF" font-size="52"><title>14H — Curves in algebraic geometry (weighted 5)</title>14H</text>
+    <text x="746.0" y="251" fill="#DFE9FF" font-size="47"><title>30F — Riemann surfaces (weighted 4)</title>30F</text>
+    <text x="170.0" y="317" fill="#DFE9FF" font-size="39"><title>14D — Families, fibrations in algebraic geometry (weighted 3)</title>14D</text>
+    <text x="376.0" y="317" fill="#DFE9FF" font-size="39"><title>34A — General theory for ordinary differential equations (weighted 3)</title>34A</text>
+    <text x="582.0" y="317" fill="#DFE9FF" font-size="39"><title>53C — Global differential geometry (weighted 3)</title>53C</text>
+    <text x="789.0" y="317" fill="#DFE9FF" font-size="39"><title>32G — Deformations of analytic structures (weighted 3)</title>32G</text>
+    <text x="173.5" y="377" fill="#C3D6FF" font-size="34"><title>01A — History of mathematics and mathematicians (weighted 2)</title>01A</text>
+    <text x="378.5" y="377" fill="#C3D6FF" font-size="34"><title>58H — Pseudogroups, differentiable groupoids and general structures on manifolds (weighted 2)</title>58H</text>
+    <text x="582.5" y="377" fill="#C3D6FF" font-size="34"><title>32S — Complex singularities (weighted 2)</title>32S</text>
+    <text x="786.5" y="377" fill="#C3D6FF" font-size="34"><title>58C — Calculus on manifolds; nonlinear operators (weighted 2)</title>58C</text>
+    <text x="144.2" y="431" fill="#C3D6FF" font-size="28"><title>14M — Special varieties (weighted 1)</title>14M</text>
+    <text x="314.3" y="431" fill="#C3D6FF" font-size="28"><title>30B — Series expansions of functions of one complex variable (weighted 1)</title>30B</text>
+    <text x="483.0" y="431" fill="#C3D6FF" font-size="28"><title>32A — Holomorphic functions of several complex variables (weighted 1)</title>32A</text>
+    <text x="651.7" y="431" fill="#C3D6FF" font-size="28"><title>32C — Analytic spaces (weighted 1)</title>32C</text>
+    <text x="818.8" y="431" fill="#C3D6FF" font-size="28"><title>32L — Holomorphic fiber spaces (weighted 1)</title>32L</text>
+    <text x="143.3" y="482" fill="#C3D6FF" font-size="28"><title>32M — Complex spaces with a group of automorphisms (weighted 1)</title>32M</text>
+    <text x="312.7" y="482" fill="#C3D6FF" font-size="28"><title>35C — Representations of solutions to partial differential equations (weighted 1)</title>35C</text>
+    <text x="481.5" y="482" fill="#C3D6FF" font-size="28"><title>35Q — Partial differential equations of mathematical physics and other areas of application (weighted 1)</title>35Q</text>
+    <text x="650.3" y="482" fill="#C3D6FF" font-size="28"><title>44A — Integral transforms, operational calculus (weighted 1)</title>44A</text>
+    <text x="818.2" y="482" fill="#C3D6FF" font-size="28"><title>57K — Low-dimensional topology in specific dimensions (weighted 1)</title>57K</text>
   </g>
 </svg>

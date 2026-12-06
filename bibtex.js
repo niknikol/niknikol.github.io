@@ -1,6 +1,11 @@
 // Citations follow the published journal version when one is available.
 // Keys are tied to the publication disclosure IDs, not to their page order.
 const bibliography = {
+  'pub-geometric-convolution': {
+    kind: 'misc', key: 'Nikolaev2026GeometricConvolution',
+    author: 'Nikolaev, Nikita', title: 'Geometric Convolution Product',
+    year: '2026', note: 'Preprint', url: 'https://arxiv.org/a/nikolaev_n_1.html'
+  },
   'pub-2610-38972': {
     kind: 'misc', key: 'Nikolaev2026SpectralStructures',
     author: 'Nikolaev, Nikita', title: 'Spectral Structures on Vector Bundles',

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="765" viewBox="0 0 960 765" role="img" aria-labelledby="cloud-title cloud-desc">
   <title id="cloud-title">MSC 2020 subject codes</title>
-  <desc id="cloud-desc">The 38 MSC codes appearing in the works, sized by the weighted number of assignments, where a primary code counts twice. 34M60 has weight 12, 34M40 weight 7, 34E20 weight 4, and 40G10 weight 4.</desc>
+  <desc id="cloud-desc">43 MSC codes, sized by weighted frequency. Primary codes count twice.</desc>
   <defs>
     <linearGradient id="card-blue" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#192B61"/>
@@ -13,43 +13,48 @@
   <text x="46" y="55" fill="#C8D8F2" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RESEARCH AREAS</text>
   <text x="915" y="55" fill="#B5C7E9" font-family="Arial,Helvetica,sans-serif" text-anchor="end" font-size="12" letter-spacing="1.4">MSC subject codes</text>
   <g font-family="Arial,Helvetica,sans-serif" font-weight="650" text-anchor="middle">
-    <text x="254" y="167" fill="#F8FAFF" font-size="91" font-weight="750">34M60</text>
-    <text x="714" y="167" fill="#E5ECFA" font-size="77" font-weight="750">34M40</text>
-    <text x="190" y="247" fill="#D7E2F5" font-size="53">34E20</text>
-    <text x="500" y="247" fill="#C9DBF8" font-size="53">40G10</text>
-    <text x="786" y="247" fill="#B8CBEA" font-size="45">34E10</text>
-    <text x="176" y="326" fill="#C9DBF8" font-size="40">34M30</text>
-    <text x="485" y="326" fill="#B5C8EF" font-size="40">34M03</text>
-    <text x="758" y="326" fill="#A6BDE9" font-size="40">34M04</text>
-    <text x="125" y="402" fill="#B5C8EF" font-size="38">34M25</text>
-    <text x="361" y="402" fill="#C9DBF8" font-size="38">34M35</text>
-    <text x="601" y="402" fill="#B5C8EF" font-size="38">34M55</text>
-    <text x="830" y="402" fill="#A6BDE9" font-size="35">01A80</text>
-    <text x="108" y="474" fill="#B8CBEA" font-size="34">30F60</text>
-    <text x="297" y="474" fill="#A6BDE9" font-size="34">34A26</text>
-    <text x="485" y="474" fill="#B5C8EF" font-size="34">53C05</text>
-    <text x="671" y="474" fill="#B8CBEA" font-size="34">58C15</text>
-    <text x="853" y="474" fill="#91A9D6" font-size="29">14D20</text>
-    <text x="99" y="544" fill="#A6BDE9" font-size="34">14D23</text>
-    <text x="255" y="544" fill="#91A9D6" font-size="28">14H10</text>
-    <text x="411" y="544" fill="#A6BDE9" font-size="34">14H30</text>
-    <text x="568" y="544" fill="#B5C8EF" font-size="28">14M35</text>
-    <text x="727" y="544" fill="#91A9D6" font-size="28">30F20</text>
-    <text x="867" y="544" fill="#A6BDE9" font-size="27">32A05</text>
-    <text x="105" y="607" fill="#91A9D6" font-size="25">32G15</text>
-    <text x="255" y="607" fill="#A6BDE9" font-size="25">32G34</text>
-    <text x="405" y="607" fill="#B5C8EF" font-size="25">32M25</text>
-    <text x="555" y="607" fill="#91A9D6" font-size="25">32S40</text>
-    <text x="705" y="607" fill="#A6BDE9" font-size="25">32S65</text>
-    <text x="855" y="607" fill="#B5C8EF" font-size="25">34A34</text>
-    <text x="144" y="666" fill="#91A9D6" font-size="25">34E15</text>
-    <text x="317" y="666" fill="#A6BDE9" font-size="25">34M56</text>
-    <text x="494" y="666" fill="#B5C8EF" font-size="25">35C10</text>
-    <text x="665" y="666" fill="#91A9D6" font-size="25">35Q15</text>
-    <text x="834" y="666" fill="#A6BDE9" font-size="25">57K20</text>
-    <text x="170" y="735" fill="#C9DBF8" font-size="34">14H60</text>
-    <text x="381" y="735" fill="#91A9D6" font-size="25">32C25</text>
-    <text x="565" y="735" fill="#B5C8EF" font-size="25">32G13</text>
-    <text x="748" y="735" fill="#A6BDE9" font-size="25">32L05</text>
+    <text x="289.7" y="180" fill="#F8FAFF" font-size="91"><title>34M60 — Singular perturbation problems for ordinary differential equations in the complex domain (complex WKB, turning points, steepest descent) (weighted 12)</title>34M60</text>
+    <text x="694.8" y="180" fill="#F8FAFF" font-size="76"><title>34M40 — Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain (weighted 7)</title>34M40</text>
+    <text x="202.2" y="264" fill="#F8FAFF" font-size="58"><title>34E20 — Singular perturbations, turning point theory, WKB methods for ordinary differential equations (weighted 4)</title>34E20</text>
+    <text x="491.0" y="264" fill="#F8FAFF" font-size="58"><title>40G10 — Abel, Borel, and power series methods (weighted 4)</title>40G10</text>
+    <text x="768.8" y="264" fill="#F8FAFF" font-size="50"><title>34E10 — Perturbations, asymptotics of solutions to ordinary differential equations (weighted 3)</title>34E10</text>
+    <text x="122.0" y="335" fill="#DFE9FF" font-size="39"><title>01A80 — Sociology (and profession) of mathematics (weighted 2)</title>01A80</text>
+    <text x="302.0" y="335" fill="#DFE9FF" font-size="39"><title>14D23 — Stacks and moduli problems (weighted 2)</title>14D23</text>
+    <text x="482.0" y="335" fill="#DFE9FF" font-size="39"><title>14H30 — Coverings of curves, fundamental group (weighted 2)</title>14H30</text>
+    <text x="662.0" y="335" fill="#DFE9FF" font-size="39"><title>14H60 — Vector bundles on curves and their moduli (weighted 2)</title>14H60</text>
+    <text x="840.0" y="335" fill="#DFE9FF" font-size="39"><title>30F60 — Teichmüller theory for Riemann surfaces (weighted 2)</title>30F60</text>
+    <text x="118.7" y="396" fill="#DFE9FF" font-size="39"><title>34A26 — Geometric methods in ordinary differential equations (weighted 2)</title>34A26</text>
+    <text x="297.3" y="396" fill="#DFE9FF" font-size="39"><title>34M03 — Linear ordinary differential equations and systems in the complex domain (weighted 2)</title>34M03</text>
+    <text x="478.0" y="396" fill="#DFE9FF" font-size="39"><title>34M04 — Nonlinear ordinary differential equations and systems in the complex domain (weighted 2)</title>34M04</text>
+    <text x="658.7" y="396" fill="#DFE9FF" font-size="39"><title>34M25 — Formal solutions and transform techniques for ordinary differential equations in the complex domain (weighted 2)</title>34M25</text>
+    <text x="839.3" y="396" fill="#DFE9FF" font-size="39"><title>34M30 — Asymptotics and summation methods for ordinary differential equations in the complex domain (weighted 2)</title>34M30</text>
+    <text x="122.0" y="457" fill="#DFE9FF" font-size="39"><title>34M35 — Singularities, monodromy, and local behavior of solutions to ordinary differential equations in the complex domain, normal forms (weighted 2)</title>34M35</text>
+    <text x="304.0" y="457" fill="#DFE9FF" font-size="39"><title>34M55 — Painlevé and other special ordinary differential equations in the complex domain; classification, hierarchies (weighted 2)</title>34M55</text>
+    <text x="484.0" y="457" fill="#DFE9FF" font-size="39"><title>53C05 — Connections (general theory) (weighted 2)</title>53C05</text>
+    <text x="662.0" y="457" fill="#DFE9FF" font-size="39"><title>58C15 — Implicit function theorems; global Newton methods on manifolds (weighted 2)</title>58C15</text>
+    <text x="840.0" y="457" fill="#DFE9FF" font-size="39"><title>58H05 — Pseudogroups and differentiable groupoids (weighted 2)</title>58H05</text>
+    <text x="103.5" y="520" fill="#C3D6FF" font-size="32"><title>14D20 — Algebraic moduli problems, moduli of vector bundles (weighted 1)</title>14D20</text>
+    <text x="254.5" y="520" fill="#C3D6FF" font-size="32"><title>14H10 — Families, moduli of curves (algebraic) (weighted 1)</title>14H10</text>
+    <text x="407.5" y="520" fill="#C3D6FF" font-size="32"><title>14M35 — Character varieties (weighted 1)</title>14M35</text>
+    <text x="560.5" y="520" fill="#C3D6FF" font-size="32"><title>30B40 — Analytic continuation of functions of one complex variable (weighted 1)</title>30B40</text>
+    <text x="710.0" y="520" fill="#C3D6FF" font-size="32"><title>30F20 — Classification theory of Riemann surfaces (weighted 1)</title>30F20</text>
+    <text x="858.0" y="520" fill="#C3D6FF" font-size="32"><title>30F25 — Ideal boundary theory for Riemann surfaces (weighted 1)</title>30F25</text>
+    <text x="102.8" y="582" fill="#C3D6FF" font-size="32"><title>32A05 — Power series, series of functions of several complex variables (weighted 1)</title>32A05</text>
+    <text x="253.1" y="582" fill="#C3D6FF" font-size="32"><title>32C25 — Analytic subsets and submanifolds (weighted 1)</title>32C25</text>
+    <text x="404.4" y="582" fill="#C3D6FF" font-size="32"><title>32G13 — Complex-analytic moduli problems (weighted 1)</title>32G13</text>
+    <text x="556.6" y="582" fill="#C3D6FF" font-size="32"><title>32G15 — Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables) (weighted 1)</title>32G15</text>
+    <text x="708.9" y="582" fill="#C3D6FF" font-size="32"><title>32G34 — Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation) (weighted 1)</title>32G34</text>
+    <text x="858.7" y="582" fill="#C3D6FF" font-size="32"><title>32L05 — Holomorphic bundles and generalizations (weighted 1)</title>32L05</text>
+    <text x="104.9" y="644" fill="#C3D6FF" font-size="32"><title>32M25 — Complex vector fields, holomorphic foliations, ℂ-actions (weighted 1)</title>32M25</text>
+    <text x="256.4" y="644" fill="#C3D6FF" font-size="32"><title>32S40 — Monodromy; relations with differential equations and D-modules (complex-analytic aspects) (weighted 1)</title>32S40</text>
+    <text x="404.8" y="644" fill="#C3D6FF" font-size="32"><title>32S65 — Singularities of holomorphic vector fields and foliations (weighted 1)</title>32S65</text>
+    <text x="554.2" y="644" fill="#C3D6FF" font-size="32"><title>34A34 — Nonlinear ordinary differential equations and systems (weighted 1)</title>34A34</text>
+    <text x="703.6" y="644" fill="#C3D6FF" font-size="32"><title>34E15 — Singular perturbations for ordinary differential equations (weighted 1)</title>34E15</text>
+    <text x="855.1" y="644" fill="#C3D6FF" font-size="32"><title>34M56 — Isomonodromic deformations for ordinary differential equations in the complex domain (weighted 1)</title>34M56</text>
+    <text x="128.0" y="709" fill="#C3D6FF" font-size="32"><title>35C10 — Series solutions to PDEs (weighted 1)</title>35C10</text>
+    <text x="304.5" y="709" fill="#C3D6FF" font-size="32"><title>35Q15 — Riemann-Hilbert problems in context of PDEs (weighted 1)</title>35Q15</text>
+    <text x="481.0" y="709" fill="#C3D6FF" font-size="32"><title>44A35 — Convolution as an integral transform (weighted 1)</title>44A35</text>
+    <text x="656.5" y="709" fill="#C3D6FF" font-size="32"><title>53C12 — Foliations (differential geometric aspects) (weighted 1)</title>53C12</text>
+    <text x="832.0" y="709" fill="#C3D6FF" font-size="32"><title>57K20 — 2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.) (weighted 1)</title>57K20</text>
   </g>
 </svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="658" viewBox="0 0 960 658" role="img" aria-labelledby="cloud-title cloud-desc">
+  <title id="cloud-title">Research keywords</title>
+  <desc id="cloud-desc">Selected keywords from the publication index, including all ten keywords of Geometric Convolution Product.</desc>
+  <defs>
+    <linearGradient id="card-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192B61"/>
+      <stop offset="55%" stop-color="#152858"/>
+      <stop offset="100%" stop-color="#11214D"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="958.5" height="656.5" fill="url(#card-blue)" stroke="#8496B9" stroke-width="1.5"/>
+  <path d="M44 83H916" stroke="#526DA2" stroke-width="1" opacity=".9"/>
+  <text x="46" y="55" fill="#C8D8F2" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RESEARCH AREAS</text>
+  <text x="915" y="55" fill="#B5C7E9" font-family="Arial,Helvetica,sans-serif" text-anchor="end" font-size="12" letter-spacing="1.4">Keywords</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="650" text-anchor="middle">
+    <text x="152.2" y="143" fill="#C3D6FF" font-size="27">spectral curves</text>
+    <text x="514.5" y="143" fill="#C3D6FF" font-size="32">holomorphic Lie groupoids</text>
+    <text x="842.2" y="143" fill="#AAC3F2" font-size="23">monodromy</text>
+    <text x="210.2" y="203" fill="#C3D6FF" font-size="34">analytic continuation</text>
+    <text x="575.5" y="203" fill="#DFE9FF" font-size="36">Riemann surfaces</text>
+    <text x="845.2" y="203" fill="#AAC3F2" font-size="22">Higgs bundles</text>
+    <text x="261.3" y="280" fill="#F8FAFF" font-size="67">exact WKB</text>
+    <text x="697.7" y="280" fill="#F8FAFF" font-size="65">resurgence</text>
+    <text x="112.5" y="342" fill="#C3D6FF" font-size="25">complex flows</text>
+    <text x="514.5" y="342" fill="#DFE9FF" font-size="39">geometric convolution product</text>
+    <text x="882.0" y="342" fill="#AAC3F2" font-size="21">holonomy</text>
+    <text x="133.2" y="394" fill="#AAC3F2" font-size="23">period integrals</text>
+    <text x="415.5" y="394" fill="#C3D6FF" font-size="26">fibrewise first homology</text>
+    <text x="762.2" y="394" fill="#AAC3F2" font-size="24">endless Riemann surfaces</text>
+    <text x="261.7" y="461" fill="#DFE9FF" font-size="48">Borel resummation</text>
+    <text x="720.3" y="461" fill="#C3D6FF" font-size="33">exact perturbation theory</text>
+    <text x="209.0" y="516" fill="#C3D6FF" font-size="26">convolution of singularities</text>
+    <text x="570.5" y="516" fill="#C3D6FF" font-size="31">Stokes phenomenon</text>
+    <text x="841.5" y="516" fill="#AAC3F2" font-size="24">local systems</text>
+    <text x="143.2" y="570" fill="#AAC3F2" font-size="23">Gevrey asymptotics</text>
+    <text x="513.5" y="570" fill="#C3D6FF" font-size="34">singular perturbation theory</text>
+    <text x="850.2" y="570" fill="#AAC3F2" font-size="23">abelianisation</text>
+    <text x="157.5" y="619" fill="#AAC3F2" font-size="24">spectral structures</text>
+    <text x="474.0" y="619" fill="#C3D6FF" font-size="25">convolution central charge</text>
+    <text x="796.5" y="619" fill="#C3D6FF" font-size="25">Painlevé equations</text>
+  </g>
+</svg>
