@@ -101,3 +101,13 @@
 .g-page p a:not(.g-action){color:#173b84;text-decoration-color:#7c92bb;text-underline-offset:3px;}
 .g-page p a:not(.g-action):hover{color:#0a2258;}
 .g-trace-lines{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;}
+
+/* Expand historical relatives, connections and heritage without disrupting the card grids. */
+.g-entry-more{margin:1rem 0 1.35rem;}
+.g-entry-more>summary{display:list-item;width:fit-content;cursor:pointer;list-style-position:inside;border:1px solid #aab6c9;border-radius:5px;padding:.5rem .8rem;color:#173b84;font-size:.85rem;font-weight:600;background:#fff;}
+.g-entry-more>summary:hover,.g-entry-more>summary:focus-visible{background:#eaf0f9;border-color:#3156a2;}
+.g-entry-more>summary .g-show-less,.g-entry-more[open]>summary .g-show-more{display:none;}
+.g-entry-more[open]>summary .g-show-less{display:inline;}
+.g-entry-more[open]>summary{margin-bottom:1rem;}
+.g-essays .g-equation{clear:both;font-size:.9rem;}
+.g-entry-more .g-essays .g-equation .katex-display{overflow-x:auto;overflow-y:hidden;}
