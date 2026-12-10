@@ -6714,6 +6714,31 @@
       "year": "by 1180",
       "event": "Philosophical activity in Bukhara, attested by al-Razi's response",
       "source": "https://www.academia.edu/32120121/Review_Ayman_Shihadeh_Doubts_on_Avicenna_Brill_2016_"
+    },
+    "Abu Abdallah al-Natili": {
+      "year": "late 10th c.",
+      "event": "Taught logic to the young Avicenna; exact year uncertain",
+      "source": "https://islam.museum/en/person/ibn-sina/"
+    },
+    "Anne du Bourg": {
+      "year": "c. 1547",
+      "event": "Professor of civil law, Orléans",
+      "source": "https://www.studylight.org/encyclopedias/eng/she/d/dubourg-anne.html"
+    },
+    "Fakhr al-Din al-Razi": {
+      "year": "c. 1186",
+      "event": "Scholarly debates documented in his Munāẓarāṭ",
+      "source": "https://plato.stanford.edu/archives/sum2024/entries/al-din-al-razi/"
+    },
+    "John Dawson": {
+      "year": "1756",
+      "event": "Documented teaching of prospective Cambridge students",
+      "source": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Dawson,_John"
+    },
+    "Shams al-Din al-Bukhari": {
+      "year": "c. 1295",
+      "event": "Astronomical instruction acknowledged by Gregory Chioniades",
+      "source": "https://ismi.mpiwg-berlin.mpg.de/index.php/biography/Shams_al-Din_al-Bukhari_BEA.htm"
     }
   },
   "academicDateSources": [
@@ -6762,7 +6787,12 @@
     "https://www.jewishencyclopedia.com/articles/10050-loans-jacob-ben-jehiel",
     "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/",
     "https://sefaria.jewishencyclopedia.com/articles/861-adrianus-matthaeus",
-    "https://www.academia.edu/32120121/Review_Ayman_Shihadeh_Doubts_on_Avicenna_Brill_2016_"
+    "https://www.academia.edu/32120121/Review_Ayman_Shihadeh_Doubts_on_Avicenna_Brill_2016_",
+    "https://islam.museum/en/person/ibn-sina/",
+    "https://www.studylight.org/encyclopedias/eng/she/d/dubourg-anne.html",
+    "https://plato.stanford.edu/archives/sum2024/entries/al-din-al-razi/",
+    "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Dawson,_John",
+    "https://ismi.mpiwg-berlin.mpg.de/index.php/biography/Shams_al-Din_al-Bukhari_BEA.htm"
   ],
   "institutions": [
     {
