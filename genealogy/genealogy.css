@@ -62,3 +62,22 @@
 
 /* Direct biography links retain the immediate-lineage card layout. */
 .g-lineage .g-lineage-card{box-sizing:border-box;color:inherit;text-decoration:none;background:white;border:1px solid #ccd4d0;border-radius:5px;transition:background .15s,border-color .15s;overflow-wrap:anywhere}.g-lineage .g-lineage-card:hover,.g-lineage .g-lineage-card:focus-visible{background:#e7efeb;border-color:#567c71;color:inherit;text-decoration:none}.g-lineage .g-lineage-card strong{color:#315f55}.g-lineage .g-lineage-card:focus-visible{outline:2px solid #567c71;outline-offset:2px}
+
+/* Full-length lineages: the same white, bordered, three-line tree nodes, with an extra affiliation line. */
+#graph-theory :is(#g-poset-invariants,#g-topology-invariants,#g-invariants,#g-path-invariants){box-sizing:border-box;width:100%;max-width:85ch;margin-inline:0;}
+#g-longest-paths{max-width:85ch;margin-inline:0;}
+.g-longest-grid{gap:1.4rem;align-items:start;}
+.g-longest-card>h4{text-align:center;}
+.g-longest-cards{list-style:none;padding:0;margin:.6rem auto;max-width:300px;}
+.g-longest-cards>li{position:relative;list-style:none;margin:0 0 26px;padding:0;}
+.g-longest-cards>li:not(:last-child)::after{content:"";position:absolute;left:50%;top:100%;height:20px;border-left:1.4px solid #71857e;}
+.g-longest-cards>li:not(:last-child)::before{content:"";position:absolute;left:calc(50% - 3.5px);top:calc(100% + 19px);border-top:6px solid #71857e;border-left:4px solid transparent;border-right:4px solid transparent;}
+.g-route-node{box-sizing:border-box;min-height:84px;width:100%;padding:8px;display:flex;align-items:center;gap:11px;border:1px solid #aab9b1;border-radius:6px;background:#fff;color:#243c33;font-family:Arial,sans-serif;}
+.g-route-node>img{width:45px;height:56px;object-fit:contain;border-radius:3px;background:#e1e9e4;flex:none;}
+.g-route-labels{display:flex;flex-direction:column;min-width:0;flex:1;gap:3px;line-height:1.3;text-align:left;}
+.g-route-labels:only-child{text-align:center;}
+.g-route-labels>a,.g-route-labels>span{font-weight:600;font-size:.8rem;color:#243c33;text-decoration:none;overflow-wrap:anywhere;}
+.g-route-labels>a:hover{text-decoration:underline;}
+.g-route-labels>small{font-size:.72rem;color:#52695f;overflow-wrap:anywhere;}
+.g-route-labels>.g-route-affiliation{font-size:.65rem;color:#52695f;}
+@media(max-width:640px){.g-longest-cards{max-width:320px;}}
