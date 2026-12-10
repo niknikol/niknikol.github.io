@@ -5767,6 +5767,61 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_Thomas_%C3%A0_Kempis%2C_RP-P-1937-1361.jpg?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Thomas_%C3%A0_Kempis%2C_RP-P-1937-1361.jpg",
       "credit": "Rijksmuseum; 17th-century posthumous engraving"
+    },
+    "Niccolò Leoniceno": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niccol%C3%B2_Leoniceno_portrait_(1521)_by_Dosso_Dossi._Civic_Art_Gallery_of_Como.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_Leoniceno_portrait_(1521)_by_Dosso_Dossi._Civic_Art_Gallery_of_Como.jpg",
+      "credit": "Dosso Dossi, 1521; Civic Art Gallery of Como; public domain"
+    },
+    "Lambert Daneau": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_Lambert_Daneau_Beroemde_hervormers_(serietitel)_Icones_virorum_nostra_patrumq._memoria_illustrium_(serietitel)%2C_RP-P-1907-3953.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Lambert_Daneau_Beroemde_hervormers_(serietitel)_Icones_virorum_nostra_patrumq._memoria_illustrium_(serietitel)%2C_RP-P-1907-3953.jpg",
+      "credit": "Rijksmuseum; CC0 historical engraving"
+    },
+    "Giovanni Battista Beccaria": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giambattista_Beccaria.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Giambattista_Beccaria.jpg",
+      "credit": "Historical portrait, published in 1844; posthumous"
+    },
+    "Franciscus de le Boë Sylvius": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_de_le_Bo%C3%A9_CIPB0955.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_le_Bo%C3%A9_CIPB0955.jpg",
+      "credit": "Historical portrait from institutional portrait collection; see file page for reuse details"
+    },
+    "Johann Grynaeus": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grynaeus.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Grynaeus.jpg",
+      "credit": "Siegmund Jacob Apin after Christoph Amberger; public-domain engraving"
+    },
+    "Jakob Thomasius": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Thomasius-2011-08-06.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacob_Thomasius-2011-08-06.jpg",
+      "credit": "Historical mezzotint; public domain"
+    },
+    "George of Trebizond": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_di_Trebisonda.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Giorgio_di_Trebisonda.jpg",
+      "credit": "Historical posthumous portrait, 17th century; CC0"
+    },
+    "Nicole Oresme": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oresme-Nicole.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Oresme-Nicole.jpg",
+      "credit": "Manuscript miniature, Bibliothèque nationale de France, fonds français 565, f. 1r; public domain"
+    },
+    "Robert Smith": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robertsmith1689-1768.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Robertsmith1689-1768.jpg",
+      "credit": "John Vanderbank, Trinity College Cambridge; public domain"
+    },
+    "Gilles de Roberval": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilles_personne_de_roberval.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Gilles_personne_de_roberval.jpg",
+      "credit": "Historical depiction; see file page for source and reuse details"
+    },
+    "Rudolph Snellius": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolph_Snellius.gif?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Rudolph_Snellius.gif",
+      "credit": "Jean-Jacques Boissard and Theodor de Bry, Bibliotheca chalcographica; public domain"
     }
   },
   "academicDates": {
@@ -6619,6 +6674,46 @@
       "year": "1476",
       "event": "Documented as a Greek teacher and manuscript copyist in Paris",
       "source": "https://www.academia.edu/52492830/Lenseignement_du_grec_%C3%A0_Paris_au_XVe_si%C3%A8cle"
+    },
+    "Abu Sahl al-Masihi": {
+      "year": "c. 1000",
+      "event": "Scholarly activity at the Khwarazmian court in Gurganj, early eleventh century",
+      "source": "https://www.iranicaonline.org/articles/isa-b-yahya-masihi-jorjani/"
+    },
+    "Gregory Palamas": {
+      "year": "by 1316",
+      "event": "Education in Constantinople before departure for Mount Athos",
+      "source": "https://www.cambridge.org/core/books/abs/history-of-the-athonite-commonwealth/st-gregory-palamas-12961359-champion-of-hesychasm-on-athos/956D81F3D4F680A1A97962E07D8D5236"
+    },
+    "Manuel Bryennios": {
+      "year": "c. 1300",
+      "event": "Scholarly activity in Constantinople",
+      "source": "https://iupress.istanbul.edu.tr/en/journal/cons/article/bizans-muzik-teorisyeni-manuel-bryennios"
+    },
+    "Ognibene Bonisoli da Lonigo": {
+      "year": "1423–33",
+      "event": "Studied with Vittorino da Feltre",
+      "source": "https://www.treccani.it/enciclopedia/ognibene-de-bonisoli/"
+    },
+    "Jacob ben Jehiel Loans": {
+      "year": "1492",
+      "event": "Began teaching Hebrew to Reuchlin in Linz",
+      "source": "https://www.jewishencyclopedia.com/articles/10050-loans-jacob-ben-jehiel"
+    },
+    "Sharaf al-Din al-Tusi": {
+      "year": "c. 1165",
+      "event": "Taught Euclid and Ptolemy in Damascus",
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/"
+    },
+    "Matthaeus Adrianus": {
+      "year": "1517",
+      "event": "Appointed professor at Collegium Trilingue, Leuven",
+      "source": "https://sefaria.jewishencyclopedia.com/articles/861-adrianus-matthaeus"
+    },
+    "Sharaf al-Din al-Masudi al-Marwazi": {
+      "year": "by 1180",
+      "event": "Philosophical activity in Bukhara, attested by al-Razi's response",
+      "source": "https://www.academia.edu/32120121/Review_Ayman_Shihadeh_Doubts_on_Avicenna_Brill_2016_"
     }
   },
   "academicDateSources": [
@@ -6659,7 +6754,15 @@
     "https://archivio.arcadelsanto.org/Tombe/roccabonella-pietro/",
     "https://www.treccani.it/enciclopedia/nicoletto-vernia/",
     "https://en.wikipedia.org/wiki/Valentin_Naboth",
-    "https://www.academia.edu/52492830/Lenseignement_du_grec_%C3%A0_Paris_au_XVe_si%C3%A8cle"
+    "https://www.academia.edu/52492830/Lenseignement_du_grec_%C3%A0_Paris_au_XVe_si%C3%A8cle",
+    "https://www.iranicaonline.org/articles/isa-b-yahya-masihi-jorjani/",
+    "https://www.cambridge.org/core/books/abs/history-of-the-athonite-commonwealth/st-gregory-palamas-12961359-champion-of-hesychasm-on-athos/956D81F3D4F680A1A97962E07D8D5236",
+    "https://iupress.istanbul.edu.tr/en/journal/cons/article/bizans-muzik-teorisyeni-manuel-bryennios",
+    "https://www.treccani.it/enciclopedia/ognibene-de-bonisoli/",
+    "https://www.jewishencyclopedia.com/articles/10050-loans-jacob-ben-jehiel",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/",
+    "https://sefaria.jewishencyclopedia.com/articles/861-adrianus-matthaeus",
+    "https://www.academia.edu/32120121/Review_Ayman_Shihadeh_Doubts_on_Avicenna_Brill_2016_"
   ],
   "institutions": [
     {
