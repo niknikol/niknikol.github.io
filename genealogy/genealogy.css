@@ -84,3 +84,14 @@
 
 .g-longest-cards>li.g-route-historical:not(:last-child)::after{border-left-style:dashed;}
 .g-route-labels>.g-route-unknown{font-style:italic;color:#7a8881;}
+
+/* Collapsible institution list and shared longest lineage. */
+.g-institution-more{margin:.7rem 0 1.2rem;}
+.g-institution-more>summary{cursor:pointer;width:fit-content;font-size:.83rem;font-weight:600;color:#315f55;padding:.45rem .7rem;border:1px solid #aab9b1;border-radius:5px;background:#fff;}
+.g-institution-more>summary:hover{background:#edf3ef;}
+.g-merged-lineage{max-width:620px;margin:1rem auto 0;}
+.g-lineage-heads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch;}
+.g-lineage-heads>.g-route-node{height:100%;}
+.g-lineage-join{display:block;width:100%;height:36px;margin:0 auto;}
+.g-merged-lineage>.g-longest-cards{margin-top:0;}
+@media(max-width:420px){.g-lineage-heads{gap:8px;}.g-lineage-heads .g-route-node{padding:6px;gap:5px;}.g-lineage-heads .g-route-labels>a,.g-lineage-heads .g-route-labels>span{font-size:.74rem;}}
