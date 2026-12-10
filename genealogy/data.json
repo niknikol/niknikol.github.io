@@ -1,0 +1,2790 @@
+{
+  "root": "Nikita Nikolaev",
+  "updated": "2026-12-10",
+  "note": "Provisional reconstruction from MGP-derived published charts and biographical sources; not a direct exhaustive traversal or independent verification of each edge.",
+  "vertices": [
+    "Abu Abdallah al-Natili",
+    "Abu Sahl al-Masihi",
+    "Adam Sedgwick",
+    "Adrien Turnèbe",
+    "Alexander Hegius",
+    "Andrew Russell Forsyth",
+    "Angelo Poliziano",
+    "Antonius Thysius",
+    "Arnold Senguerd",
+    "Arthur Cayley",
+    "Athir al-Din al-Abhari",
+    "Avicenna (Ibn Sina)",
+    "Bahmanyar ibn al-Marzuban",
+    "Balthasar Kaeuffelin",
+    "Bartholomäus Schwendendörffer",
+    "Basilios Bessarion",
+    "Benedetto Castelli",
+    "Benjamin Pulleyn",
+    "Bonifazius Erasmi",
+    "Brian Steer",
+    "Christiaan Huygens",
+    "Christoph Meurer",
+    "Cristoforo Landino",
+    "Demetrios Chalcocondyles",
+    "Demetrios Kydones",
+    "Desiderius Erasmus",
+    "Domenico Maria Novara da Ferrara",
+    "Duncan Liddel",
+    "Edmund Taylor Whittaker",
+    "Edward Routh",
+    "Edward Waring",
+    "Eliakim Hastings Moore",
+    "Elissaeus Judaeus",
+    "Emmanuel Stupanus",
+    "Erasmus Reinhold",
+    "Erhard Weigel",
+    "Evangelista Torricelli",
+    "Fakhr al-Din al-Razi",
+    "Felix Platter",
+    "Florens Radewyns",
+    "Franco Burgersdijk",
+    "François Dubois",
+    "Frans van Schooten Jr.",
+    "Friedrich Leibniz",
+    "Galileo Galilei",
+    "Gasparino da Barzizza",
+    "Geert Groote",
+    "Georg Joachim Rheticus",
+    "Georg von Peuerbach",
+    "George Howard Darwin",
+    "George of Trebizond",
+    "Georgios Gemistos Plethon",
+    "Georgius Hermonymus",
+    "Gilbert Jack",
+    "Gilles de Roberval",
+    "Giovanni Battista Beccaria",
+    "Giovanni Conversini",
+    "Girolamo Aleandro",
+    "Gottfried Wilhelm Leibniz",
+    "Gregory Chioniades",
+    "Gregory Palamas",
+    "Guarino da Verona",
+    "Guillaume Budé",
+    "Guillaume Rondelet",
+    "Heinrich von Langenstein",
+    "Henry Bracken",
+    "Herman Boerhaave",
+    "Hubert Anson Newton",
+    "Immanuel Tremellius",
+    "Ioan James",
+    "Isaac Barrow",
+    "Isaac Newton",
+    "Isaac Todhunter",
+    "J. H. C. Whitehead",
+    "Jacob Andreae",
+    "Jacob ben Jehiel Loans",
+    "Jacob Bernoulli",
+    "Jacobus Golius",
+    "Jacobus Latomus",
+    "Jacobus Sylvius",
+    "Jacques Toussain",
+    "Jakob Beuerlin",
+    "Jakob Milich",
+    "Jakob Thomasius",
+    "Jan Stampioen Jr.",
+    "Jan Standonck",
+    "Jan van Campen",
+    "Janus Lascaris",
+    "Jean le Rond d’Alembert",
+    "Jean Tagault",
+    "Johann Bauhin",
+    "Johann Bernoulli",
+    "Johann Grynaeus",
+    "Johann Hoffmann",
+    "Johann Reuchlin",
+    "Johannes Argyropoulos",
+    "Johannes Hommel",
+    "Johannes Regiomontanus",
+    "Johannes Stöffler",
+    "Johannes Sturm",
+    "Johannes Volmar",
+    "Johannes von Andernach",
+    "Johannes von Gmunden",
+    "John Craig",
+    "John Cranke",
+    "John Dawson",
+    "Joseph Justus Scaliger",
+    "Joseph-Louis Lagrange",
+    "Kamal al-Din Ibn Yunus",
+    "Lambert Daneau",
+    "Leonhard Euler",
+    "Leonhard von Dobschütz",
+    "Léonor Caron",
+    "Luca Pacioli",
+    "Ludolph van Ceulen",
+    "Manuel Bryennios",
+    "Manuel Chrysoloras",
+    "Marco Gualtieri",
+    "Marin Mersenne",
+    "Marsilio Ficino",
+    "Matthaeus Adrianus",
+    "Michael Atiyah",
+    "Michel Chasles",
+    "Moritz Steinmetz",
+    "Moses Perez",
+    "Nasir al-Din al-Tusi",
+    "Niccolò Tartaglia",
+    "Nicolas Clénard",
+    "Nicolas Malebranche",
+    "Nicolaus Copernicus",
+    "Nicole Oresme",
+    "Nigel Hitchin",
+    "Nikita Nikolaev",
+    "Nikolaus Eglinger",
+    "Nilos Kabasilas",
+    "Omar Khayyam",
+    "Ostilio Ricci",
+    "Oswald Veblen",
+    "Paul Wittich",
+    "Peter Werenfels",
+    "Petrus Ramus",
+    "Petrus Ryff",
+    "Philipp Melanchthon",
+    "Philipp Müller",
+    "Pierre Varignon",
+    "Pierre-Simon Laplace",
+    "Qutb al-Din al-Misri",
+    "Robert Smith",
+    "Roger Cotes",
+    "Rudolf Agricola",
+    "Rudolph Snellius",
+    "Rutger Rescius",
+    "Scipione Fortiguerra",
+    "Sebastian Beck",
+    "Shams al-Din al-Bukhari",
+    "Sharaf al-Din al-Masudi al-Marwazi",
+    "Sharaf al-Din al-Tusi",
+    "Siméon Denis Poisson",
+    "Simon Grynaeus",
+    "Simon Sulzer",
+    "Stephen Whisson",
+    "Theodor Zwinger",
+    "Theodor Zwinger Jr.",
+    "Theodore Metochites",
+    "Theodoros Gazes",
+    "Thomas à Kempis",
+    "Thomas Cranmer",
+    "Thomas Erpenius",
+    "Thomas Jones",
+    "Thomas Postlethwaite",
+    "Ulrich Zasius",
+    "Valentin Thau",
+    "Valentine Naibod",
+    "Vincenzo Viviani",
+    "Vittorino da Feltre",
+    "Walter Taylor",
+    "Willebrord Snellius",
+    "William Hopkins",
+    "William V. D. Hodge",
+    "Wolferd Senguerd",
+    "Wolfgang Capito"
+  ],
+  "edges": [
+    {
+      "mentor": "Abu Abdallah al-Natili",
+      "student": "Avicenna (Ibn Sina)",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Abu Sahl al-Masihi",
+      "student": "Avicenna (Ibn Sina)",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Adam Sedgwick",
+      "student": "William Hopkins",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Adrien Turnèbe",
+      "student": "Joseph Justus Scaliger",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Adrien Turnèbe",
+      "student": "Lambert Daneau",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Alexander Hegius",
+      "student": "Desiderius Erasmus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Andrew Russell Forsyth",
+      "student": "Edmund Taylor Whittaker",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Angelo Poliziano",
+      "student": "Scipione Fortiguerra",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Antonius Thysius",
+      "student": "Arnold Senguerd",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Arnold Senguerd",
+      "student": "Wolferd Senguerd",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Arthur Cayley",
+      "student": "Andrew Russell Forsyth",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Athir al-Din al-Abhari",
+      "student": "Nasir al-Din al-Tusi",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Avicenna (Ibn Sina)",
+      "student": "Bahmanyar ibn al-Marzuban",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Bahmanyar ibn al-Marzuban",
+      "student": "Omar Khayyam",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Balthasar Kaeuffelin",
+      "student": "Jakob Beuerlin",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Bartholomäus Schwendendörffer",
+      "student": "Gottfried Wilhelm Leibniz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Basilios Bessarion",
+      "student": "Janus Lascaris",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Basilios Bessarion",
+      "student": "Johannes Argyropoulos",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Basilios Bessarion",
+      "student": "Johannes Regiomontanus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Benedetto Castelli",
+      "student": "Evangelista Torricelli",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Benjamin Pulleyn",
+      "student": "Isaac Newton",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Bonifazius Erasmi",
+      "student": "Johannes Volmar",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Brian Steer",
+      "student": "Nigel Hitchin",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Christiaan Huygens",
+      "student": "Gottfried Wilhelm Leibniz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Christoph Meurer",
+      "student": "Philipp Müller",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Cristoforo Landino",
+      "student": "Angelo Poliziano",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Demetrios Chalcocondyles",
+      "student": "Janus Lascaris",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Demetrios Kydones",
+      "student": "Georgios Gemistos Plethon",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Demetrios Kydones",
+      "student": "Manuel Chrysoloras",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Desiderius Erasmus",
+      "student": "Jakob Milich",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Desiderius Erasmus",
+      "student": "Wolfgang Capito",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Domenico Maria Novara da Ferrara",
+      "student": "Nicolaus Copernicus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Duncan Liddel",
+      "student": "Gilbert Jack",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Edmund Taylor Whittaker",
+      "student": "William V. D. Hodge",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Edward Routh",
+      "student": "George Howard Darwin",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Edward Waring",
+      "student": "John Dawson",
+      "kind": "historical",
+      "sourceKeys": "A",
+      "sources": [
+        {
+          "label": "Andrew Ranicki, The Mathematical Ancestors of Michael Atiyah",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/atiyaha.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Eliakim Hastings Moore",
+      "student": "Oswald Veblen",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Elissaeus Judaeus",
+      "student": "Georgios Gemistos Plethon",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Emmanuel Stupanus",
+      "student": "Johann Bauhin",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Emmanuel Stupanus",
+      "student": "Nikolaus Eglinger",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Erasmus Reinhold",
+      "student": "Johannes Hommel",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Erasmus Reinhold",
+      "student": "Valentine Naibod",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Erhard Weigel",
+      "student": "Gottfried Wilhelm Leibniz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Evangelista Torricelli",
+      "student": "Vincenzo Viviani",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Fakhr al-Din al-Razi",
+      "student": "Qutb al-Din al-Misri",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Felix Platter",
+      "student": "Petrus Ryff",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Florens Radewyns",
+      "student": "Thomas à Kempis",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Franco Burgersdijk",
+      "student": "Arnold Senguerd",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Frans van Schooten Jr.",
+      "student": "Christiaan Huygens",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "François Dubois",
+      "student": "Jacobus Sylvius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Friedrich Leibniz",
+      "student": "Jakob Thomasius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Galileo Galilei",
+      "student": "Benedetto Castelli",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Galileo Galilei",
+      "student": "Vincenzo Viviani",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Gasparino da Barzizza",
+      "student": "Vittorino da Feltre",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Geert Groote",
+      "student": "Thomas à Kempis",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Georg Joachim Rheticus",
+      "student": "Moritz Steinmetz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Georg von Peuerbach",
+      "student": "Johannes Regiomontanus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "George Howard Darwin",
+      "student": "Edmund Taylor Whittaker",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "George of Trebizond",
+      "student": "Cristoforo Landino",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Georgios Gemistos Plethon",
+      "student": "Basilios Bessarion",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Georgius Hermonymus",
+      "student": "Guillaume Budé",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Gilbert Jack",
+      "student": "Franco Burgersdijk",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Gilles de Roberval",
+      "student": "Isaac Barrow",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Giovanni Battista Beccaria",
+      "student": "Joseph-Louis Lagrange",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Giovanni Conversini",
+      "student": "Guarino da Verona",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Giovanni Conversini",
+      "student": "Vittorino da Feltre",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Girolamo Aleandro",
+      "student": "Rutger Rescius",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Gottfried Wilhelm Leibniz",
+      "student": "Nicolas Malebranche",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Gregory Chioniades",
+      "student": "Manuel Bryennios",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Gregory Palamas",
+      "student": "Nilos Kabasilas",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Guarino da Verona",
+      "student": "Vittorino da Feltre",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Guillaume Budé",
+      "student": "Jacques Toussain",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Guillaume Rondelet",
+      "student": "Felix Platter",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Heinrich von Langenstein",
+      "student": "Johannes von Gmunden",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Henry Bracken",
+      "student": "John Dawson",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Herman Boerhaave",
+      "student": "Henry Bracken",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Hubert Anson Newton",
+      "student": "Eliakim Hastings Moore",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Immanuel Tremellius",
+      "student": "Rudolph Snellius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Ioan James",
+      "student": "Brian Steer",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Isaac Barrow",
+      "student": "Isaac Newton",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Isaac Newton",
+      "student": "Roger Cotes",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Isaac Todhunter",
+      "student": "Edward Routh",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "J. H. C. Whitehead",
+      "student": "Brian Steer",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "J. H. C. Whitehead",
+      "student": "Ioan James",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacob Andreae",
+      "student": "Johann Grynaeus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacob Bernoulli",
+      "student": "Johann Bernoulli",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacob ben Jehiel Loans",
+      "student": "Johann Reuchlin",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacobus Golius",
+      "student": "Frans van Schooten Jr.",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacobus Latomus",
+      "student": "Nicolas Clénard",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacobus Sylvius",
+      "student": "Johannes von Andernach",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jacques Toussain",
+      "student": "Adrien Turnèbe",
+      "kind": "historical",
+      "sourceKeys": "H; S",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html | Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021): "
+        }
+      ]
+    },
+    {
+      "mentor": "Jacques Toussain",
+      "student": "Petrus Ramus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jakob Beuerlin",
+      "student": "Jacob Andreae",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jakob Milich",
+      "student": "Erasmus Reinhold",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jakob Thomasius",
+      "student": "Gottfried Wilhelm Leibniz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jan Stampioen Jr.",
+      "student": "Christiaan Huygens",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jan Standonck",
+      "student": "Desiderius Erasmus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jan Standonck",
+      "student": "Jacobus Latomus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jan van Campen",
+      "student": "Nicolas Clénard",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Janus Lascaris",
+      "student": "Guillaume Budé",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Jean Tagault",
+      "student": "Jacobus Sylvius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Jean le Rond d’Alembert",
+      "student": "Pierre-Simon Laplace",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Bauhin",
+      "student": "Nikolaus Eglinger",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Bernoulli",
+      "student": "Leonhard Euler",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Grynaeus",
+      "student": "Sebastian Beck",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Hoffmann",
+      "student": "Moritz Steinmetz",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Reuchlin",
+      "student": "Jan van Campen",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Reuchlin",
+      "student": "Philipp Melanchthon",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johann Reuchlin",
+      "student": "Simon Grynaeus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Argyropoulos",
+      "student": "Johann Reuchlin",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Argyropoulos",
+      "student": "Marsilio Ficino",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Hommel",
+      "student": "Valentin Thau",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Regiomontanus",
+      "student": "Domenico Maria Novara da Ferrara",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Sturm",
+      "student": "Petrus Ramus",
+      "kind": "historical",
+      "sourceKeys": "Z",
+      "sources": [
+        {
+          "label": "Martin Goldstern, Math genealogy",
+          "url": "https://dmg.tuwien.ac.at/goldstern/www/familytree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Stöffler",
+      "student": "Philipp Melanchthon",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes Volmar",
+      "student": "Georg Joachim Rheticus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes von Andernach",
+      "student": "Guillaume Rondelet",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes von Andernach",
+      "student": "Johannes Sturm",
+      "kind": "historical",
+      "sourceKeys": "H; S",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html | Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021): "
+        }
+      ]
+    },
+    {
+      "mentor": "Johannes von Gmunden",
+      "student": "Georg von Peuerbach",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "John Craig",
+      "student": "Duncan Liddel",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "John Cranke",
+      "student": "Thomas Jones",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "John Dawson",
+      "student": "Adam Sedgwick",
+      "kind": "historical",
+      "sourceKeys": "A",
+      "sources": [
+        {
+          "label": "Andrew Ranicki, The Mathematical Ancestors of Michael Atiyah",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/atiyaha.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Joseph Justus Scaliger",
+      "student": "Thomas Erpenius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Joseph-Louis Lagrange",
+      "student": "Siméon Denis Poisson",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Kamal al-Din Ibn Yunus",
+      "student": "Athir al-Din al-Abhari",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Kamal al-Din Ibn Yunus",
+      "student": "Nasir al-Din al-Tusi",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Lambert Daneau",
+      "student": "Antonius Thysius",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Leonhard Euler",
+      "student": "Joseph-Louis Lagrange",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Leonhard von Dobschütz",
+      "student": "Nicolaus Copernicus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Luca Pacioli",
+      "student": "Domenico Maria Novara da Ferrara",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Ludolph van Ceulen",
+      "student": "Rudolph Snellius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Léonor Caron",
+      "student": "Jean le Rond d’Alembert",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Manuel Bryennios",
+      "student": "Theodore Metochites",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Manuel Chrysoloras",
+      "student": "Guarino da Verona",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Marco Gualtieri",
+      "student": "Nikita Nikolaev",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Marin Mersenne",
+      "student": "Frans van Schooten Jr.",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Marin Mersenne",
+      "student": "Gilles de Roberval",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Marsilio Ficino",
+      "student": "Angelo Poliziano",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Matthaeus Adrianus",
+      "student": "Jan van Campen",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Michael Atiyah",
+      "student": "Nigel Hitchin",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Michel Chasles",
+      "student": "Hubert Anson Newton",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Moritz Steinmetz",
+      "student": "Christoph Meurer",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Moses Perez",
+      "student": "Girolamo Aleandro",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Nasir al-Din al-Tusi",
+      "student": "Shams al-Din al-Bukhari",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Niccolò Tartaglia",
+      "student": "Ostilio Ricci",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Nicolas Clénard",
+      "student": "Johannes Sturm",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Nicolas Malebranche",
+      "student": "Johann Bernoulli",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Nicolas Malebranche",
+      "student": "Pierre Varignon",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Nicolaus Copernicus",
+      "student": "Georg Joachim Rheticus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Nicole Oresme",
+      "student": "Heinrich von Langenstein",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Nigel Hitchin",
+      "student": "Marco Gualtieri",
+      "kind": "modern",
+      "sourceKeys": "M",
+      "sources": [
+        {
+          "label": "Modern records",
+          "url": "https://sites.google.com/view/nikita-nikolaev/home"
+        },
+        {
+          "label": "Source",
+          "url": "https://memoir.icrea.cat/researchers/gualtieri-marco/"
+        },
+        {
+          "label": "Source",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hitchin/"
+        },
+        {
+          "label": "Source",
+          "url": "https://academicancestry.org/person/Q102076838"
+        }
+      ]
+    },
+    {
+      "mentor": "Nikolaus Eglinger",
+      "student": "Johann Bernoulli",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Nilos Kabasilas",
+      "student": "Demetrios Kydones",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Omar Khayyam",
+      "student": "Sharaf al-Din al-Masudi al-Marwazi",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Ostilio Ricci",
+      "student": "Galileo Galilei",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Oswald Veblen",
+      "student": "J. H. C. Whitehead",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Paul Wittich",
+      "student": "Duncan Liddel",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Peter Werenfels",
+      "student": "Jacob Bernoulli",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Petrus Ramus",
+      "student": "Theodor Zwinger",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Petrus Ryff",
+      "student": "Emmanuel Stupanus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Philipp Melanchthon",
+      "student": "Johannes Hommel",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Philipp Melanchthon",
+      "student": "Simon Grynaeus",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Philipp Müller",
+      "student": "Erhard Weigel",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Pierre Varignon",
+      "student": "Léonor Caron",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Pierre-Simon Laplace",
+      "student": "Siméon Denis Poisson",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Qutb al-Din al-Misri",
+      "student": "Athir al-Din al-Abhari",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Robert Smith",
+      "student": "Walter Taylor",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Roger Cotes",
+      "student": "Robert Smith",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Rudolf Agricola",
+      "student": "Alexander Hegius",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Rudolph Snellius",
+      "student": "Willebrord Snellius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Rutger Rescius",
+      "student": "Johannes von Andernach",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Scipione Fortiguerra",
+      "student": "Girolamo Aleandro",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Sebastian Beck",
+      "student": "Theodor Zwinger Jr.",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Shams al-Din al-Bukhari",
+      "student": "Gregory Chioniades",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Sharaf al-Din al-Masudi al-Marwazi",
+      "student": "Fakhr al-Din al-Razi",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Sharaf al-Din al-Masudi al-Marwazi",
+      "student": "Kamal al-Din Ibn Yunus",
+      "kind": "historical",
+      "sourceKeys": "G",
+      "sources": [
+        {
+          "label": "Izzy Grosof, Academic Ancestry (January 2026)",
+          "url": "https://isaacg1.github.io/2026/01/27/academic-ancestry.html"
+        },
+        {
+          "label": "Gokberk Yaylali, Academic Genealogy",
+          "url": "https://gokberkyaylali.github.io/assets/pdf/Academic_Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Sharaf al-Din al-Tusi",
+      "student": "Kamal al-Din Ibn Yunus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Simon Grynaeus",
+      "student": "Simon Sulzer",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Simon Sulzer",
+      "student": "Johann Grynaeus",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Siméon Denis Poisson",
+      "student": "Michel Chasles",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Stephen Whisson",
+      "student": "Thomas Postlethwaite",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Theodor Zwinger",
+      "student": "John Craig",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Theodor Zwinger Jr.",
+      "student": "Peter Werenfels",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Theodore Metochites",
+      "student": "Gregory Palamas",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Theodoros Gazes",
+      "student": "Demetrios Chalcocondyles",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Theodoros Gazes",
+      "student": "Rudolf Agricola",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Thomas Cranmer",
+      "student": "Immanuel Tremellius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Thomas Erpenius",
+      "student": "Jacobus Golius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Thomas Jones",
+      "student": "Adam Sedgwick",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Thomas Postlethwaite",
+      "student": "Thomas Jones",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Thomas à Kempis",
+      "student": "Alexander Hegius",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Ulrich Zasius",
+      "student": "Jakob Milich",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Ulrich Zasius",
+      "student": "Wolfgang Capito",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Valentin Thau",
+      "student": "Paul Wittich",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Valentine Naibod",
+      "student": "Rudolph Snellius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Vincenzo Viviani",
+      "student": "Isaac Barrow",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Vittorino da Feltre",
+      "student": "George of Trebizond",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "Vittorino da Feltre",
+      "student": "Theodoros Gazes",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Walter Taylor",
+      "student": "Stephen Whisson",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Willebrord Snellius",
+      "student": "Jacobus Golius",
+      "kind": "historical",
+      "sourceKeys": "H",
+      "sources": [
+        {
+          "label": "Harm van Beek, MGP Genealogy Tree",
+          "url": "https://harm.fyi/tree.html"
+        }
+      ]
+    },
+    {
+      "mentor": "William Hopkins",
+      "student": "Arthur Cayley",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "William Hopkins",
+      "student": "Edward Routh",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "William Hopkins",
+      "student": "Isaac Todhunter",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "William V. D. Hodge",
+      "student": "Michael Atiyah",
+      "kind": "modern",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Wolferd Senguerd",
+      "student": "Herman Boerhaave",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    },
+    {
+      "mentor": "Wolfgang Capito",
+      "student": "Simon Sulzer",
+      "kind": "historical",
+      "sourceKeys": "S",
+      "sources": [
+        {
+          "label": "Stony Brook University, Simon Donaldson and Mark McLean genealogy charts (October 2021)",
+          "url": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf"
+        }
+      ]
+    }
+  ]
+}
