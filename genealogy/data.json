@@ -5567,6 +5567,26 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_Willebrordus_Snellius%2C_RP-P-OB-15.346.jpg?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Willebrordus_Snellius%2C_RP-P-OB-15.346.jpg",
       "credit": "Workshop of de Passe; Rijksmuseum, 17th-century engraving"
+    },
+    "Adrien Turnèbe": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adrian_Turnebus_-_Gaultier%2C_L%C3%A9onard_-_btv1b10581248v.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Adrian_Turnebus_-_Gaultier%2C_L%C3%A9onard_-_btv1b10581248v.jpg",
+      "credit": "Léonard Gaultier; Bibliothèque nationale de France; historical engraving"
+    },
+    "Manuel Chrysoloras": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel-chrysoloras-paolo-uccello-louvre-15th.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Manuel-chrysoloras-paolo-uccello-louvre-15th.jpg",
+      "credit": "Attributed to Paolo Uccello or circle; Louvre INV 9849; historical drawing"
+    },
+    "Guillaume Budé": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guillaume_Bud%C3%A9%2C_by_Jean_Clouet.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Guillaume_Bud%C3%A9%2C_by_Jean_Clouet.jpg",
+      "credit": "Jean Clouet, c. 1536; public domain"
+    },
+    "Rudolf Agricola": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous_-_Portret_van_Rudolphus_Agricola_-_S00540_-_Fries_Museum.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portret_van_Rudolphus_Agricola_-_S00540_-_Fries_Museum.jpg",
+      "credit": "Anonymous historical portrait; Fries Museum"
     }
   },
   "academicDates": {
@@ -6324,6 +6344,31 @@
       "year": "1543",
       "event": "Clinical teaching at San Francesco Hospital, Padua",
       "source": "https://pubmed.ncbi.nlm.nih.gov/16285087/"
+    },
+    "Manuel Chrysoloras": {
+      "year": "1397",
+      "event": "Appointed professor of Greek, Florentine Studium",
+      "source": "https://dbcs.sas.rutgers.edu/all-scholars/chrysolaras-manuel"
+    },
+    "Ludolph van Ceulen": {
+      "year": "1600",
+      "event": "Appointed to the Engineering School, Leiden",
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Van_Ceulen/"
+    },
+    "Giovanni Battista Beccaria": {
+      "year": "1748",
+      "event": "Chair of experimental physics, Turin",
+      "source": "https://as.amphilsoc.org/repositories/2/resources/1342"
+    },
+    "Paolo da Venezia": {
+      "year": "by 1405",
+      "event": "Doctor of Arts and Theology",
+      "source": "https://plato.stanford.edu/entries/paul-venice/"
+    },
+    "François Du Jon": {
+      "year": "1562",
+      "event": "Began studying under Calvin and Beza, Geneva",
+      "source": "https://www.juniusinstitute.org/about/junius/"
     }
   },
   "academicDateSources": [
@@ -6345,7 +6390,12 @@
     "https://doi.org/10.1093/ref:odnb/3158",
     "https://www.treccani.it/enciclopedia/vittore-trincavelli_(Dizionario-Biografico)/",
     "https://heurist.huma-num.fr/ScriptaManent/tpl/personne/51173",
-    "https://pubmed.ncbi.nlm.nih.gov/16285087/"
+    "https://pubmed.ncbi.nlm.nih.gov/16285087/",
+    "https://dbcs.sas.rutgers.edu/all-scholars/chrysolaras-manuel",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Van_Ceulen/",
+    "https://as.amphilsoc.org/repositories/2/resources/1342",
+    "https://plato.stanford.edu/entries/paul-venice/",
+    "https://www.juniusinstitute.org/about/junius/"
   ],
   "institutions": [
     {
