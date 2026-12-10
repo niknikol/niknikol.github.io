@@ -81,3 +81,6 @@
 .g-route-labels>small{font-size:.72rem;color:#52695f;overflow-wrap:anywhere;}
 .g-route-labels>.g-route-affiliation{font-size:.65rem;color:#52695f;}
 @media(max-width:640px){.g-longest-cards{max-width:320px;}}
+
+.g-longest-cards>li.g-route-historical:not(:last-child)::after{border-left-style:dashed;}
+.g-route-labels>.g-route-unknown{font-style:italic;color:#7a8881;}
