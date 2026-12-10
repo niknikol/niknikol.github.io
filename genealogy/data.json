@@ -2786,5 +2786,793 @@
         }
       ]
     }
-  ]
+  ],
+  "biographies": {
+    "Abu Abdallah al-Natili": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Abu%20Abdallah%20al-Natili",
+      "type": "search"
+    },
+    "Abu Sahl al-Masihi": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Abu%20Sahl%20al-Masihi",
+      "type": "search"
+    },
+    "Adam Sedgwick": {
+      "url": "https://en.wikipedia.org/wiki/Adam_Sedgwick",
+      "type": "biography"
+    },
+    "Adrien Turnèbe": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Adrien%20Turn%C3%A8be",
+      "type": "search"
+    },
+    "Alexander Hegius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alexander%20Hegius",
+      "type": "search"
+    },
+    "Andrew Russell Forsyth": {
+      "url": "https://en.wikipedia.org/wiki/Andrew_Russell_Forsyth",
+      "type": "biography"
+    },
+    "Angelo Poliziano": {
+      "url": "https://en.wikipedia.org/wiki/Angelo_Poliziano",
+      "type": "biography"
+    },
+    "Antonius Thysius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Antonius%20Thysius",
+      "type": "search"
+    },
+    "Arnold Senguerd": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Arnold%20Senguerd",
+      "type": "search"
+    },
+    "Arthur Cayley": {
+      "url": "https://en.wikipedia.org/wiki/Arthur_Cayley",
+      "type": "biography"
+    },
+    "Athir al-Din al-Abhari": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Athir%20al-Din%20al-Abhari",
+      "type": "search"
+    },
+    "Avicenna (Ibn Sina)": {
+      "url": "https://en.wikipedia.org/wiki/Avicenna",
+      "type": "biography"
+    },
+    "Bahmanyar ibn al-Marzuban": {
+      "url": "https://en.wikipedia.org/wiki/Bahmanyar",
+      "type": "biography"
+    },
+    "Balthasar Kaeuffelin": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Balthasar%20Kaeuffelin",
+      "type": "search"
+    },
+    "Bartholomäus Schwendendörffer": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bartholom%C3%A4us%20Schwendend%C3%B6rffer",
+      "type": "search"
+    },
+    "Basilios Bessarion": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Basilios%20Bessarion",
+      "type": "search"
+    },
+    "Benedetto Castelli": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Benedetto%20Castelli",
+      "type": "search"
+    },
+    "Benjamin Pulleyn": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Benjamin%20Pulleyn",
+      "type": "search"
+    },
+    "Bonifazius Erasmi": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bonifazius%20Erasmi",
+      "type": "search"
+    },
+    "Brian Steer": {
+      "url": "https://academicancestry.org/person/Q102076838",
+      "type": "biography"
+    },
+    "Christiaan Huygens": {
+      "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens",
+      "type": "biography"
+    },
+    "Christoph Meurer": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Christoph%20Meurer",
+      "type": "search"
+    },
+    "Cristoforo Landino": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Cristoforo%20Landino",
+      "type": "search"
+    },
+    "Demetrios Chalcocondyles": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Demetrios%20Chalcocondyles",
+      "type": "search"
+    },
+    "Demetrios Kydones": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Demetrios%20Kydones",
+      "type": "search"
+    },
+    "Desiderius Erasmus": {
+      "url": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+      "type": "biography"
+    },
+    "Domenico Maria Novara da Ferrara": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Domenico%20Maria%20Novara%20da%20Ferrara",
+      "type": "search"
+    },
+    "Duncan Liddel": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Duncan%20Liddel",
+      "type": "search"
+    },
+    "Edmund Taylor Whittaker": {
+      "url": "https://en.wikipedia.org/wiki/E._T._Whittaker",
+      "type": "biography"
+    },
+    "Edward Routh": {
+      "url": "https://en.wikipedia.org/wiki/Edward_Routh",
+      "type": "biography"
+    },
+    "Edward Waring": {
+      "url": "https://en.wikipedia.org/wiki/Edward_Waring",
+      "type": "biography"
+    },
+    "Eliakim Hastings Moore": {
+      "url": "https://en.wikipedia.org/wiki/E._H._Moore",
+      "type": "biography"
+    },
+    "Elissaeus Judaeus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Elissaeus%20Judaeus",
+      "type": "search"
+    },
+    "Emmanuel Stupanus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Emmanuel%20Stupanus",
+      "type": "search"
+    },
+    "Erasmus Reinhold": {
+      "url": "https://en.wikipedia.org/wiki/Erasmus_Reinhold",
+      "type": "biography"
+    },
+    "Erhard Weigel": {
+      "url": "https://en.wikipedia.org/wiki/Erhard_Weigel",
+      "type": "biography"
+    },
+    "Evangelista Torricelli": {
+      "url": "https://en.wikipedia.org/wiki/Evangelista_Torricelli",
+      "type": "biography"
+    },
+    "Fakhr al-Din al-Razi": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Fakhr%20al-Din%20al-Razi",
+      "type": "search"
+    },
+    "Felix Platter": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Felix%20Platter",
+      "type": "search"
+    },
+    "Florens Radewyns": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Florens%20Radewyns",
+      "type": "search"
+    },
+    "Franco Burgersdijk": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Franco%20Burgersdijk",
+      "type": "search"
+    },
+    "François Dubois": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Fran%C3%A7ois%20Dubois",
+      "type": "search"
+    },
+    "Frans van Schooten Jr.": {
+      "url": "https://en.wikipedia.org/wiki/Frans_van_Schooten",
+      "type": "biography"
+    },
+    "Friedrich Leibniz": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Friedrich%20Leibniz",
+      "type": "search"
+    },
+    "Galileo Galilei": {
+      "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+      "type": "biography"
+    },
+    "Gasparino da Barzizza": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Gasparino%20da%20Barzizza",
+      "type": "search"
+    },
+    "Geert Groote": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Geert%20Groote",
+      "type": "search"
+    },
+    "Georg Joachim Rheticus": {
+      "url": "https://en.wikipedia.org/wiki/Georg_Joachim_Rheticus",
+      "type": "biography"
+    },
+    "Georg von Peuerbach": {
+      "url": "https://en.wikipedia.org/wiki/Georg_von_Peuerbach",
+      "type": "biography"
+    },
+    "George Howard Darwin": {
+      "url": "https://en.wikipedia.org/wiki/George_Darwin",
+      "type": "biography"
+    },
+    "George of Trebizond": {
+      "url": "https://en.wikipedia.org/wiki/George_of_Trebizond",
+      "type": "biography"
+    },
+    "Georgios Gemistos Plethon": {
+      "url": "https://en.wikipedia.org/wiki/Gemistus_Pletho",
+      "type": "biography"
+    },
+    "Georgius Hermonymus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Georgius%20Hermonymus",
+      "type": "search"
+    },
+    "Gilbert Jack": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Gilbert%20Jack",
+      "type": "search"
+    },
+    "Gilles de Roberval": {
+      "url": "https://en.wikipedia.org/wiki/Gilles_de_Roberval",
+      "type": "biography"
+    },
+    "Giovanni Battista Beccaria": {
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Beccaria",
+      "type": "biography"
+    },
+    "Giovanni Conversini": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Giovanni%20Conversini",
+      "type": "search"
+    },
+    "Girolamo Aleandro": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Girolamo%20Aleandro",
+      "type": "search"
+    },
+    "Gottfried Wilhelm Leibniz": {
+      "url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+      "type": "biography"
+    },
+    "Gregory Chioniades": {
+      "url": "https://en.wikipedia.org/wiki/Gregory_Chioniades",
+      "type": "biography"
+    },
+    "Gregory Palamas": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Gregory%20Palamas",
+      "type": "search"
+    },
+    "Guarino da Verona": {
+      "url": "https://en.wikipedia.org/wiki/Guarino_da_Verona",
+      "type": "biography"
+    },
+    "Guillaume Budé": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Guillaume%20Bud%C3%A9",
+      "type": "search"
+    },
+    "Guillaume Rondelet": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Guillaume%20Rondelet",
+      "type": "search"
+    },
+    "Heinrich von Langenstein": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Heinrich%20von%20Langenstein",
+      "type": "search"
+    },
+    "Henry Bracken": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Henry%20Bracken",
+      "type": "search"
+    },
+    "Herman Boerhaave": {
+      "url": "https://en.wikipedia.org/wiki/Herman_Boerhaave",
+      "type": "biography"
+    },
+    "Hubert Anson Newton": {
+      "url": "https://en.wikipedia.org/wiki/Hubert_Anson_Newton",
+      "type": "biography"
+    },
+    "Immanuel Tremellius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Immanuel%20Tremellius",
+      "type": "search"
+    },
+    "Ioan James": {
+      "url": "https://www.sjc.ox.ac.uk/discover/news/professor-ioan-james-frs/",
+      "type": "biography"
+    },
+    "Isaac Barrow": {
+      "url": "https://en.wikipedia.org/wiki/Isaac_Barrow",
+      "type": "biography"
+    },
+    "Isaac Newton": {
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "type": "biography"
+    },
+    "Isaac Todhunter": {
+      "url": "https://en.wikipedia.org/wiki/Isaac_Todhunter",
+      "type": "biography"
+    },
+    "J. H. C. Whitehead": {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Whitehead_Henry/",
+      "type": "biography"
+    },
+    "Jacob Andreae": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jacob%20Andreae",
+      "type": "search"
+    },
+    "Jacob ben Jehiel Loans": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jacob%20ben%20Jehiel%20Loans",
+      "type": "search"
+    },
+    "Jacob Bernoulli": {
+      "url": "https://en.wikipedia.org/wiki/Jacob_Bernoulli",
+      "type": "biography"
+    },
+    "Jacobus Golius": {
+      "url": "https://en.wikipedia.org/wiki/Jacobus_Golius",
+      "type": "biography"
+    },
+    "Jacobus Latomus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jacobus%20Latomus",
+      "type": "search"
+    },
+    "Jacobus Sylvius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jacobus%20Sylvius",
+      "type": "search"
+    },
+    "Jacques Toussain": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jacques%20Toussain",
+      "type": "search"
+    },
+    "Jakob Beuerlin": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jakob%20Beuerlin",
+      "type": "search"
+    },
+    "Jakob Milich": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jakob%20Milich",
+      "type": "search"
+    },
+    "Jakob Thomasius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jakob%20Thomasius",
+      "type": "search"
+    },
+    "Jan Stampioen Jr.": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jan%20Stampioen%20Jr.",
+      "type": "search"
+    },
+    "Jan Standonck": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jan%20Standonck",
+      "type": "search"
+    },
+    "Jan van Campen": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jan%20van%20Campen",
+      "type": "search"
+    },
+    "Janus Lascaris": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Janus%20Lascaris",
+      "type": "search"
+    },
+    "Jean le Rond d’Alembert": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jean%20le%20Rond%20d%E2%80%99Alembert",
+      "type": "search"
+    },
+    "Jean Tagault": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jean%20Tagault",
+      "type": "search"
+    },
+    "Johann Bauhin": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johann%20Bauhin",
+      "type": "search"
+    },
+    "Johann Bernoulli": {
+      "url": "https://en.wikipedia.org/wiki/Johann_Bernoulli",
+      "type": "biography"
+    },
+    "Johann Grynaeus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johann%20Grynaeus",
+      "type": "search"
+    },
+    "Johann Hoffmann": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johann%20Hoffmann",
+      "type": "search"
+    },
+    "Johann Reuchlin": {
+      "url": "https://en.wikipedia.org/wiki/Johann_Reuchlin",
+      "type": "biography"
+    },
+    "Johannes Argyropoulos": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Argyropoulos",
+      "type": "search"
+    },
+    "Johannes Hommel": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Hommel",
+      "type": "search"
+    },
+    "Johannes Regiomontanus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Regiomontanus",
+      "type": "search"
+    },
+    "Johannes Stöffler": {
+      "url": "https://en.wikipedia.org/wiki/Johannes_St%C3%B6ffler",
+      "type": "biography"
+    },
+    "Johannes Sturm": {
+      "url": "https://en.wikipedia.org/wiki/Johannes_Sturm",
+      "type": "biography"
+    },
+    "Johannes Volmar": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Volmar",
+      "type": "search"
+    },
+    "Johannes von Andernach": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20von%20Andernach",
+      "type": "search"
+    },
+    "Johannes von Gmunden": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20von%20Gmunden",
+      "type": "search"
+    },
+    "John Craig": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Craig",
+      "type": "search"
+    },
+    "John Cranke": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Cranke",
+      "type": "search"
+    },
+    "John Dawson": {
+      "url": "https://en.wikipedia.org/wiki/John_Dawson",
+      "type": "biography"
+    },
+    "Joseph Justus Scaliger": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Joseph%20Justus%20Scaliger",
+      "type": "search"
+    },
+    "Joseph-Louis Lagrange": {
+      "url": "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange",
+      "type": "biography"
+    },
+    "Kamal al-Din Ibn Yunus": {
+      "url": "https://en.wikipedia.org/wiki/Kamal_al-Din_ibn_Yunus",
+      "type": "biography"
+    },
+    "Lambert Daneau": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lambert%20Daneau",
+      "type": "search"
+    },
+    "Leonhard Euler": {
+      "url": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+      "type": "biography"
+    },
+    "Leonhard von Dobschütz": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Leonhard%20von%20Dobsch%C3%BCtz",
+      "type": "search"
+    },
+    "Léonor Caron": {
+      "url": "https://en.wikipedia.org/w/index.php?search=L%C3%A9onor%20Caron",
+      "type": "search"
+    },
+    "Luca Pacioli": {
+      "url": "https://en.wikipedia.org/wiki/Luca_Pacioli",
+      "type": "biography"
+    },
+    "Ludolph van Ceulen": {
+      "url": "https://en.wikipedia.org/wiki/Ludolph_van_Ceulen",
+      "type": "biography"
+    },
+    "Manuel Bryennios": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Manuel%20Bryennios",
+      "type": "search"
+    },
+    "Manuel Chrysoloras": {
+      "url": "https://en.wikipedia.org/wiki/Manuel_Chrysoloras",
+      "type": "biography"
+    },
+    "Marco Gualtieri": {
+      "url": "https://www.math.toronto.edu/mgualt/",
+      "type": "biography"
+    },
+    "Marin Mersenne": {
+      "url": "https://en.wikipedia.org/wiki/Marin_Mersenne",
+      "type": "biography"
+    },
+    "Marsilio Ficino": {
+      "url": "https://en.wikipedia.org/wiki/Marsilio_Ficino",
+      "type": "biography"
+    },
+    "Matthaeus Adrianus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Matthaeus%20Adrianus",
+      "type": "search"
+    },
+    "Michael Atiyah": {
+      "url": "https://en.wikipedia.org/wiki/Michael_Atiyah",
+      "type": "biography"
+    },
+    "Michel Chasles": {
+      "url": "https://en.wikipedia.org/wiki/Michel_Chasles",
+      "type": "biography"
+    },
+    "Moritz Steinmetz": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Moritz%20Steinmetz",
+      "type": "search"
+    },
+    "Moses Perez": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Moses%20Perez",
+      "type": "search"
+    },
+    "Nasir al-Din al-Tusi": {
+      "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi",
+      "type": "biography"
+    },
+    "Niccolò Tartaglia": {
+      "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Tartaglia",
+      "type": "biography"
+    },
+    "Nicolas Clénard": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nicolas%20Cl%C3%A9nard",
+      "type": "search"
+    },
+    "Nicolas Malebranche": {
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Malebranche",
+      "type": "biography"
+    },
+    "Nicolaus Copernicus": {
+      "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "type": "biography"
+    },
+    "Nicole Oresme": {
+      "url": "https://en.wikipedia.org/wiki/Nicole_Oresme",
+      "type": "biography"
+    },
+    "Nigel Hitchin": {
+      "url": "https://people.maths.ox.ac.uk/hitchin/",
+      "type": "biography"
+    },
+    "Nikita Nikolaev": {
+      "url": "https://niknikol.github.io/",
+      "type": "biography"
+    },
+    "Nikolaus Eglinger": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nikolaus%20Eglinger",
+      "type": "search"
+    },
+    "Nilos Kabasilas": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nilos%20Kabasilas",
+      "type": "search"
+    },
+    "Omar Khayyam": {
+      "url": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+      "type": "biography"
+    },
+    "Ostilio Ricci": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ostilio%20Ricci",
+      "type": "search"
+    },
+    "Oswald Veblen": {
+      "url": "https://en.wikipedia.org/wiki/Oswald_Veblen",
+      "type": "biography"
+    },
+    "Paul Wittich": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Paul%20Wittich",
+      "type": "search"
+    },
+    "Peter Werenfels": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Werenfels",
+      "type": "search"
+    },
+    "Petrus Ramus": {
+      "url": "https://en.wikipedia.org/wiki/Petrus_Ramus",
+      "type": "biography"
+    },
+    "Petrus Ryff": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Petrus%20Ryff",
+      "type": "search"
+    },
+    "Philipp Melanchthon": {
+      "url": "https://en.wikipedia.org/wiki/Philipp_Melanchthon",
+      "type": "biography"
+    },
+    "Philipp Müller": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Philipp%20M%C3%BCller",
+      "type": "search"
+    },
+    "Pierre Varignon": {
+      "url": "https://en.wikipedia.org/wiki/Pierre_Varignon",
+      "type": "biography"
+    },
+    "Pierre-Simon Laplace": {
+      "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace",
+      "type": "biography"
+    },
+    "Qutb al-Din al-Misri": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Qutb%20al-Din%20al-Misri",
+      "type": "search"
+    },
+    "Robert Smith": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robert%20Smith",
+      "type": "search"
+    },
+    "Roger Cotes": {
+      "url": "https://en.wikipedia.org/wiki/Roger_Cotes",
+      "type": "biography"
+    },
+    "Rudolf Agricola": {
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Agricola",
+      "type": "biography"
+    },
+    "Rudolph Snellius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Rudolph%20Snellius",
+      "type": "search"
+    },
+    "Rutger Rescius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Rutger%20Rescius",
+      "type": "search"
+    },
+    "Scipione Fortiguerra": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Scipione%20Fortiguerra",
+      "type": "search"
+    },
+    "Sebastian Beck": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sebastian%20Beck",
+      "type": "search"
+    },
+    "Shams al-Din al-Bukhari": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Shams%20al-Din%20al-Bukhari",
+      "type": "search"
+    },
+    "Sharaf al-Din al-Masudi al-Marwazi": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sharaf%20al-Din%20al-Masudi%20al-Marwazi",
+      "type": "search"
+    },
+    "Sharaf al-Din al-Tusi": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sharaf%20al-Din%20al-Tusi",
+      "type": "search"
+    },
+    "Siméon Denis Poisson": {
+      "url": "https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson",
+      "type": "biography"
+    },
+    "Simon Grynaeus": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Simon%20Grynaeus",
+      "type": "search"
+    },
+    "Simon Sulzer": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Simon%20Sulzer",
+      "type": "search"
+    },
+    "Stephen Whisson": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stephen%20Whisson",
+      "type": "search"
+    },
+    "Theodor Zwinger": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Theodor%20Zwinger",
+      "type": "search"
+    },
+    "Theodor Zwinger Jr.": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Theodor%20Zwinger%20Jr.",
+      "type": "search"
+    },
+    "Theodore Metochites": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Theodore%20Metochites",
+      "type": "search"
+    },
+    "Theodoros Gazes": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Theodoros%20Gazes",
+      "type": "search"
+    },
+    "Thomas à Kempis": {
+      "url": "https://en.wikipedia.org/wiki/Thomas_%C3%A0_Kempis",
+      "type": "biography"
+    },
+    "Thomas Cranmer": {
+      "url": "https://en.wikipedia.org/wiki/Thomas_Cranmer",
+      "type": "biography"
+    },
+    "Thomas Erpenius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Erpenius",
+      "type": "search"
+    },
+    "Thomas Jones": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Jones",
+      "type": "search"
+    },
+    "Thomas Postlethwaite": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Postlethwaite",
+      "type": "search"
+    },
+    "Ulrich Zasius": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ulrich%20Zasius",
+      "type": "search"
+    },
+    "Valentin Thau": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Valentin%20Thau",
+      "type": "search"
+    },
+    "Valentine Naibod": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Valentine%20Naibod",
+      "type": "search"
+    },
+    "Vincenzo Viviani": {
+      "url": "https://en.wikipedia.org/wiki/Vincenzo_Viviani",
+      "type": "biography"
+    },
+    "Vittorino da Feltre": {
+      "url": "https://en.wikipedia.org/wiki/Vittorino_da_Feltre",
+      "type": "biography"
+    },
+    "Walter Taylor": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Walter%20Taylor",
+      "type": "search"
+    },
+    "Willebrord Snellius": {
+      "url": "https://en.wikipedia.org/wiki/Willebrord_Snellius",
+      "type": "biography"
+    },
+    "William Hopkins": {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hopkins/",
+      "type": "biography"
+    },
+    "William V. D. Hodge": {
+      "url": "https://en.wikipedia.org/wiki/W._V._D._Hodge",
+      "type": "biography"
+    },
+    "Wolferd Senguerd": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Wolferd%20Senguerd",
+      "type": "search"
+    },
+    "Wolfgang Capito": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Wolfgang%20Capito",
+      "type": "search"
+    }
+  },
+  "portraits": {
+    "Edmund Taylor Whittaker": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Edmund_Taylor_Whitakker_by_Arthur_Trevor_Haddon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Edmund_Taylor_Whitakker_by_Arthur_Trevor_Haddon.jpg",
+      "credit": "Arthur Trevor Haddon; public domain"
+    },
+    "Andrew Russell Forsyth": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Andrew_Russell_Forsyth.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_Russell_Forsyth.jpg",
+      "credit": "Public domain"
+    },
+    "Michel Chasles": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Michel_Chasles.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michel_Chasles.jpg",
+      "credit": "Public domain"
+    },
+    "Siméon Denis Poisson": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Simeon_Poisson_crop.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Simeon_Poisson_crop.jpg",
+      "credit": "Public-domain portrait"
+    },
+    "Isaac Barrow": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Isaac_Barrow_by_Mary_Beale.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Isaac_Barrow_by_Mary_Beale.jpg",
+      "credit": "Mary Beale; public domain"
+    },
+    "Johann Bernoulli": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Johann_Bernoulli.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Johann_Bernoulli.jpg",
+      "credit": "Johann Jakob Haid, 1742; public domain"
+    },
+    "Jacob Bernoulli": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Jakob_Bernoulli.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jakob_Bernoulli.jpg",
+      "credit": "Public domain"
+    },
+    "Pierre-Simon Laplace": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pierre-Simon_de_Laplace.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Simon_de_Laplace.jpg",
+      "credit": "Public-domain engraving"
+    },
+    "Eliakim Hastings Moore": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/E._H._Moore_-_Brady-Handy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:E._H._Moore_-_Brady-Handy.jpg",
+      "credit": "Brady-Handy collection, Library of Congress; historical photograph"
+    },
+    "Hubert Anson Newton": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hubert_A_Newton_Yale_College.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubert_A_Newton_Yale_College.jpg",
+      "credit": "Yale College, 1879; public domain"
+    },
+    "William Hopkins": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/WilliamHopkins.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:WilliamHopkins.jpg",
+      "credit": "Henry William Pickersgill; public domain"
+    },
+    "Nasir al-Din al-Tusi": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nasir_al-Din_al-Tusi_at_observatory.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nasir_al-Din_al-Tusi_at_observatory.jpg",
+      "credit": "Later manuscript depiction, 1562, British Library Or. 3222, f. 105; public domain"
+    }
+  }
 }
