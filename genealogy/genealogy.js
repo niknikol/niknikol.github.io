@@ -28,6 +28,71 @@ const bins=[];for(let lo=1;lo<=maxDist;lo+=5){const hi=Math.min(lo+4,maxDist);bi
 for(const v of chosen.slice(0,8))if(paths.has(v))statBar("g-multiplicity",v,paths.get(v),Math.max(...paths.values()));
 $("g-institution-summary").textContent=uni.length+" universities, representing "+covered+" members of the family tree.";
 const ul=el("ul",undefined,"g-institution-grid");for(const inst of [...data.institutions].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))){const li=el("li"),head=el("span"),a=el("a",inst.name);a.href=inst.source;a.target="_blank";a.rel="noopener noreferrer";head.append(a,el("strong",String(inst.people.length)));li.append(head,el("small",inst.people.join(", ")));ul.append(li)}$("g-institution-list").append(ul);
+
+// Further mathematical invariants of the original genealogy.
+const D=new Map(V.map(v=>[v,descendants(v)]));
+const topologicalOrder=[...V].sort((a,b)=>depth.get(a)-depth.get(b)||a.localeCompare(b));
+const redundant=E.filter(e=>children.get(e.mentor).some(w=>w!==e.student&&D.get(w).has(e.student)));
+const reduced=E.filter(e=>!redundant.includes(e));
+const closureSize=V.reduce((s,v)=>s+D.get(v).size-1,0);
+const reducedChildren=new Map(V.map(v=>[v,[]]));for(const e of reduced)reducedChildren.get(e.mentor).push(e.student);
+const fmt=n=>Number(n).toLocaleString("en-GB");
+function metric(target,label,value){const d=el("div");d.append(el("strong",value),el("span",label));$(target).append(d)}
+function makeTable(target,headings,rows){const table=el("table",undefined,"g-stats-table"),thead=el("thead"),tr=el("tr"),tbody=el("tbody");for(const label of headings)tr.append(el("th",label));thead.append(tr);for(const row of rows){const r=el("tr");for(const value of row)r.append(el("td",value));tbody.append(r)}table.append(thead,tbody);$(target).append(table)}
+function profileLink(v){const bio=data.biographies?.[v];if(!bio?.url)return el("span",v);const a=el("a",v);a.href=bio.url;a.target="_blank";a.rel="noopener noreferrer";return a}
+function mathText(target,tex,display=false){const p=el("p",display?"\\["+tex+"\\]":"\\("+tex+"\\)",display?"g-equation":undefined);$(target).append(p)}
+makeTable("g-graph-comparison",["Graph","Vertices","Edges","First Betti number"],[["Original genealogy",fmt(V.length),fmt(E.length),fmt(E.length-V.length+1)],["Transitive reduction",fmt(V.length),fmt(reduced.length),fmt(reduced.length-V.length+1)],["Transitive closure",fmt(V.length),fmt(closureSize),fmt(closureSize-V.length+1)]]);
+for(const e of redundant){const li=el("li");li.append(profileLink(e.mentor),document.createTextNode(" → "),profileLink(e.student));$("g-redundant-edges").append(li)}
+const common=[...A].filter(v=>B.has(v)),maxCommon=common.filter(v=>!common.some(w=>v!==w&&D.get(v).has(w)));
+const commonGrid=el("div",undefined,"g-common-grid");
+for(const v of maxCommon){const card=el("article"),portrait=data.portraits?.[v],bio=data.biographies?.[v];if(portrait?.url){const img=el("img");img.src=portrait.url;img.alt=v;img.loading="lazy";img.onerror=()=>img.remove();card.append(img)}const body=el("div");body.append(profileLink(v));const date=data.academicDates?.[v];if(date)body.append(el("small",date.year+" · "+date.event));const button=el("button","Trace lineage →","g-trace");button.dataset.person=v;button.setAttribute("data-focus","");body.append(button);card.append(body);commonGrid.append(card)}
+$("g-common-ancestors").append(commonGrid);
+$("g-common-conclusion").textContent=maxCommon.length>1?"There are "+maxCommon.length+" maximal common ancestors of Atiyah and Steer. In particular, their greatest lower bound does not exist, so the genealogical poset is not a meet-semilattice.":"The common ancestry has "+maxCommon.length+" maximal element"+(maxCommon.length===1?".":"s.");
+// Width via maximum bipartite matching of the strict order (Dilworth).
+const matching=new Map();function augment(v,seen){for(const w of D.get(v)){if(w===v||seen.has(w))continue;seen.add(w);if(!matching.has(w)||augment(matching.get(w),seen)){matching.set(w,v);return true}}return false}
+let matchingSize=0;for(const v of topologicalOrder)if(augment(v,new Set()))matchingSize++;
+const width=V.length-matchingSize;
+// Möbius function of all comparable pairs in a topological ordering.
+let nonzeroMobius=0,maxAbsMobius=0,mobiusWitness=null;
+for(const u of topologicalOrder){const m=new Map([[u,1]]);for(const v of topologicalOrder){if(v===u||!D.get(u).has(v))continue;let s=0;for(const [w,value] of m)if(D.get(w).has(v))s+=value;m.set(v,-s)}for(const [v,value] of m){if(value!==0)nonzeroMobius++;if(Math.abs(value)>maxAbsMobius){maxAbsMobius=Math.abs(value);mobiusWitness=[u,v,value]}}}
+$("g-mobius-summary").textContent="For this genealogy, "+fmt(nonzeroMobius)+" of the "+fmt(closureSize+V.length)+" comparable ordered pairs have nonzero Möbius function. The maximum absolute value of the Möbius function is "+maxAbsMobius+".";
+if(mobiusWitness&&maxAbsMobius>1){const p=el("span"," For example, "+mobiusWitness[0]+" and "+mobiusWitness[1]+" give the value "+mobiusWitness[2]+".");$("g-mobius-summary").append(p)}
+// Test for unequal saturated chain lengths between comparable endpoints.
+let unequalChains=null;for(const u of topologicalOrder){const shortest=new Map([[u,0]]),longest=new Map([[u,0]]);for(const v of topologicalOrder){if(!shortest.has(v))continue;for(const w of reducedChildren.get(v)){shortest.set(w,Math.min(shortest.get(w)??Infinity,shortest.get(v)+1));longest.set(w,Math.max(longest.get(w)??-Infinity,longest.get(v)+1))}}for(const [v,a] of shortest){const b=longest.get(v);if(a!==b){unequalChains=[u,v,a,b];break}}if(unequalChains)break}
+metric("g-poset-invariants","Width (largest antichain)",fmt(width));metric("g-poset-invariants","Height (vertices in longest chain)",fmt(depth.get(root)+1));metric("g-poset-invariants","Covering relations",fmt(reduced.length));metric("g-poset-invariants","Comparable ordered pairs, including equality",fmt(closureSize+V.length));metric("g-poset-invariants","Nonzero Möbius values",fmt(nonzeroMobius));metric("g-poset-invariants","Maximum absolute Möbius value",fmt(maxAbsMobius));
+$("g-rank-example").textContent=unequalChains?"For example, between "+unequalChains[0]+" and "+unequalChains[1]+" there are saturated chains of lengths "+unequalChains[2]+" and "+unequalChains[3]+". Thus the poset admits no rank function increasing by one along every covering relation.":"All intervals tested have saturated chains of equal length.";
+const b1=E.length-V.length+1;
+metric("g-topology-invariants","Euler characteristic",V.length-E.length);metric("g-topology-invariants","First Betti number",b1);metric("g-topology-invariants","Connected components",1);
+const homology=$("g-homology-text");homology.textContent="In particular, \\(H_1(G;\\mathbb Z)\\cong\\mathbb Z^{"+b1+"}\\), and \\(G\\) is homotopy equivalent to a bouquet of "+b1+" circles.";
+const bouquet=node("svg",{viewBox:"0 0 360 260",class:"g-bouquet-svg",role:"img","aria-label":"A bouquet of "+b1+" circles"});for(let i=0;i<b1;i++){const angle=360*i/b1;bouquet.append(node("path",{d:"M0 0 C-15 -34 -20 -99 0 -110 C20 -99 15 -34 0 0",transform:"translate(180 130) rotate("+angle+")",fill:"none",stroke:"#648d80","stroke-width":"1.3"}))}bouquet.append(node("circle",{cx:180,cy:130,r:4.5,fill:"#315f55"}));$("g-bouquet").append(bouquet,el("p","A bouquet of "+b1+" circles: the homotopy type of the original graph.","g-stat-caption"));
+// Complete path generating polynomial and centralities.
+const polys=new Map();for(const v of [...topologicalOrder].reverse()){const a=[];if(v===root)a[0]=1;else for(const w of children.get(v)){const b=polys.get(w);for(let j=0;j<b.length;j++)a[j+1]=(a[j+1]||0)+(b[j]||0)}polys.set(v,a)}
+const counts=[];for(const r of roots){const a=polys.get(r);for(let j=0;j<a.length;j++)counts[j]=(counts[j]||0)+(a[j]||0)}
+const firstLength=counts.findIndex(n=>n>0),lastLength=counts.length-1,peak=Math.max(...counts.filter(Number.isFinite)),modeLengths=Array.from({length:counts.length},(_,i)=>i).filter(i=>counts[i]===peak);
+const pathMean=counts.reduce((s,n,i)=>s+(n||0)*i,0)/total;
+metric("g-path-invariants","Mean length of a complete lineage",pathMean.toFixed(2));metric("g-path-invariants","Most frequent length",modeLengths.join(", "));metric("g-path-invariants","Shortest complete lineage",firstLength);metric("g-path-invariants","Longest complete lineages",fmt(counts[lastLength]));
+const hist=node("svg",{viewBox:"0 0 800 285",class:"g-histogram-svg",role:"img","aria-label":"Number of complete lineages by length, from "+firstLength+" to "+lastLength+" generations"}),left=43,right=14,base=240,plotHeight=209,step=(800-left-right)/(lastLength-firstLength+1);
+const yMax=Math.max(10,Math.ceil(peak/10)*10);for(let y=0;y<=yMax;y+=Math.max(1,yMax/4)){const yy=base-y/yMax*plotHeight;hist.append(node("line",{x1:left,y1:yy,x2:800-right,y2:yy,stroke:"#dce5df","stroke-width":1}),node("text",{x:left-7,y:yy+4,"text-anchor":"end",class:"g-hist-tick"},Math.round(y)))}
+for(let i=firstLength;i<=lastLength;i++){const n=counts[i]||0,x=left+(i-firstLength)*step,barH=n/yMax*plotHeight;const bar=node("rect",{x:x+1.5,y:base-barH,width:Math.max(1,step-3),height:barH,rx:1,fill:i===modeLengths[0]?"#315f55":"#81a99b"});bar.append(node("title",{},i+" generations: "+n+" paths"));hist.append(bar);if(i===firstLength||i===lastLength||i%5===0)hist.append(node("text",{x:x+step/2,y:base+17,"text-anchor":"middle",class:"g-hist-tick"},i))}
+hist.append(node("text",{x:420,y:278,"text-anchor":"middle",class:"g-hist-tick"},"Generations"),node("text",{x:13,y:132,transform:"rotate(-90 13 132)","text-anchor":"middle",class:"g-hist-tick"},"Paths"));$("g-path-length-chart").append(hist);
+const terms=Array.from({length:counts.length},(_,i)=>[i,counts[i]||0]).filter(x=>x[1]>0).map(([i,n])=>(n===1?"":n)+(i===0?"":i===1?"t":"t^{"+i+"}"));const rows=[];for(let i=0;i<terms.length;i+=5)rows.push((i===0?"F(t)&=":"&\\phantom{=}{}+")+terms.slice(i,i+5).join("+"));mathText("g-path-polynomial","\\begin{aligned}"+rows.join("\\\\")+"\\end{aligned}",true);
+mathText("g-path-polynomial","F(1)="+total+",\\quad\\deg F="+lastLength);
+const fromRoots=new Map();for(const v of topologicalOrder)fromRoots.set(v,parents.get(v).length?parents.get(v).reduce((s,w)=>s+fromRoots.get(w),0):1);
+const flow=new Map(V.map(v=>[v,fromRoots.get(v)*paths.get(v)]));
+const centralNames=["Nigel Hitchin","Nasir al-Din al-Tusi","Gregory Chioniades","Oswald Veblen","Avicenna (Ibn Sina)","Omar Khayyam","Michael Atiyah","Georgios Gemistos Plethon","Leonhard Euler","Gottfried Wilhelm Leibniz","Nicolaus Copernicus","Isaac Newton"];
+for(const v of centralNames){if(!flow.has(v))continue;const n=flow.get(v),d=el("div",undefined,"g-bar g-centrality-bar"),track=el("span"),bar=el("i"),value=el("strong",(100*n/total).toFixed(1)+"%");bar.style.width=100*n/total+"%";track.append(bar);d.title=fmt(n)+" of "+fmt(total)+" complete paths";d.append(profileLink(v),track,value);$("g-centrality").append(d)}
+$("g-centrality-insight").textContent=flow.has("Nasir al-Din al-Tusi")?"One rather striking observation is that "+(100*flow.get("Nasir al-Din al-Tusi")/total).toFixed(1)+"% of my complete genealogical paths pass through Nasir al-Din al-Tusi.":"";
+const dom=topologicalOrder.filter(v=>flow.get(v)===total);$("g-dominators").textContent="The dominators of my vertex in this sense are "+dom.join(", ")+".";
+// Enumerate the longest complete lineages (with a display limit for future growth).
+const longPaths=[],pathLimit=20;
+function traceLongest(v,k,p){if(longPaths.length>=pathLimit)return;if(k===0){if(v===root)longPaths.push(p);return}for(const w of children.get(v))if((polys.get(w)[k-1]||0)>0)traceLongest(w,k-1,[...p,w])}
+for(const r of roots)if(polys.get(r)[lastLength]>0)traceLongest(r,lastLength,[r]);
+$("g-longest-intro").textContent="There "+(counts[lastLength]===1?"is one complete lineage":"are "+fmt(counts[lastLength])+" complete lineages")+" of maximum length "+lastLength+" ("+(lastLength+1)+" mathematicians in each).";
+if(longPaths.length){const route=longPaths[0],preview=el("ol",undefined,"g-lineage-preview");const picks=[...new Set([0,1,3,8,10,16,22,35,38,41,43,44,45,46,47,48,route.length-1].filter(i=>i<route.length))].sort((a,b)=>a-b);let prev=-1;for(const i of picks){if(prev>=0&&i-prev>1)preview.append(el("li",(i-prev-1)+" intermediate generations","g-lineage-omitted"));const li=el("li"),person=route[i],portrait=data.portraits?.[person];if(portrait?.url){const img=el("img");img.src=portrait.url;img.alt="";img.loading="lazy";img.onerror=()=>img.remove();li.append(img)}li.append(profileLink(person));preview.append(li);prev=i}$("g-longest-preview").append(preview)}
+const routeGrid=el("div",undefined,"g-longest-grid");for(let i=0;i<longPaths.length;i++){const card=el("div",undefined,"g-longest-card"),list=el("ol",undefined,"g-longest-list");card.append(el("h4","Lineage "+(i+1)));for(const v of longPaths[i]){const li=el("li");li.append(profileLink(v));const date=data.academicDates?.[v];if(date)li.append(el("small",date.year));list.append(li)}card.append(list);routeGrid.append(card)}$("g-longest-paths").append(routeGrid);
+$("g-longest-toggle").textContent="View "+(longPaths.length===counts[lastLength]?"all "+longPaths.length:"the first "+longPaths.length)+" longest lineages";
+if(typeof renderMathInElement==="function")renderMathInElement($("graph-theory"));
+
 for(const v of V){const o=el("option");o.value=v;$("g-names").append(o)}
 function distances(v,adj){const d=new Map([[v,0]]),q=[v];for(let i=0;i<q.length;i++){const x=q[i];for(const p of adj.get(x)||[])if(!d.has(p)){d.set(p,d.get(x)+1);q.push(p)}}return d}
 let selected=root,focus=false,highlight=false,scale=1,W=1000,H=1000,baseW=1000,baseH=1000,positions=new Map();
