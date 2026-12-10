@@ -3881,5 +3881,196 @@
     "https://davidjosephwatkins.com/lineage/",
     "https://mathshistory.st-andrews.ac.uk/",
     "https://ismi.mpiwg-berlin.mpg.de/biography/Chioniades_BEA.htm"
+  ],
+  "institutions": [
+    {
+      "name": "University of Toronto",
+      "people": [
+        "Nikita Nikolaev"
+      ],
+      "source": "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=228802",
+      "kind": "university"
+    },
+    {
+      "name": "University of Oxford",
+      "people": [
+        "Marco Gualtieri",
+        "Nigel Hitchin",
+        "Brian Steer",
+        "Ioan James"
+      ],
+      "source": "https://www.math.stonybrook.edu/genealogy/SimonDonaldson-Genealogy.pdf",
+      "kind": "university"
+    },
+    {
+      "name": "University of Cambridge",
+      "people": [
+        "Michael Atiyah",
+        "Edmund Taylor Whittaker",
+        "Andrew Russell Forsyth",
+        "George Howard Darwin",
+        "Arthur Cayley",
+        "William Hopkins",
+        "Isaac Newton",
+        "Isaac Barrow",
+        "Isaac Todhunter",
+        "Adam Sedgwick",
+        "Edward Routh",
+        "Roger Cotes",
+        "Robert Smith"
+      ],
+      "source": "https://webhomes.maths.ed.ac.uk/~v1ranick/atiyaha.pdf",
+      "kind": "university"
+    },
+    {
+      "name": "University of Edinburgh",
+      "people": [
+        "William V. D. Hodge"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Hodge/",
+      "kind": "university"
+    },
+    {
+      "name": "Princeton University",
+      "people": [
+        "J. H. C. Whitehead"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Whitehead_Henry/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Chicago",
+      "people": [
+        "Oswald Veblen"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Veblen/",
+      "kind": "university"
+    },
+    {
+      "name": "Yale University",
+      "people": [
+        "Eliakim Hastings Moore",
+        "Hubert Anson Newton"
+      ],
+      "source": "https://tony-cai.com/genealogy/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Basel",
+      "people": [
+        "Leonhard Euler",
+        "Johann Bernoulli",
+        "Jacob Bernoulli"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Altdorf",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Wittenberg",
+      "people": [
+        "Georg Joachim Rheticus"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Rheticus/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Ferrara",
+      "people": [
+        "Nicolaus Copernicus"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Leipzig",
+      "people": [
+        "Erhard Weigel",
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Vienna",
+      "people": [
+        "Johannes Regiomontanus",
+        "Georg von Peuerbach"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Regiomontanus/",
+      "kind": "university"
+    },
+    {
+      "name": "Leiden University",
+      "people": [
+        "Christiaan Huygens"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Caen",
+      "people": [
+        "Pierre-Simon Laplace"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Pisa",
+      "people": [
+        "Galileo Galilei"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Kraków",
+      "people": [
+        "Nicolaus Copernicus"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Bologna",
+      "people": [
+        "Nicolaus Copernicus"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Padua",
+      "people": [
+        "Nicolaus Copernicus"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+      "kind": "university"
+    },
+    {
+      "name": "University of Jena",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "kind": "university"
+    },
+    {
+      "name": "École Polytechnique",
+      "people": [
+        "Michel Chasles",
+        "Siméon Denis Poisson"
+      ],
+      "source": "https://tony-cai.com/genealogy/",
+      "kind": "higher school"
+    }
   ]
 }
