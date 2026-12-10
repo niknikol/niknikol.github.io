@@ -1,7 +1,7 @@
 "use strict";
 (async()=>{
 const $=id=>document.getElementById(id),root="Nikita Nikolaev",ns="http://www.w3.org/2000/svg";
-const data=await fetch("genealogy/data.json?v=20261210t").then(r=>{if(!r.ok)throw Error("Dataset unavailable");return r.json()});
+const data=await fetch("genealogy/data.json?v=20261210u").then(r=>{if(!r.ok)throw Error("Dataset unavailable");return r.json()});
 const V=data.vertices,E=data.edges,parents=new Map(V.map(v=>[v,[]])),children=new Map(V.map(v=>[v,[]]));
 for(const e of E){parents.get(e.student).push(e.mentor);children.get(e.mentor).push(e.student)}
 function reach(start,adj){const s=new Set(),q=[start];while(q.length){const v=q.pop();if(s.has(v))continue;s.add(v);q.push(...(adj.get(v)||[]))}return s}
@@ -10,10 +10,10 @@ function rank(v){if(depth.has(v))return depth.get(v);const p=parents.get(v);cons
 function multiplicity(v){if(paths.has(v))return paths.get(v);const c=children.get(v);const n=v===root?1:c.reduce((a,b)=>a+multiplicity(b),0);paths.set(v,n);return n}
 V.forEach(v=>{rank(v);multiplicity(v)});
 const roots=V.filter(v=>!parents.get(v).length),total=roots.reduce((n,v)=>n+paths.get(v),0),A=ancestors("Michael Atiyah"),B=ancestors("Brian Steer"),shared=[...A].filter(v=>B.has(v)).length;
-$("g-ancestors").textContent=V.length-1;$("g-depth").textContent=depth.get(root);$("g-paths").textContent=total.toLocaleString("en-GB");$("g-edges").textContent=E.length;$("g-roots").textContent=roots.length;$("g-universities").textContent=data.institutions.filter(i=>i.kind==="university").length+"+";$("g-multi").textContent=V.filter(v=>parents.get(v).length>1).length;
+$("g-ancestors").textContent=V.length-1;$("g-depth").textContent=depth.get(root);$("g-paths").textContent=total.toLocaleString("en-GB");$("g-edges").textContent=E.length;$("g-roots").textContent=roots.length;$("g-universities").textContent=data.institutions.length;$("g-multi").textContent=V.filter(v=>parents.get(v).length>1).length;
 function el(tag,txt,cl){const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cl)e.className=cl;return e}
 const dsAll=distances(root,parents),ancestorDistances=V.filter(v=>v!==root).map(v=>dsAll.get(v)),multi=V.filter(v=>v!==root&&parents.get(v).length>1).length,mean=ancestorDistances.reduce((a,b)=>a+b,0)/ancestorDistances.length,maxDist=Math.max(...ancestorDistances),uni=data.institutions.filter(i=>i.kind==="university"),covered=new Set(data.institutions.flatMap(i=>i.people)).size;
-for(const [label,n] of [["Vertices (mathematicians)",V.length],["Edges (academic relationships)",E.length],["Ancestral roots",roots.length],["Generations in longest lineage",depth.get(root)],["Complete ancestral paths",total],["Mean shortest distance",mean.toFixed(2)],["Maximum shortest distance",maxDist],["Ancestors with multiple advisors",multi],["Proportion with multiple advisors",(100*multi/(V.length-1)).toFixed(1)+"%"]]){const d=el("div");d.append(el("strong",n),el("span",label));$("g-invariants").append(d)}
+for(const [label,n] of [["Vertices (individuals)",V.length],["Edges (academic relationships)",E.length],["Ancestral roots",roots.length],["Length of longest directed path",depth.get(root)],["Complete ancestral paths",total],["Mean shortest distance",mean.toFixed(2)],["Maximum shortest distance",maxDist],["Ancestors with multiple recorded advisors",multi],["Proportion with multiple recorded advisors",(100*multi/(V.length-1)).toFixed(1)+"%"]]){const d=el("div");d.append(el("strong",n),el("span",label));$("g-invariants").append(d)}
 const uniqueA=A.size-shared,uniqueB=B.size-shared,union=uniqueA+shared+uniqueB;
 // Area-proportional two-set Venn diagram; solve lens area for centre separation.
 const rA=Math.sqrt(A.size/Math.PI),rB=Math.sqrt(B.size/Math.PI);
@@ -73,7 +73,7 @@ const polys=new Map();for(const v of [...topologicalOrder].reverse()){const a=[]
 const counts=[];for(const r of roots){const a=polys.get(r);for(let j=0;j<a.length;j++)counts[j]=(counts[j]||0)+(a[j]||0)}
 const firstLength=counts.findIndex(n=>n>0),lastLength=counts.length-1,peak=Math.max(...counts.filter(Number.isFinite)),modeLengths=Array.from({length:counts.length},(_,i)=>i).filter(i=>counts[i]===peak);
 const pathMean=counts.reduce((s,n,i)=>s+(n||0)*i,0)/total;
-metric("g-path-invariants","Mean length of a complete lineage",pathMean.toFixed(2));metric("g-path-invariants","Most frequent length",modeLengths.join(", "));metric("g-path-invariants","Shortest complete lineage",firstLength);metric("g-path-invariants","Longest complete lineages",fmt(counts[lastLength]));
+metric("g-path-invariants","Mean length of a complete lineage",pathMean.toFixed(2));metric("g-path-invariants","Most frequent length",modeLengths.join(", "));metric("g-path-invariants","Shortest complete lineage",firstLength);metric("g-path-invariants","Number of longest complete lineages",fmt(counts[lastLength]));
 const hist=node("svg",{viewBox:"0 0 800 285",class:"g-histogram-svg",role:"img","aria-label":"Number of complete lineages by length, from "+firstLength+" to "+lastLength+" generations"}),left=43,right=14,base=240,plotHeight=209,step=(800-left-right)/(lastLength-firstLength+1);
 const yMax=Math.max(10,Math.ceil(peak/10)*10);for(let y=0;y<=yMax;y+=Math.max(1,yMax/4)){const yy=base-y/yMax*plotHeight;hist.append(node("line",{x1:left,y1:yy,x2:800-right,y2:yy,stroke:"#dce5df","stroke-width":1}),node("text",{x:left-7,y:yy+4,"text-anchor":"end",class:"g-hist-tick"},Math.round(y)))}
 for(let i=firstLength;i<=lastLength;i++){const n=counts[i]||0,x=left+(i-firstLength)*step,barH=n/yMax*plotHeight;const bar=node("rect",{x:x+1.5,y:base-barH,width:Math.max(1,step-3),height:barH,rx:1,fill:i===modeLengths[0]?"#315f55":"#81a99b"});bar.append(node("title",{},i+" generations: "+n+" paths"));hist.append(bar);if(i===firstLength||i===lastLength||i%5===0)hist.append(node("text",{x:x+step/2,y:base+17,"text-anchor":"middle",class:"g-hist-tick"},i))}
@@ -85,7 +85,7 @@ const flow=new Map(V.map(v=>[v,fromRoots.get(v)*paths.get(v)]));
 const centralNames=["Nigel Hitchin","Nasir al-Din al-Tusi","Gregory Chioniades","Oswald Veblen","Avicenna (Ibn Sina)","Omar Khayyam","Michael Atiyah","Georgios Gemistos Plethon","Leonhard Euler","Gottfried Wilhelm Leibniz","Nicolaus Copernicus","Isaac Newton"];
 for(const v of centralNames){if(!flow.has(v))continue;const n=flow.get(v),d=el("div",undefined,"g-bar g-centrality-bar"),track=el("span"),bar=el("i"),value=el("strong",(100*n/total).toFixed(1)+"%");bar.style.width=100*n/total+"%";track.append(bar);d.title=fmt(n)+" of "+fmt(total)+" complete paths";d.append(profileLink(v),track,value);$("g-centrality").append(d)}
 $("g-centrality-insight").textContent=flow.has("Nasir al-Din al-Tusi")?"One rather striking observation is that "+(100*flow.get("Nasir al-Din al-Tusi")/total).toFixed(1)+"% of my complete genealogical paths pass through Nasir al-Din al-Tusi.":"";
-const dom=topologicalOrder.filter(v=>flow.get(v)===total);$("g-dominators").textContent="The dominators of my vertex in this sense are "+dom.join(", ")+".";
+const dom=topologicalOrder.filter(v=>flow.get(v)===total);$("g-dominators").textContent= "The vertices of the genealogy which dominate my vertex are "+dom.join(", ")+".";
 // Enumerate the longest complete lineages (with a display limit for future growth).
 const longPaths=[],pathLimit=20;
 function traceLongest(v,k,p){if(longPaths.length>=pathLimit)return;if(k===0){if(v===root)longPaths.push(p);return}for(const w of children.get(v))if((polys.get(w)[k-1]||0)>0)traceLongest(w,k-1,[...p,w])}
