@@ -26,7 +26,7 @@ for(const v of chosen){if(!paths.has(v))continue;const tr=el("tr"),name=el("td")
 function statBar(target,label,value,max){const d=el("div",undefined,"g-bar"),track=el("span"),bar=el("i");bar.style.width=(100*value/Math.max(1,max))+"%";track.append(bar);d.append(el("span",label),track,el("strong",value));$(target).append(d)}
 const bins=[];for(let lo=1;lo<=maxDist;lo+=5){const hi=Math.min(lo+4,maxDist);bins.push([lo+"–"+hi,ancestorDistances.filter(n=>n>=lo&&n<=hi).length])}for(const [label,n] of bins)statBar("g-distance-distribution",label+" generations",n,Math.max(...bins.map(x=>x[1])));
 for(const v of chosen.slice(0,8))if(paths.has(v))statBar("g-multiplicity",v,paths.get(v),Math.max(...paths.values()));
-$("g-institution-summary").textContent=uni.length+" universities and École Polytechnique, representing "+covered+" members of the family tree.";
+$("g-institution-summary").textContent=uni.length+" universities, representing "+covered+" members of the family tree.";
 const ul=el("ul",undefined,"g-institution-grid");for(const inst of [...data.institutions].sort((a,b)=>b.people.length-a.people.length||a.name.localeCompare(b.name))){const li=el("li"),head=el("span"),a=el("a",inst.name);a.href=inst.source;a.target="_blank";a.rel="noopener noreferrer";head.append(a,el("strong",String(inst.people.length)));li.append(head,el("small",inst.people.join(", ")));ul.append(li)}$("g-institution-list").append(ul);
 for(const v of V){const o=el("option");o.value=v;$("g-names").append(o)}
 function distances(v,adj){const d=new Map([[v,0]]),q=[v];for(let i=0;i<q.length;i++){const x=q[i];for(const p of adj.get(x)||[])if(!d.has(p)){d.set(p,d.get(x)+1);q.push(p)}}return d}
