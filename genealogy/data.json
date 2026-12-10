@@ -176,7 +176,6 @@
     "Oswald Veblen",
     "Paolo da Venezia",
     "Paul Wittich",
-    "Pelope",
     "Peter Werenfels",
     "Petrus Curtius",
     "Petrus Ramus",
@@ -3424,18 +3423,6 @@
       ]
     },
     {
-      "mentor": "Pelope",
-      "student": "Niccolò Leoniceno",
-      "kind": "historical",
-      "sourceKeys": "M",
-      "sources": [
-        {
-          "label": "Mathematics Genealogy Project, Academic Genealogy of Nikita Nikolaev (June 2023; chart supplied by MGP)",
-          "url": "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=228802"
-        }
-      ]
-    },
-    {
       "mentor": "Peter Werenfels",
       "student": "Jacob Bernoulli",
       "kind": "historical",
@@ -3608,6 +3595,10 @@
         {
           "label": "Mathematics Genealogy Project, Academic Genealogy of Nikita Nikolaev (June 2023; chart supplied by MGP)",
           "url": "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=228802"
+        },
+        {
+          "label": "Treccani, Paolo Pellegrini (2013): this teacher–student relationship has not been confirmed; retained provisionally from MGP",
+          "url": "https://www.treccani.it/enciclopedia/niccolo-da-lonigo_(Dizionario-Biografico)/"
         }
       ]
     },
@@ -5221,10 +5212,6 @@
       "url": "https://en.wikipedia.org/w/index.php?search=Ognibene%20Bonisoli%20da%20Lonigo",
       "type": "search"
     },
-    "Pelope": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Pelope",
-      "type": "search"
-    },
     "Pietro Roccabonella": {
       "url": "https://en.wikipedia.org/w/index.php?search=Pietro%20Roccabonella",
       "type": "search"
@@ -5524,9 +5511,9 @@
       "credit": "Anonymous 16th-century portrait; public domain"
     },
     "Thomas Cranmer": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cranmer.png?width=160",
-      "source": "https://commons.wikimedia.org/wiki/File:Thomas_Cranmer.png",
-      "credit": "Unknown artist; public domain; posthumous portrait"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cranmer_by_Gerlach_Flicke.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_Cranmer_by_Gerlach_Flicke.jpg",
+      "credit": "Gerlach Flicke, 1545; National Portrait Gallery, London; public domain"
     },
     "Joseph Justus Scaliger": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JJScaliger.jpg?width=160",
@@ -6558,8 +6545,9 @@
       "event": "Academic date listed in the 2023 MGP chart"
     },
     "Niccolò Leoniceno": {
-      "year": "1446",
-      "event": "Academic date listed in the 2023 MGP chart"
+      "year": "1453",
+      "event": "Graduation, Padua (reported by his student Antonio Musa Brasavola; no official record survives)",
+      "source": "https://www.treccani.it/enciclopedia/niccolo-da-lonigo_(Dizionario-Biografico)/"
     },
     "Johannes Volmar": {
       "year": "1515",
@@ -6666,7 +6654,7 @@
       "event": "Academic date listed in the 2023 MGP chart"
     },
     "Nicole Oresme": {
-      "year": "1341–42",
+      "year": "by 1341–42",
       "event": "Master of Arts, Paris",
       "source": "https://plato.stanford.edu/entries/nicole-oresme/"
     },
@@ -6932,7 +6920,8 @@
     "https://www.studylight.org/encyclopedias/eng/she/d/dubourg-anne.html",
     "https://plato.stanford.edu/archives/sum2024/entries/al-din-al-razi/",
     "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Dawson,_John",
-    "https://ismi.mpiwg-berlin.mpg.de/index.php/biography/Shams_al-Din_al-Bukhari_BEA.htm"
+    "https://ismi.mpiwg-berlin.mpg.de/index.php/biography/Shams_al-Din_al-Bukhari_BEA.htm",
+    "https://www.treccani.it/enciclopedia/niccolo-da-lonigo_(Dizionario-Biografico)/"
   ],
   "institutions": [
     {
@@ -7650,6 +7639,12 @@
       "student": "Johann Bernoulli",
       "reason": "Johann participated in the Parisian circle of Malebranche; Jacob is documented as studying with the Cartesian scholars led by Malebranche. The direct genealogical link is retained to Jacob.",
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/"
+    },
+    {
+      "mentor": "Pelope",
+      "student": "Niccolò Leoniceno",
+      "reason": "Removed: Pelope was a teacher of Galen in antiquity; the supposed relationship to the Renaissance physician is an explicitly identified historical error.",
+      "url": "https://www.treccani.it/enciclopedia/niccolo-da-lonigo_(Dizionario-Biografico)/"
     }
   ],
   "mgpAcademicRecords": {
