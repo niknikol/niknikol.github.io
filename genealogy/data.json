@@ -5833,11 +5833,6 @@
       "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Girolamo_Aleandro%2C_aartsbisschop_van_Brindisi%2C_RP-P-H-B-29.jpg",
       "credit": "Agostino Veneziano, Rijksmuseum; historical engraving"
     },
-    "Alexander Hegius": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Hegius.jpeg?width=160",
-      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Hegius.jpeg",
-      "credit": "Obbe, photograph of an imaginative portrait on the Latin School facade (2013); not an authentic likeness; CC BY-SA 3.0"
-    },
     "Jacobus Latomus": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacobus_Latomus_Theologus.png?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Jacobus_Latomus_Theologus.png",
@@ -5932,6 +5927,41 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vettore_Trincavelli.jpg?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Vettore_Trincavelli.jpg",
       "credit": "Historical portrait of Vettore Trincavelli; see source for reuse information"
+    },
+    "Martinus Schoock": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martinus_Schoock_1614-1669.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Martinus_Schoock_1614-1669.jpg",
+      "credit": "Unknown artist, c. 1650; historical portrait reproduced on a 1984 book cover; public domain"
+    },
+    "Immanuel Tremellius": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Tremellius.PNG?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Immanuel_Tremellius.PNG",
+      "credit": "Unknown artist, possibly 16th century; Digitaler Portraitindex / Austrian National Library; public domain"
+    },
+    "Wolferd Senguerd": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolferdus-Senguerdius.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Wolferdus-Senguerdius.jpg",
+      "credit": "Unknown artist, c. 1700; Bodel Nijenhuis collection, Leiden University Library, BN 1302; public domain"
+    },
+    "Johannes von Andernach": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Guenther_(Guinter)._Woodcut_by_T._Stimmer%2C_1590._Wellcome_V0002438.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Johann_Guenther_(Guinter)._Woodcut_by_T._Stimmer%2C_1590._Wellcome_V0002438.jpg",
+      "credit": "Tobias Stimmer, 1590, historical posthumous woodcut; Wellcome Collection V0002438; see file page for licence"
+    },
+    "Gasparino da Barzizza": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barzizza-gasparino-salvioni-anton-fritz-1723.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Barzizza-gasparino-salvioni-anton-fritz-1723.jpg",
+      "credit": "Historical posthumous portrait published 1723; University of Mannheim digital collection; public domain"
+    },
+    "Melchior Wolmar": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melchior_Volmari_(Kupferstich_17Jh).jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Melchior_Volmari_(Kupferstich_17Jh).jpg",
+      "credit": "Anonymous 17th-century posthumous engraving; public domain"
+    },
+    "Bartholomäus Schwendendörffer": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allegorisch_portret_van_Bartholom%C3%A4us_Leonhard_Schwendend%C3%B6rffer%2C_RP-P-1914-1773.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Allegorisch_portret_van_Bartholom%C3%A4us_Leonhard_Schwendend%C3%B6rffer%2C_RP-P-1914-1773.jpg",
+      "credit": "Historical allegorical portrait print, Rijksmuseum RP-P-1914-1773; see file page for reuse terms"
     }
   },
   "academicDates": {
