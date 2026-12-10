@@ -2993,7 +2993,7 @@
       "type": "biography"
     },
     "Georgios Gemistos Plethon": {
-      "url": "https://en.wikipedia.org/wiki/Gemistus_Pletho",
+      "url": "https://en.wikipedia.org/wiki/Gemistos_Plethon",
       "type": "biography"
     },
     "Georgius Hermonymus": {
@@ -3593,6 +3593,293 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Rheticus/Rheticus.jpeg",
       "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Rheticus/poster/lived/",
       "credit": "MacTutor History of Mathematics, University of St Andrews; historical depiction"
+    },
+    "Georgios Gemistos Plethon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Gemistos_Plethon_in_fresco_Procession_of_the_Youngest_King%2C_Firenze%2C_22Z3699x.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gemistos_Plethon_in_fresco_Procession_of_the_Youngest_King,_Firenze,_22Z3699x.jpg",
+      "credit": "Benozzo Gozzoli, Magi Chapel fresco, 1459–1464; photograph and reuse details on source page"
+    },
+    "Nikita Nikolaev": {
+      "url": "../mugshot.png",
+      "source": "https://niknikol.github.io/",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Marco Gualtieri": {
+      "url": "https://www.math.toronto.edu/mgualt/imgs/marco.jpg",
+      "source": "https://www.math.toronto.edu/mgualt/",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Nigel Hitchin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nigel_Hitchin_2004.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nigel_Hitchin_2004.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Michael Atiyah": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Michael_Francis_Atiyah.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Francis_Atiyah.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "William V. D. Hodge": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/William_Vallance_Douglas_Hodge_(DPJ_-_b01dbz97ze).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Vallance_Douglas_Hodge_(DPJ_-_b01dbz97ze).jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Oswald Veblen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/OswaldVeblen1915.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:OswaldVeblen1915.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "George Howard Darwin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sir_George_Howard_Darwin_by_Mark_Gertler_1912.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_George_Howard_Darwin_by_Mark_Gertler_1912.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Arthur Cayley": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arthur_Cayley.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_Cayley.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Isaac Newton": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Portrait_of_Sir_Isaac_Newton%2C_1689.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton%2C_1689.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Joseph-Louis Lagrange": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Joseph_Louis_Lagrange.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_Louis_Lagrange.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Galileo Galilei": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Galileo.arp.300pix.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Galileo.arp.300pix.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Leonhard Euler": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Leonhard_Euler.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonhard_Euler.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Gottfried Wilhelm Leibniz": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gottfried_Wilhelm_Leibniz%2C_Bernhard_Christoph_Francke.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Nicolaus Copernicus": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Nikolaus_Kopernikus_MOT.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+      "credit": "See portrait credits on the genealogy page"
+    },
+    "Avicenna (Ibn Sina)": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_of_Avicenna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Avicenna.jpg",
+      "credit": "See portrait credits on the genealogy page"
     }
-  }
+  },
+  "academicDates": {
+    "Nikita Nikolaev": {
+      "year": "2018",
+      "event": "PhD, Toronto"
+    },
+    "Marco Gualtieri": {
+      "year": "2004",
+      "event": "DPhil, Oxford"
+    },
+    "Nigel Hitchin": {
+      "year": "1972",
+      "event": "DPhil, Oxford"
+    },
+    "Brian Steer": {
+      "year": "1961",
+      "event": "DPhil, Oxford"
+    },
+    "Michael Atiyah": {
+      "year": "1955",
+      "event": "PhD, Cambridge"
+    },
+    "Ioan James": {
+      "year": "1953",
+      "event": "DPhil, Oxford"
+    },
+    "William V. D. Hodge": {
+      "year": "1923",
+      "event": "Graduation, Edinburgh"
+    },
+    "J. H. C. Whitehead": {
+      "year": "1930",
+      "event": "PhD, Princeton"
+    },
+    "Edmund Taylor Whittaker": {
+      "year": "1895",
+      "event": "Cambridge graduation"
+    },
+    "Oswald Veblen": {
+      "year": "1903",
+      "event": "PhD, Chicago"
+    },
+    "Andrew Russell Forsyth": {
+      "year": "1881",
+      "event": "Cambridge graduation"
+    },
+    "George Howard Darwin": {
+      "year": "1871",
+      "event": "MA, Cambridge"
+    },
+    "Eliakim Hastings Moore": {
+      "year": "1885",
+      "event": "PhD, Yale"
+    },
+    "Arthur Cayley": {
+      "year": "1842",
+      "event": "BA, Cambridge"
+    },
+    "Hubert Anson Newton": {
+      "year": "1850",
+      "event": "BA, Yale"
+    },
+    "William Hopkins": {
+      "year": "1830",
+      "event": "MA, Cambridge"
+    },
+    "Michel Chasles": {
+      "year": "1814",
+      "event": "École Polytechnique"
+    },
+    "Isaac Newton": {
+      "year": "1668",
+      "event": "MA, Cambridge"
+    },
+    "Siméon Denis Poisson": {
+      "year": "1800",
+      "event": "École Polytechnique"
+    },
+    "Isaac Barrow": {
+      "year": "1648",
+      "event": "BA, Cambridge"
+    },
+    "Joseph-Louis Lagrange": {
+      "year": "1755",
+      "event": "First professorship, Turin"
+    },
+    "Pierre-Simon Laplace": {
+      "year": "1769",
+      "event": "Early teaching career, Paris"
+    },
+    "Galileo Galilei": {
+      "year": "c. 1583",
+      "event": "Mathematical studies under Ostilio Ricci"
+    },
+    "Leonhard Euler": {
+      "year": "1726",
+      "event": "Academic genealogy date; Basel"
+    },
+    "Johann Bernoulli": {
+      "year": "1694",
+      "event": "Doctorate in medicine, Basel"
+    },
+    "Gottfried Wilhelm Leibniz": {
+      "year": "1666",
+      "event": "Doctorate in law, Altdorf"
+    },
+    "Jacob Bernoulli": {
+      "year": "1676",
+      "event": "Theology degree, Basel"
+    },
+    "Georg Joachim Rheticus": {
+      "year": "1536",
+      "event": "MA, Wittenberg"
+    },
+    "Nicolaus Copernicus": {
+      "year": "1503",
+      "event": "Doctorate in canon law, Ferrara"
+    },
+    "Georgios Gemistos Plethon": {
+      "year": "c. 1380s",
+      "event": "Approximate period of early philosophical formation"
+    },
+    "Gregory Chioniades": {
+      "year": "c. 1296",
+      "event": "Astronomical studies in Tabriz"
+    },
+    "Nasir al-Din al-Tusi": {
+      "year": "c. 1220s",
+      "event": "Approximate period of advanced studies"
+    },
+    "Kamal al-Din Ibn Yunus": {
+      "year": "c. 1180s",
+      "event": "Approximate period of early scholarly career"
+    },
+    "Omar Khayyam": {
+      "year": "c. 1070",
+      "event": "Early algebraic research"
+    },
+    "Bahmanyar ibn al-Marzuban": {
+      "year": "11th century",
+      "event": "Studies under Avicenna"
+    },
+    "Avicenna (Ibn Sina)": {
+      "year": "c. 1000",
+      "event": "Completion of early studies and beginning of medical career"
+    },
+    "Isaac Todhunter": {
+      "year": "1848",
+      "event": "Cambridge graduation"
+    },
+    "Adam Sedgwick": {
+      "year": "1808",
+      "event": "BA, Cambridge"
+    },
+    "Edward Routh": {
+      "year": "1854",
+      "event": "Cambridge graduation"
+    },
+    "Roger Cotes": {
+      "year": "1702",
+      "event": "BA, Cambridge"
+    },
+    "Robert Smith": {
+      "year": "1711",
+      "event": "BA, Cambridge"
+    },
+    "Erhard Weigel": {
+      "year": "1652",
+      "event": "Doctorate, Leipzig"
+    },
+    "Christiaan Huygens": {
+      "year": "c. 1640s",
+      "event": "University studies"
+    },
+    "Vincenzo Viviani": {
+      "year": "c. 1640",
+      "event": "Studies under Galileo"
+    },
+    "Nicolas Malebranche": {
+      "year": "1664",
+      "event": "Ordination"
+    },
+    "Luca Pacioli": {
+      "year": "c. 1470s",
+      "event": "Early mathematical teaching"
+    },
+    "Domenico Maria Novara da Ferrara": {
+      "year": "c. 1480s",
+      "event": "Early astronomical teaching"
+    },
+    "Johannes Regiomontanus": {
+      "year": "1452",
+      "event": "BA, Vienna"
+    },
+    "Georg von Peuerbach": {
+      "year": "1448",
+      "event": "BA, Vienna"
+    }
+  },
+  "academicDateSources": [
+    "https://www.math.stonybrook.edu/genealogy/ChristianScnhell-Genealogy.pdf",
+    "https://webhomes.maths.ed.ac.uk/~v1ranick/atiyaha.pdf",
+    "https://web.maths.unsw.edu.au/~csg/tree.html",
+    "https://math.bu.edu/people/bob/genealogy.html",
+    "https://davidjosephwatkins.com/lineage/",
+    "https://mathshistory.st-andrews.ac.uk/",
+    "https://ismi.mpiwg-berlin.mpg.de/biography/Chioniades_BEA.htm"
+  ]
 }
