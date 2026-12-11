@@ -4529,8 +4529,8 @@
       "type": "search"
     },
     "François Dubois": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Fran%C3%A7ois%20Dubois",
-      "type": "search"
+      "url": "https://bude.univ-tours.fr/php/search.php?PERSONNAGE_ID=2492&PLACE=SEARCH_PERSO&SESSIONID=visitor_d81cc169f9be9d5b85cad26e77d5&SPLACE=AFF_PERSO",
+      "type": "reference"
     },
     "Frans van Schooten Jr.": {
       "url": "https://en.wikipedia.org/wiki/Frans_van_Schooten",
@@ -4621,8 +4621,8 @@
       "type": "search"
     },
     "Heinrich von Langenstein": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Heinrich%20von%20Langenstein",
-      "type": "search"
+      "url": "https://geschichte.univie.ac.at/de/node/27095",
+      "type": "biography"
     },
     "Henry Bracken": {
       "url": "https://en.wikipedia.org/wiki/Henry_Bracken",
@@ -4861,8 +4861,8 @@
       "type": "biography"
     },
     "Moses Perez": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Moses%20Perez",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/118647911.html",
+      "type": "reference"
     },
     "Nasir al-Din al-Tusi": {
       "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi",
@@ -4949,8 +4949,8 @@
       "type": "biography"
     },
     "Qutb al-Din al-Misri": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Qutb%20al-Din%20al-Misri",
-      "type": "search"
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK621352/?report=printable",
+      "type": "reference"
     },
     "Robert Smith": {
       "url": "https://en.wikipedia.org/w/index.php?search=Robert%20Smith",
@@ -5245,8 +5245,8 @@
       "type": "biography"
     },
     "Leo Outers": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Leo%20Outers",
-      "type": "search"
+      "url": "https://pages.cpsc.ucalgary.ca/~smcosta/acadgen/15th/index.htm",
+      "type": "reference"
     }
   },
   "portraits": {
