@@ -1,7 +1,7 @@
 "use strict";
 (async()=>{
 const $=id=>document.getElementById(id),root="Nikita Nikolaev",ns="http://www.w3.org/2000/svg";
-const data=await fetch("genealogy/data.json?v=20261211b").then(r=>{if(!r.ok)throw Error("Dataset unavailable");return r.json()});
+const data=await fetch("genealogy/data.json?v=20261211c").then(r=>{if(!r.ok)throw Error("Dataset unavailable");return r.json()});
 const V=data.vertices,E=data.edges,parents=new Map(V.map(v=>[v,[]])),children=new Map(V.map(v=>[v,[]]));
 for(const e of E){parents.get(e.student).push(e.mentor);children.get(e.mentor).push(e.student)}
 function reach(start,adj){const s=new Set(),q=[start];while(q.length){const v=q.pop();if(s.has(v))continue;s.add(v);q.push(...(adj.get(v)||[]))}return s}
