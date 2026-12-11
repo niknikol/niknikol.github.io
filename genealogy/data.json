@@ -4365,12 +4365,12 @@
   ],
   "biographies": {
     "Abu Abdallah al-Natili": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Abu%20Abdallah%20al-Natili",
-      "type": "search"
+      "url": "https://www.islam.museum/en/person/abu-abdallah-al-natili/",
+      "type": "biography"
     },
     "Abu Sahl al-Masihi": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Abu%20Sahl%20al-Masihi",
-      "type": "search"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29372642/",
+      "type": "biography"
     },
     "Adam Sedgwick": {
       "url": "https://en.wikipedia.org/wiki/Adam_Sedgwick",
@@ -4381,8 +4381,8 @@
       "type": "search"
     },
     "Alexander Hegius": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Alexander%20Hegius",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Alexander_Hegius",
+      "type": "biography"
     },
     "Andrew Russell Forsyth": {
       "url": "https://en.wikipedia.org/wiki/Andrew_Russell_Forsyth",
@@ -4397,16 +4397,16 @@
       "type": "search"
     },
     "Arnold Senguerd": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Arnold%20Senguerd",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Arnoldus_Senguerdius",
+      "type": "biography"
     },
     "Arthur Cayley": {
       "url": "https://en.wikipedia.org/wiki/Arthur_Cayley",
       "type": "biography"
     },
     "Athir al-Din al-Abhari": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Athir%20al-Din%20al-Abhari",
-      "type": "search"
+      "url": "https://www.islam.museum/en/person/al-abhari-athir-al-din/",
+      "type": "biography"
     },
     "Avicenna (Ibn Sina)": {
       "url": "https://en.wikipedia.org/wiki/Avicenna",
@@ -4433,8 +4433,8 @@
       "type": "search"
     },
     "Benjamin Pulleyn": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Benjamin%20Pulleyn",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Pulleyn",
+      "type": "biography"
     },
     "Bonifazius Erasmi": {
       "url": "https://de.wikipedia.org/wiki/Bonifacius_Erasmi_de_Rode",
@@ -4449,8 +4449,8 @@
       "type": "biography"
     },
     "Christoph Meurer": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Christoph%20Meurer",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/pnd124555268.html",
+      "type": "reference"
     },
     "Cristoforo Landino": {
       "url": "https://en.wikipedia.org/w/index.php?search=Cristoforo%20Landino",
@@ -4461,16 +4461,16 @@
       "type": "search"
     },
     "Demetrios Kydones": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Demetrios%20Kydones",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Demetrios_Kydones",
+      "type": "biography"
     },
     "Desiderius Erasmus": {
       "url": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
       "type": "biography"
     },
     "Domenico Maria Novara da Ferrara": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Domenico%20Maria%20Novara%20da%20Ferrara",
-      "type": "search"
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/domenico-maria-novara/",
+      "type": "biography"
     },
     "Duncan Liddel": {
       "url": "https://en.wikipedia.org/w/index.php?search=Duncan%20Liddel",
@@ -4493,12 +4493,12 @@
       "type": "biography"
     },
     "Elissaeus Judaeus": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Elissaeus%20Judaeus",
-      "type": "search"
+      "url": "https://www.persee.fr/doc/metis_1105-2201_1987_num_2_1_887?pageId=T1_142",
+      "type": "reference"
     },
     "Emmanuel Stupanus": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Emmanuel%20Stupanus",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Emmanuel_Stupanus",
+      "type": "biography"
     },
     "Erasmus Reinhold": {
       "url": "https://en.wikipedia.org/wiki/Erasmus_Reinhold",
@@ -4513,16 +4513,16 @@
       "type": "biography"
     },
     "Fakhr al-Din al-Razi": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Fakhr%20al-Din%20al-Razi",
-      "type": "search"
+      "url": "https://plato.stanford.edu/entries/al-din-al-razi/",
+      "type": "biography"
     },
     "Felix Platter": {
       "url": "https://en.wikipedia.org/w/index.php?search=Felix%20Platter",
       "type": "search"
     },
     "Florens Radewyns": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Florens%20Radewyns",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Florens_Radewyns",
+      "type": "biography"
     },
     "Franco Burgersdijk": {
       "url": "https://en.wikipedia.org/w/index.php?search=Franco%20Burgersdijk",
@@ -4537,8 +4537,8 @@
       "type": "biography"
     },
     "Friedrich Leibniz": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Friedrich%20Leibniz",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Leibniz",
+      "type": "biography"
     },
     "Galileo Galilei": {
       "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
@@ -4549,8 +4549,8 @@
       "type": "search"
     },
     "Geert Groote": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Geert%20Groote",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Geert_Groote",
+      "type": "biography"
     },
     "Georg Joachim Rheticus": {
       "url": "https://en.wikipedia.org/wiki/Georg_Joachim_Rheticus",
@@ -4573,8 +4573,8 @@
       "type": "biography"
     },
     "Georgius Hermonymus": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Georgius%20Hermonymus",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/George_Hermonymus",
+      "type": "biography"
     },
     "Gilbert Jack": {
       "url": "https://en.wikipedia.org/wiki/Gilbert_Jack",
@@ -4589,8 +4589,8 @@
       "type": "biography"
     },
     "Giovanni Conversini": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Giovanni%20Conversini",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Conversini",
+      "type": "biography"
     },
     "Girolamo Aleandro": {
       "url": "https://en.wikipedia.org/w/index.php?search=Girolamo%20Aleandro",
@@ -4625,8 +4625,8 @@
       "type": "search"
     },
     "Henry Bracken": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Henry%20Bracken",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Henry_Bracken",
+      "type": "biography"
     },
     "Herman Boerhaave": {
       "url": "https://en.wikipedia.org/wiki/Herman_Boerhaave",
@@ -4665,8 +4665,8 @@
       "type": "search"
     },
     "Jacob ben Jehiel Loans": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Jacob%20ben%20Jehiel%20Loans",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Jacob_ben_Jehiel_Loans",
+      "type": "biography"
     },
     "Jacob Bernoulli": {
       "url": "https://en.wikipedia.org/wiki/Jacob_Bernoulli",
@@ -4685,8 +4685,8 @@
       "type": "search"
     },
     "Jacques Toussain": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Jacques%20Toussain",
-      "type": "search"
+      "url": "https://fr.wikipedia.org/wiki/Jacques_Toussain",
+      "type": "biography"
     },
     "Jakob Beuerlin": {
       "url": "https://en.wikipedia.org/wiki/Jakob_Beurlin",
@@ -4701,16 +4701,16 @@
       "type": "search"
     },
     "Jan Stampioen Jr.": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Jan%20Stampioen%20Jr.",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Jan_Stampioen",
+      "type": "biography"
     },
     "Jan Standonck": {
       "url": "https://en.wikipedia.org/w/index.php?search=Jan%20Standonck",
       "type": "search"
     },
     "Jan van Campen": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Jan%20van%20Campen",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Johannes_Campensis",
+      "type": "biography"
     },
     "Janus Lascaris": {
       "url": "https://en.wikipedia.org/w/index.php?search=Janus%20Lascaris",
@@ -4721,8 +4721,8 @@
       "type": "search"
     },
     "Jean Tagault": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Jean%20Tagault",
-      "type": "search"
+      "url": "https://fr.wikipedia.org/wiki/Jean_Tagault",
+      "type": "biography"
     },
     "Johann Bauhin": {
       "url": "https://en.wikipedia.org/w/index.php?search=Johann%20Bauhin",
@@ -4749,8 +4749,8 @@
       "type": "search"
     },
     "Johannes Hommel": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Hommel",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Johannes_Hommel",
+      "type": "biography"
     },
     "Johannes Regiomontanus": {
       "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20Regiomontanus",
@@ -4773,16 +4773,16 @@
       "type": "search"
     },
     "Johannes von Gmunden": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Johannes%20von%20Gmunden",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Johannes_von_Gmunden",
+      "type": "biography"
     },
     "John Craig": {
-      "url": "https://en.wikipedia.org/w/index.php?search=John%20Craig",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/John_Craig_(physician)",
+      "type": "biography"
     },
     "John Cranke": {
-      "url": "https://en.wikipedia.org/w/index.php?search=John%20Cranke",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/John_Cranke",
+      "type": "biography"
     },
     "John Dawson": {
       "url": "https://en.wikipedia.org/wiki/John_Dawson",
@@ -4813,8 +4813,8 @@
       "type": "biography"
     },
     "Léonor Caron": {
-      "url": "https://en.wikipedia.org/w/index.php?search=L%C3%A9onor%20Caron",
-      "type": "search"
+      "url": "https://www.wikidata.org/wiki/Q130738466",
+      "type": "reference"
     },
     "Luca Pacioli": {
       "url": "https://en.wikipedia.org/wiki/Luca_Pacioli",
@@ -4825,8 +4825,8 @@
       "type": "biography"
     },
     "Manuel Bryennios": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Manuel%20Bryennios",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Manuel_Bryennios",
+      "type": "biography"
     },
     "Manuel Chrysoloras": {
       "url": "https://en.wikipedia.org/wiki/Manuel_Chrysoloras",
@@ -4845,8 +4845,8 @@
       "type": "biography"
     },
     "Matthaeus Adrianus": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Matthaeus%20Adrianus",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/gnd128428430.html",
+      "type": "reference"
     },
     "Michael Atiyah": {
       "url": "https://en.wikipedia.org/wiki/Michael_Atiyah",
@@ -4857,8 +4857,8 @@
       "type": "biography"
     },
     "Moritz Steinmetz": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Moritz%20Steinmetz",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Moritz_Steinmetz",
+      "type": "biography"
     },
     "Moses Perez": {
       "url": "https://en.wikipedia.org/w/index.php?search=Moses%20Perez",
@@ -4897,48 +4897,48 @@
       "type": "biography"
     },
     "Nikolaus Eglinger": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Nikolaus%20Eglinger",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Nikolaus_Eglinger",
+      "type": "biography"
     },
     "Nilos Kabasilas": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Nilos%20Kabasilas",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/pnd119555840.html",
+      "type": "reference"
     },
     "Omar Khayyam": {
       "url": "https://en.wikipedia.org/wiki/Omar_Khayyam",
       "type": "biography"
     },
     "Ostilio Ricci": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Ostilio%20Ricci",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Ostilio_Ricci",
+      "type": "biography"
     },
     "Oswald Veblen": {
       "url": "https://en.wikipedia.org/wiki/Oswald_Veblen",
       "type": "biography"
     },
     "Paul Wittich": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Paul%20Wittich",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Paul_Wittich",
+      "type": "biography"
     },
     "Peter Werenfels": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Werenfels",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/sfz85092.html",
+      "type": "biography"
     },
     "Petrus Ramus": {
       "url": "https://en.wikipedia.org/wiki/Petrus_Ramus",
       "type": "biography"
     },
     "Petrus Ryff": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Petrus%20Ryff",
-      "type": "search"
+      "url": "https://www.presseforschung.uni-bremen.de/dokuwiki/doku.php?id=ryff_peter",
+      "type": "biography"
     },
     "Philipp Melanchthon": {
       "url": "https://en.wikipedia.org/wiki/Philipp_Melanchthon",
       "type": "biography"
     },
     "Philipp Müller": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Philipp%20M%C3%BCller",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Philipp_M%C3%BCller_(Physiker)",
+      "type": "biography"
     },
     "Pierre Varignon": {
       "url": "https://en.wikipedia.org/wiki/Pierre_Varignon",
@@ -4969,28 +4969,28 @@
       "type": "search"
     },
     "Rutger Rescius": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Rutger%20Rescius",
-      "type": "search"
+      "url": "https://www.deutsche-biographie.de/1037581822.html",
+      "type": "reference"
     },
     "Scipione Fortiguerra": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Scipione%20Fortiguerra",
-      "type": "search"
+      "url": "https://www.treccani.it/enciclopedia/scipione-forteguerri_(Dizionario-Biografico)/",
+      "type": "biography"
     },
     "Sebastian Beck": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Sebastian%20Beck",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Sebastian_Beck",
+      "type": "biography"
     },
     "Shams al-Din al-Bukhari": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Shams%20al-Din%20al-Bukhari",
-      "type": "search"
+      "url": "https://ismi.mpiwg-berlin.mpg.de/index.php/biography/Shams_al-Din_al-Bukhari_BEA.htm",
+      "type": "biography"
     },
     "Sharaf al-Din al-Masudi al-Marwazi": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Sharaf%20al-Din%20al-Masudi%20al-Marwazi",
-      "type": "search"
+      "url": "https://doi.org/10.1163/18778372-04203004",
+      "type": "reference"
     },
     "Sharaf al-Din al-Tusi": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Sharaf%20al-Din%20al-Tusi",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Sharaf_al-Din_al-Tusi",
+      "type": "biography"
     },
     "Siméon Denis Poisson": {
       "url": "https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson",
@@ -5049,12 +5049,12 @@
       "type": "search"
     },
     "Valentin Thau": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Valentin%20Thau",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Valentin_Thau",
+      "type": "biography"
     },
     "Valentine Naibod": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Valentine%20Naibod",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Valentine_Naibod",
+      "type": "biography"
     },
     "Vincenzo Viviani": {
       "url": "https://en.wikipedia.org/wiki/Vincenzo_Viviani",
@@ -5089,8 +5089,8 @@
       "type": "search"
     },
     "Burchard de Volder": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Burchard%20de%20Volder",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Burchard_de_Volder",
+      "type": "biography"
     },
     "Franciscus de le Boë Sylvius": {
       "url": "https://en.wikipedia.org/w/index.php?search=Franciscus%20de%20le%20Bo%C3%AB%20Sylvius",
@@ -5105,8 +5105,8 @@
       "type": "biography"
     },
     "Daniel Berckringer": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Daniel%20Berckringer",
-      "type": "search"
+      "url": "https://de.wikipedia.org/wiki/Daniel_Berckringer",
+      "type": "biography"
     },
     "Adolph Vorstius": {
       "url": "https://en.wikipedia.org/w/index.php?search=Adolph%20Vorstius",
@@ -5189,8 +5189,8 @@
       "type": "search"
     },
     "Bassiano Landi": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Bassiano%20Landi",
-      "type": "search"
+      "url": "https://goethe.klassik-stiftung.de/de/objekt/gnd/119737418/",
+      "type": "reference"
     },
     "Vittore Trincavelli": {
       "url": "https://en.wikipedia.org/w/index.php?search=Vittore%20Trincavelli",
@@ -5201,48 +5201,48 @@
       "type": "search"
     },
     "Giovanni Battista della Monte": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Giovanni%20Battista%20della%20Monte",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Johannes_Baptista_Montanus",
+      "type": "biography"
     },
     "Pietro Pomponazzi": {
       "url": "https://en.wikipedia.org/w/index.php?search=Pietro%20Pomponazzi",
       "type": "search"
     },
     "Ognibene Bonisoli da Lonigo": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Ognibene%20Bonisoli%20da%20Lonigo",
-      "type": "search"
+      "url": "https://it.wikipedia.org/wiki/Ognibene_da_Lonigo",
+      "type": "biography"
     },
     "Pietro Roccabonella": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Pietro%20Roccabonella",
-      "type": "search"
+      "url": "https://archivio.arcadelsanto.org/Tombe/roccabonella-pietro/",
+      "type": "biography"
     },
     "Gemma Frisius": {
       "url": "https://en.wikipedia.org/w/index.php?search=Gemma%20Frisius",
       "type": "search"
     },
     "Nicoletto Vernia": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Nicoletto%20Vernia",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Nicoletto_Vernia",
+      "type": "biography"
     },
     "Gaetano da Thiene": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Gaetano%20da%20Thiene",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Gaetano_da_Thiene_(philosopher)",
+      "type": "biography"
     },
     "Sigismondo Polcastro": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Sigismondo%20Polcastro",
-      "type": "search"
+      "url": "https://it.wikipedia.org/wiki/Sigismondo_Polcastro",
+      "type": "biography"
     },
     "Petrus Curtius": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Petrus%20Curtius",
-      "type": "search"
+      "url": "https://nl.wikipedia.org/wiki/Pieter_de_Corte",
+      "type": "biography"
     },
     "Paolo da Venezia": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Paolo%20da%20Venezia",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Paul_of_Venice",
+      "type": "biography"
     },
     "Maarten van Dorp": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Maarten%20van%20Dorp",
-      "type": "search"
+      "url": "https://nl.wikipedia.org/wiki/Maarten_van_Dorp",
+      "type": "biography"
     },
     "Leo Outers": {
       "url": "https://en.wikipedia.org/w/index.php?search=Leo%20Outers",
@@ -5974,6 +5974,51 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilbertus_Jacchaeus.jpg?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Gilbertus_Jacchaeus.jpg",
       "credit": "Jacob Marci and Justum a Colster, Alma Academia Leidensis, 1614; public domain"
+    },
+    "Arnold Senguerd": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnoldus%20Senguerdius.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Arnoldus%20Senguerdius.jpg",
+      "credit": "Unknown artist, c. 1660; Utrecht University Library; public domain."
+    },
+    "Christoph Meurer": {
+      "url": "https://iiif.wellcomecollection.org/image/V0003997/full/760,/0/default.jpg",
+      "source": "https://wellcomecollection.org/works/ba476rdr",
+      "credit": "J. G. Mentzel, engraving, 1709; Wellcome Collection, V0003997; public domain."
+    },
+    "Daniel Berckringer": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Berckringer.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel%20Berckringer.jpg",
+      "credit": "Unknown artist, c. 1660; Utrecht University Library; public domain."
+    },
+    "Giovanni Battista della Monte": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Baptista%20Montanus.%20Line%20engraving%2C%201565.%20Wellcome%20V0004089.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Johannes%20Baptista%20Montanus.%20Line%20engraving%2C%201565.%20Wellcome%20V0004089.jpg",
+      "credit": "Line engraving, 1565; Wellcome Collection, V0004089; see source for rights."
+    },
+    "Jan Stampioen Jr.": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/XII-3806%20stampioenfrontalg1639portret.gif?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:XII-3806%20stampioenfrontalg1639portret.gif",
+      "credit": "Adrianus Cocquius, 1638; Leiden University Library; public domain."
+    },
+    "Nikolaus Eglinger": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UBH%20Portr%20BS%20Eglinger%20N%201645%201%20(cropped).jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:UBH%20Portr%20BS%20Eglinger%20N%201645%201%20(cropped).jpg",
+      "credit": "Basel University Library, UBH Portr BS Eglinger N 1645, 1; Foto-Hinz SWB; historical portrait, see source for rights."
+    },
+    "Paolo da Venezia": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulus%20Venetus%2C%20PA08262.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Paulus%20Venetus%2C%20PA08262.jpg",
+      "credit": "Cornelius Galle after Jacques Francart, 1636; KU Leuven; posthumous historical engraving."
+    },
+    "Petrus Curtius": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20de%20Corte%20(1562-1567).jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter%20de%20Corte%20(1562-1567).jpg",
+      "credit": "Historical portrait of Pieter de Corte; Wikimedia Commons; see source for attribution and rights."
+    },
+    "Sebastian Beck": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UBH%20Portr%20BS%20Beck%20S%201583%202%20(cropped).jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:UBH%20Portr%20BS%20Beck%20S%201583%202%20(cropped).jpg",
+      "credit": "P. T., 1838, after an earlier painting; Basel University Library, UBH Portr BS Beck S 1583, 2; public domain."
     }
   },
   "academicDates": {
