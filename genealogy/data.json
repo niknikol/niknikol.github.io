@@ -1,6 +1,6 @@
 {
   "root": "Nikita Nikolaev",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Unified academic genealogy based on the Mathematics Genealogy Project chart supplied in June 2023, supplemented by published genealogies and biographical sources. Historical relationships do not necessarily represent formal doctoral supervision.",
   "vertices": [
     "Abu Abdallah al-Natili",
@@ -5005,8 +5005,8 @@
       "type": "search"
     },
     "Stephen Whisson": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Stephen%20Whisson",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Stephen_Whisson",
+      "type": "biography"
     },
     "Theodor Zwinger": {
       "url": "https://en.wikipedia.org/w/index.php?search=Theodor%20Zwinger",
@@ -5037,12 +5037,12 @@
       "type": "search"
     },
     "Thomas Jones": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Jones",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Thomas_Jones_(mathematician)",
+      "type": "biography"
     },
     "Thomas Postlethwaite": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Postlethwaite",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Thomas_Postlethwaite",
+      "type": "biography"
     },
     "Ulrich Zasius": {
       "url": "https://en.wikipedia.org/w/index.php?search=Ulrich%20Zasius",
@@ -5065,8 +5065,8 @@
       "type": "biography"
     },
     "Walter Taylor": {
-      "url": "https://en.wikipedia.org/w/index.php?search=Walter%20Taylor",
-      "type": "search"
+      "url": "https://en.wikipedia.org/wiki/Walter_Taylor_(mathematician)",
+      "type": "biography"
     },
     "Willebrord Snellius": {
       "url": "https://en.wikipedia.org/wiki/Willebrord_Snellius",
@@ -5949,6 +5949,21 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allegorisch_portret_van_Bartholom%C3%A4us_Leonhard_Schwendend%C3%B6rffer%2C_RP-P-1914-1773.jpg?width=160",
       "source": "https://commons.wikimedia.org/wiki/File:Allegorisch_portret_van_Bartholom%C3%A4us_Leonhard_Schwendend%C3%B6rffer%2C_RP-P-1914-1773.jpg",
       "credit": "Historical allegorical portrait print, Rijksmuseum RP-P-1914-1773; see file page for reuse terms"
+    },
+    "Thomas Jones": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Gardner_(1750-1805)_-_Thomas_Jones_(1756%E2%80%931807)%2C_Fellow_and_Tutor_-_TC_Oils_P_99_-_Trinity_College.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Gardner_(1750-1805)_-_Thomas_Jones_(1756%E2%80%931807)%2C_Fellow_and_Tutor_-_TC_Oils_P_99_-_Trinity_College.jpg",
+      "credit": "Daniel Gardner; Trinity College, Cambridge, TC Oils P 99; public domain"
+    },
+    "Thomas Postlethwaite": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Postlethwaite_after_DB_Murphy.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_Postlethwaite_after_DB_Murphy.jpg",
+      "credit": "After Denis Brownell Murphy; Trinity College, Cambridge, TC Oils P 154; public domain"
+    },
+    "Stephen Whisson": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herman_van_der_Myn_(1684-1741)_-_Stephen_Whisson_(d.1783)%2C_Fellow_and_Tutor_-_TC_Oils_P_210_-_Trinity_College.jpg?width=160",
+      "source": "https://commons.wikimedia.org/wiki/File:Herman_van_der_Myn_(1684-1741)_-_Stephen_Whisson_(d.1783)%2C_Fellow_and_Tutor_-_TC_Oils_P_210_-_Trinity_College.jpg",
+      "credit": "Attributed to Herman van der Myn; Trinity College, Cambridge, TC Oils P 210; public domain"
     }
   },
   "academicDates": {
