@@ -1,4 +1,21 @@
 "use strict";
+
+// Open a linked story before loading the interactive family tree.
+function openGenealogyStory() {
+  const article = document.getElementById(location.hash.slice(1));
+  if (article?.matches('.g-story')) article.querySelector('details.story').open = true;
+}
+window.addEventListener('hashchange', openGenealogyStory);
+openGenealogyStory();
+for (const article of document.querySelectorAll('.g-story')) {
+  const story = article.querySelector('details.story');
+  story.addEventListener('toggle', () => {
+    if (!story.open && location.hash === '#' + article.id) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
+  });
+}
+
 (async()=>{
 const $=id=>document.getElementById(id),root="Nikita Nikolaev",ns="http://www.w3.org/2000/svg";
 const data=await fetch("genealogy/data.json?v=20261211f").then(r=>{if(!r.ok)throw Error("Dataset unavailable");return r.json()});
