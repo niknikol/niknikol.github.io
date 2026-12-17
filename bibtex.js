@@ -1,6 +1,11 @@
 // Citations follow the published journal version when one is available.
 // Keys are tied to the publication disclosure IDs, not to their page order.
 const bibliography = {
+  'pub-first-homology-groupoid': {
+    kind: 'misc', key: 'Nikolaev2026FirstHomologyGroupoid',
+    author: 'Nikolaev, Nikita', title: 'The First Homology Groupoid',
+    year: '2026', note: 'Preprint submitted to arXiv', url: 'https://arxiv.org/a/nikolaev_n_1.html'
+  },
   'pub-geometric-convolution': {
     kind: 'misc', key: 'Nikolaev2026GeometricConvolution',
     author: 'Nikolaev, Nikita', title: 'Geometric Convolution Product',
