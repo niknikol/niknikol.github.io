@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="516" viewBox="0 0 960 516" role="img" aria-labelledby="cloud-title cloud-desc">
   <title id="cloud-title">MSC 2020 subject fields</title>
-  <desc id="cloud-desc">MSC fields by weighted frequency. Ordinary differential equations leads with 43. Both classifications in field 30 contribute to its total of 5.</desc>
+  <desc id="cloud-desc">Thirteen MSC fields sized by weighted frequency, led by ordinary differential equations, several complex variables, and algebraic geometry.</desc>
   <defs>
     <linearGradient id="card-blue" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#192B61"/>
@@ -13,18 +13,18 @@
   <text x="46" y="55" fill="#C8D8F2" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">RESEARCH AREAS</text>
   <text x="915" y="55" fill="#B5C7E9" font-family="Arial,Helvetica,sans-serif" text-anchor="end" font-size="12" letter-spacing="1.4">MSC subject fields</text>
   <g font-family="Arial,Helvetica,sans-serif" font-weight="650" text-anchor="middle">
-    <text x="480.0" y="166" fill="#F8FAFF" font-size="53"><title>34 — Ordinary differential equations (weighted 43)</title>34</text>
-    <text x="379" y="234" fill="#C3D6FF" font-size="36"><title>32 — Several complex variables and analytic spaces (weighted 10)</title>Several complex variables</text>
-    <text x="778.0" y="234" fill="#C3D6FF" font-size="35"><title>14 — Algebraic geometry (weighted 9)</title>14</text>
-    <text x="263.0" y="300" fill="#C3D6FF" font-size="29"><title>30 — Functions of a complex variable (weighted 5)</title>30</text>
-    <text x="620" y="300" fill="#C3D6FF" font-size="31"><title>58 — Global analysis, analysis on manifolds (weighted 6)</title>Global analysis</text>
-    <text x="378.8" y="358" fill="#C3D6FF" font-size="26"><title>40 — Sequences, series, summability (weighted 4)</title>Sequences, series &amp; summability</text>
-    <text x="770.7" y="358" fill="#AAC3F2" font-size="23"><title>53 — Differential geometry (weighted 3)</title>53</text>
-    <text x="170" y="415" fill="#AAC3F2" font-size="21"><title>35 — Partial differential equations (weighted 2)</title>35</text>
-    <text x="480" y="415" fill="#AAC3F2" font-size="21"><title>22 — Topological groups, Lie groups (weighted 2)</title>Topological groups, Lie groups</text>
-    <text x="790" y="415" fill="#AAC3F2" font-size="21"><title>01 — History and biography (weighted 2)</title>01</text>
-    <text x="262" y="470" fill="#AAC3F2" font-size="19"><title>44 — Integral transforms, operational calculus (weighted 1)</title>Integral transforms and operational calculus</text>
-    <text x="628" y="470" fill="#AAC3F2" font-size="19"><title>55 — Algebraic topology (weighted 1)</title>Algebraic topology</text>
-    <text x="831" y="470" fill="#AAC3F2" font-size="19"><title>57 — Manifolds and cell complexes (weighted 1)</title>Manifolds</text>
+    <text x="480" y="166" fill="#F8FAFF" font-size="53"><title>34 — Ordinary differential equations (weighted 43)</title>Ordinary differential equations</text>
+    <text x="281" y="234" fill="#DFE9FF" font-size="34"><title>32 — Several complex variables and analytic spaces (weighted 10)</title>Several complex variables</text>
+    <text x="732" y="234" fill="#DFE9FF" font-size="33"><title>14 — Algebraic geometry (weighted 9)</title>Algebraic geometry</text>
+    <text x="279" y="300" fill="#C3D6FF" font-size="29"><title>30 — Functions of a complex variable (weighted 5)</title>Functions of a complex variable</text>
+    <text x="736" y="300" fill="#C3D6FF" font-size="31"><title>58 — Global analysis, analysis on manifolds (weighted 6)</title>Global analysis</text>
+    <text x="293" y="358" fill="#C3D6FF" font-size="26"><title>40 — Sequences, series, summability (weighted 4)</title>Sequences, series &amp; summability</text>
+    <text x="737" y="358" fill="#AAC3F2" font-size="24"><title>53 — Differential geometry (weighted 3)</title>Differential geometry</text>
+    <text x="195" y="415" fill="#AAC3F2" font-size="20"><title>35 — Partial differential equations (weighted 2)</title>Partial differential equations</text>
+    <text x="520" y="415" fill="#AAC3F2" font-size="20"><title>22 — Topological groups, Lie groups (weighted 2)</title>Topological and Lie groups</text>
+    <text x="811" y="415" fill="#AAC3F2" font-size="20"><title>01 — History and biography (weighted 2)</title>History and biography</text>
+    <text x="201" y="470" fill="#AAC3F2" font-size="19"><title>44 — Integral transforms, operational calculus (weighted 1)</title>Integral transforms</text>
+    <text x="480" y="470" fill="#AAC3F2" font-size="19"><title>55 — Algebraic topology (weighted 1)</title>Algebraic topology</text>
+    <text x="765" y="470" fill="#AAC3F2" font-size="19"><title>57 — Manifolds and cell complexes (weighted 1)</title>Manifolds and cell complexes</text>
   </g>
 </svg>
