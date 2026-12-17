@@ -14,42 +14,42 @@ const bibliography = {
   'pub-2610-38972': {
     kind: 'misc', key: 'Nikolaev2026SpectralStructures',
     author: 'Nikolaev, Nikita', title: 'Spectral Structures on Vector Bundles',
-    year: '2026', eprint: '2610.38972', primaryClass: 'math.AG'
+    year: '2026', doi: '10.48550/arXiv.2610.38972', eprint: '2610.38972', primaryClass: 'math.AG'
   },
   'pub-2610-20123': {
     kind: 'misc', key: 'Alameddine2026WKBRiemannHilbert',
     author: 'Alameddine, Mohamad and Marchal, Olivier and Nikolaev, Nikita and Orantin, Nicolas',
     title: 'The WKB Riemann–Hilbert Problem for the Painlevé I System',
-    year: '2026', eprint: '2610.20123', primaryClass: 'math-ph'
+    year: '2026', doi: '10.48550/arXiv.2610.20123', eprint: '2610.20123', primaryClass: 'math-ph'
   },
   'pub-2603-18842': {
     kind: 'misc', key: 'Facciotti2026DecoratedLocalSystems',
     author: 'Facciotti, Benedetta and Mazzocco, Marta and Nikolaev, Nikita',
     title: 'Decorated Local Systems and Character Varieties',
-    year: '2026', eprint: '2603.18842', primaryClass: 'math.AG'
+    year: '2026', doi: '10.48550/arXiv.2603.18842', eprint: '2603.18842', primaryClass: 'math.AG'
   },
   'pub-2503-12290': {
     kind: 'misc', key: 'Alameddine2025Tritronquees',
     author: 'Alameddine, Mohamad and Marchal, Olivier and Nikolaev, Nikita and Orantin, Nicolas',
     title: 'Resurgence of Tritronquées Solutions of the Deformed Painlevé I Equation',
-    year: '2025', eprint: '2503.12290', primaryClass: 'math.DG'
+    year: '2025', doi: '10.48550/arXiv.2503.12290', eprint: '2503.12290', primaryClass: 'math.DG'
   },
   'pub-2410-17224': {
     kind: 'misc', key: 'Nikolaev2024GeometryResurgenceWKB',
     author: 'Nikolaev, Nikita',
     title: 'Geometry and Resurgence of WKB Solutions of Schrödinger Equations',
-    year: '2024', eprint: '2410.17224', primaryClass: 'math.DG'
+    year: '2024', doi: '10.48550/arXiv.2410.17224', eprint: '2410.17224', primaryClass: 'math.DG'
   },
   'pub-2201-04526': {
     kind: 'misc', key: 'Nikolaev2022BorelSummability',
     author: 'Nikolaev, Nikita', title: 'Borel Summability for Nonlinear Differential Systems on Characteristic Domains',
-    year: '2022', note: 'Substantially revised 2026', eprint: '2201.04526', primaryClass: 'math.CA'
+    year: '2022', note: 'Substantially revised 2026', doi: '10.48550/arXiv.2201.04526', eprint: '2201.04526', primaryClass: 'math.CA'
   },
   'pub-1909-04011': {
     kind: 'misc', key: 'Nikolaev2019InvariantFlags',
     author: 'Nikolaev, Nikita',
     title: 'Invariant Flags for Singularly Perturbed Logarithmic Systems of Rank Two',
-    year: '2019', note: 'Substantially revised 2026', eprint: '1909.04011', primaryClass: 'math.CA'
+    year: '2019', note: 'Substantially revised 2026', doi: '10.48550/arXiv.1909.04011', eprint: '1909.04011', primaryClass: 'math.CA'
   },
   'pub-2112-08792': {
     kind: 'article', key: 'Nikolaev2024GevreyImplicitFunction',
@@ -81,14 +81,14 @@ const bibliography = {
     kind: 'misc', key: 'Facciotti2026ChewingGums',
     author: 'Facciotti, Benedetta and Mazzocco, Marta and Nikolaev, Nikita',
     title: 'Chewing Gums, Snakes and Candle Cakes',
-    year: '2026', note: 'Lecture notes', eprint: '2605.12572', primaryClass: 'math.GT'
+    year: '2026', note: 'Lecture notes', doi: '10.48550/arXiv.2605.12572', eprint: '2605.12572', primaryClass: 'math.GT'
   },
   'pub-zbl-1480-01072': {
     kind: 'article', key: 'Matveeva2021YoungMathematicians',
     author: 'Matveeva, Anastasia and Nikolaev, Nikita and Salnikov, Vladimir and Garmendia, Alfonso and Ryvkin, Leonid',
     title: 'Young mathematicians’ column',
     journal: 'European Mathematical Society Magazine', volume: '119', pages: '40--43',
-    year: '2021', doi: '10.4171/MAG-7'
+    year: '2021', doi: '10.4171/mag/7'
   }
 };
 
