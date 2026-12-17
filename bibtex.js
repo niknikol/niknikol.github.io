@@ -9,7 +9,7 @@ const bibliography = {
   'pub-geometric-convolution': {
     kind: 'misc', key: 'Nikolaev2026GeometricConvolution',
     author: 'Nikolaev, Nikita', title: 'Geometric Convolution Product',
-    year: '2026', eprint: '2612.07845', primaryClass: 'math.DG'
+    year: '2026', doi: '10.48550/arXiv.2612.07845', eprint: '2612.07845', primaryClass: 'math.DG'
   },
   'pub-2610-38972': {
     kind: 'misc', key: 'Nikolaev2026SpectralStructures',
