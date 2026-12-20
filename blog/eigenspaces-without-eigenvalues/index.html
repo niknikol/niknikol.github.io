@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Eigenspaces Without Eigenvalues — Nikita Nikolaev</title><meta name="description" content="On spectral geometry without a distinguished operator."><link rel="canonical" href="https://niknikol.github.io/blog/eigenspaces-without-eigenvalues/index.html"><link rel="alternate" type="application/rss+xml" title="Analytic Continuations" href="/blog/rss.xml"><link rel="alternate" type="application/atom+xml" title="Analytic Continuations" href="/blog/atom.xml"><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/blog/blog.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]'],['$$','$$']],tags:'ams',packages:{'[+]':['ams']}},svg:{fontCache:'global'}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script></head><body><main class="concept hybrid"><div class="d-top"><div class="d-container"><header class="d-header">
+          <a class="d-wordmark" href="/index.html">Nikita Nikolaev</a>
+          <nav aria-label="Main navigation">
+            <a href="/index.html">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/publications.html">Publications</a>
+            <a href="/talks.html">Talks &amp; Lectures</a>
+            <a href="/activities.html">Activities</a>
+            <a href="/genealogy.html">Genealogy</a>
+          
+            <a href="/blog.html" aria-current="page">Blog</a>
+          </nav>
+        </header><section class="d-page-hero blog-hero"><p class="d-overline"><a href="/blog.html">ANALYTIC CONTINUATIONS</a> / ARTICLE</p><h1>Eigenspaces Without Eigenvalues</h1><div class="blog-meta"><time datetime="2026-12-20">20 December 2026</time> · Mathematical audience · 9 min read</div><p class="blog-tags">Mathematics · Research Notes · Spectral Geometry</p><p class="blog-subtitle">On spectral geometry without a distinguished operator.</p></section></div></div><div class="d-container blog-article-wrap"><article class="blog-prose"><p>One of the interesting things about mathematics is that an apparently innocuous operation of forgetting some piece of information can reveal an entire layer of mathematical structure that was previously hidden from view.</p>
+<p>I would like to illustrate this with a construction from my recent paper, <a href="https://arxiv.org/abs/2610.38972"><em>Spectral Structures on Vector Bundles</em></a>, which begins with a simple observation in linear algebra and leads to a rather rich geometric theory.</p>
+<h2>Forgetting the eigenvalues</h2>
+<p>Let \(\mathsf E\) be an \(n\)-dimensional complex vector space, and let \(T\) be an endomorphism of \(\mathsf E\) with distinct eigenvalues. As we learn in linear algebra, \(T\) determines a decomposition of \(\mathsf E\) into one-dimensional eigenspaces:</p>
+\[\mathsf E=\mathsf L_1\oplus\cdots\oplus\mathsf L_n.\]
+<p>Now imagine forgetting the eigenvalues of \(T\), whilst retaining its eigenspaces. In other words, forget the particular endomorphism but remember the decomposition that it produces.</p>
+<p>There is a convenient algebraic way to do this. Consider the subalgebra</p>
+\[\mathsf A=\mathbb C[T]\subseteq\mathsf{End}(\mathsf E)\]
+<p>consisting of all polynomial expressions in \(T\). Because the eigenvalues are distinct, this is precisely the algebra of all endomorphisms acting diagonally with respect to the decomposition above.</p>
+<p>If we replace the eigenvalues of \(T\) by any other collection of distinct complex numbers, we obtain a different endomorphism \(T'\), but the same algebra:</p>
+\[\mathbb C[T]=\mathbb C[T'].\]
+<p>Thus, it is the algebra \(\mathsf A\) that encodes the decomposition independently of the choice of eigenvalues.</p>
+<figure><img src="/blog/eigenspaces-without-eigenvalues/eigenlines.svg" alt="Three schematic diagrams of the same pair of lines, with two different pairs of eigenvalues and then no eigenvalues." loading="lazy" width="680" height="220"><figcaption>Figure 1. Different endomorphisms with distinct eigenvalues can determine exactly the same spectral decomposition.</figcaption></figure>
+<p>This suggests that, instead of studying a particular endomorphism, we might study the algebra itself and its action on the vector space.</p>
+<h2>Beyond eigenspace decompositions</h2>
+<p>There is considerably more to this observation than one might initially expect.</p>
+<p>The algebra \(\mathsf A\) above has two important properties: it is a commutative unital algebra of dimension \(n\), and its action on \(\mathsf E\) makes \(\mathsf E\) into a free module of rank one over \(\mathsf A\).</p>
+<p>The latter condition means that, although \(\mathsf E\) is \(n\)-dimensional as a complex vector space, it has a basis consisting of a single element when regarded as a module over \(\mathsf A\).</p>
+<p>These two properties constitute the definition of what I call a <em>linear spectral structure</em> (Definition 1.1 in the paper).</p>
+<p>The definition accommodates ordinary eigenspace decompositions, but it also accommodates Jordan blocks and, more interestingly, structures that cannot be obtained from any endomorphism whatsoever.</p>
+<p>For example, consider the three-dimensional commutative algebra (Example 1.4)</p>
+\[\mathsf A=\mathbb C[x,y]/(x^2,xy,y^2).\]
+<p>We can take \(\mathsf E\) to be the underlying vector space of \(\mathsf A\), with \(\mathsf A\) acting on itself by multiplication.</p>
+<p>Every element of \(\mathsf A\) has the form \(a=c+ux+vy\). But</p>
+\[(a-c)^2=0.\]
+<p>Consequently, every polynomial in \(a\) is a linear combination of \(1\) and \(a-c\). The algebra generated by any single element therefore has dimension at most two.</p>
+<p>The algebra \(\mathsf A\), however, has dimension three.</p>
+<p>So here we have a perfectly well-defined spectral structure that cannot be generated by any single endomorphism of \(\mathsf E\).</p>
+<p>We have not merely found a way of forgetting the eigenvalues of an endomorphism. We have arrived at a more general notion of spectral structure in which there need not have been an endomorphism to begin with.</p>
+<h2>When eigenspaces begin to move</h2>
+<p>Let us now make the transition from linear algebra to geometry.</p>
+<p>Instead of a single complex vector space \(\mathsf E\), consider a holomorphic vector bundle \(\mathcal E\) over a compact Riemann surface \(\mathsf X\). Informally, we now have a complex vector space attached to every point of a surface, with these vector spaces varying holomorphically.</p>
+<p>Suppose we have local decompositions of these vector spaces into lines, and suppose that the decompositions are compatible as we move around the surface.</p>
+<p>Something interesting can happen when we follow the individual lines around a closed path: upon returning to our starting point, the lines may have been permuted.</p>
+<p>This is a phenomenon known as monodromy.</p>
+<figure><img src="/blog/eigenspaces-without-eigenvalues/monodromy.svg" alt="A loop about zero in the z-plane lifts under z=w squared to two semicircular paths in the w-plane exchanging the two square roots." loading="lazy" width="680" height="220"><figcaption>Figure 2. The local double cover \(z=w^2\) illustrates how following a loop around a branch value exchanges the sheets.</figcaption></figure>
+<p>There is a natural geometric way to organise this information. Rather than trying to label the lines consistently throughout \(\mathsf X\), we introduce a covering surface</p>
+\[\pi:\mathsf Y\longrightarrow\mathsf X\]
+<p>whose sheets keep track of the individual lines.</p>
+<p>On the covering surface \(\mathsf Y\), what appeared downstairs as a collection of locally defined lines becomes a single line bundle \(\mathcal L\).</p>
+<p>The original vector bundle can then be recovered by pushing this line bundle down to \(\mathsf X\):</p>
+\[\mathcal E\simeq\pi_*\mathcal L.\]
+<p>Away from branch points, the meaning of this formula is quite concrete. If the points of \(\mathsf Y\) above \(x\in\mathsf X\) are \(y_1,\ldots,y_n\), then the fibre of \(\mathcal E\) at \(x\) decomposes as</p>
+\[\mathcal E(x)\cong\mathcal L(y_1)\oplus\cdots\oplus\mathcal L(y_n).\]
+<figure><img src="/blog/eigenspaces-without-eigenvalues/pushforward.svg" alt="Two local sheets of Y carrying line fibres which push forward to a two-dimensional fibre on X." loading="lazy" width="680" height="220"><figcaption>Figure 3. Over an unramified point, the rank-two fibre downstairs is the direct sum of the two rank-one fibres upstairs.</figcaption></figure>
+<p>This is a geometric incarnation of the original eigenspace decomposition.</p>
+<p>The beauty of this picture is that the covering surface can also have branch points. Near such points, several sheets come together, and the corresponding spectral algebra records infinitesimal information analogous to that encoded by Jordan blocks in linear algebra.</p>
+<h2>Spectral structures and their geometric realisations</h2>
+<p>The precise formulation of these ideas involves a commutative unital \(\mathcal O_{\mathsf X}\)-algebra \(\mathcal A\), locally free of rank \(n\), equipped with an action</p>
+\[\rho:\mathcal A\longrightarrow\mathcal{E}nd(\mathcal E)\]
+<p>that makes \(\mathcal E\) a locally free module of rank one over \(\mathcal A\).</p>
+<p>This is what I call a <em>spectral structure</em> on the vector bundle \(\mathcal E\) (Definition 1.3).</p>
+<p>The algebraic and geometric pictures turn out to be equivalent. The algebra \(\mathcal A\) determines a finite flat covering space</p>
+\[\pi:\mathsf Y:=\mathsf{Spec}_{\mathsf X}(\mathcal A)\longrightarrow\mathsf X,\]
+<p>and the rank-one module structure on \(\mathcal E\) determines a line bundle \(\mathcal L\) on \(\mathsf Y\), together with an identification \(\iota:\pi_*\mathcal L\xrightarrow{\sim}\mathcal E\) of its pushforward with the original vector bundle.</p>
+<p>Conversely, given a finite flat cover \(\pi:\mathsf Y\to\mathsf X\) and a line bundle \(\mathcal L\) on \(\mathsf Y\), the algebra of holomorphic functions upstairs acts naturally on sections of \(\mathcal L\) by multiplication. Pushing everything down to \(\mathsf X\) gives a spectral structure on \(\pi_*\mathcal L\), with spectral algebra \(\mathcal A=\pi_*\mathcal O_{\mathsf Y}\).</p>
+<p>In this generality, the covering space \(\mathsf Y\) need not even be smooth or reduced.</p>
+<p>This is one manifestation of a recurring theme in my research: <em>abelianisation</em>, the process of replacing higher-rank geometric objects by rank-one objects on an auxiliary geometric space.</p>
+<p>Indeed, the original motivation for this project came from my earlier work on the <a href="https://arxiv.org/abs/1902.03384">abelianisation of meromorphic connections</a>. There, one encounters local decompositions of vector bundles playing the role of eigenspaces, but without any distinguished endomorphism producing them.</p>
+<h2>Spectral geometry without Higgs fields</h2>
+<p>For mathematicians familiar with Higgs bundles, much of the geometric picture above will look familiar.</p>
+<p>The classical spectral correspondence associates a spectral curve and spectral data to a Higgs bundle. In particular, a regular Higgs field determines a spectral structure in the sense described above.</p>
+<p>But there is a subtle distinction.</p>
+<p>A regular twisted Higgs field supplies not only a spectral cover but also a closed embedding of that cover into the total space of a line bundle over \(\mathsf X\). Algebraically, it supplies a global twisted generator of the spectral algebra (Proposition 4.2).</p>
+<p>A spectral structure, on the other hand, requires no such generator and no such embedding.</p>
+<p>This distinction is not merely formal.</p>
+<p>Consider, for example, the degree-three cover of the Riemann sphere by itself (Example 4.3; compare Boulter and Rayan's <a href="https://arxiv.org/abs/2507.02127"><em>Spectral coverings without embeddings</em></a>, §3),</p>
+\[\pi:\mathbb P^1\longrightarrow\mathbb P^1,\qquad z\longmapsto z^3.\]
+<p>Its source is perfectly smooth, and its total ramification degree is four. Take \(\mathcal E:=\mathcal A=\pi_*\mathcal O_{\mathsf Y}\), equipped with its natural multiplication action.</p>
+<p>Suppose that this spectral structure could be induced by a regular \(\Lambda\)-twisted Higgs field. The spectral algebra would then have the form</p>
+\[\mathcal A\cong\mathcal O_{\mathsf X}\oplus\Lambda^{-1}\oplus\Lambda^{-2}.\]
+<p>Comparing degrees with the ramification degree of the cover gives</p>
+\[4=6\deg\Lambda.\]
+<p>But the degree of a line bundle must be an integer. This is impossible.</p>
+<p>Thus, although the cover admits local descriptions by regular endomorphisms, there is no global regular twisted Higgs field inducing its spectral structure, regardless of the choice of twisting line bundle.</p>
+<p>In fact, one of the results of the paper (Proposition 4.4) establishes that <strong>every vector bundle of rank at least three admits smooth, connected, simply branched spectral structures that cannot be induced by any regular twisted Higgs field.</strong></p>
+<p>Spectral geometry is therefore genuinely more general than the spectral geometry arising from Higgs bundles.</p>
+<h2>How abundant are spectral structures?</h2>
+<p>One of the central questions is how many spectral structures a given vector bundle admits.</p>
+<p>The existence of presentations of vector bundles as direct images of line bundles has important antecedents, notably in the work of Hirschowitz and Narasimhan. In the paper, I establish that every holomorphic vector bundle on a compact Riemann surface admits a spectral realisation with a smooth, connected, simply branched covering curve. I give two quite different proofs, one using Higgs bundles and another using a beautiful projective-geometric construction suggested by Anand Patel.</p>
+<p>But the principal aim of the paper is to develop a moduli theory of spectral structures themselves.</p>
+<p>There are two natural ways of forgetting information from a spectral structure: we can forget the spectral structure and retain the underlying vector bundle, or we can forget the spectral line bundle and retain the spectral cover.</p>
+<figure><img src="/blog/eigenspaces-without-eigenvalues/forgetful.svg" alt="Spectral structures with arrows to finite covers and vector bundles." loading="lazy" width="680" height="220"><figcaption>Figure 4. Spectral structures interpolate between the geometry of finite covers and the geometry of vector bundles.</figcaption></figure>
+<p>From the point of view of the second operation, the moduli stack of spectral structures is the relative Picard stack of the universal covering curve.</p>
+<p>From the point of view of the first, the paper identifies a distinguished class of spectral structures, which I call <em>clean spectral structures</em>, for which the forgetful morphism to the moduli stack of vector bundles is smooth and surjective.</p>
+<p>One consequence is that spectral presentations exist not merely for individual vector bundles, but locally for entire holomorphic families of them. The presentations can be deformed alongside the bundles they describe.</p>
+<h2>A change of perspective</h2>
+<p>What I find particularly appealing about spectral structures is the reversal of perspective that they invite.</p>
+<p>Ordinarily, we begin with an operator and extract its spectral geometry. Here, we take the spectral geometry itself as the fundamental object and subsequently ask whether it can be realised by an operator of a particular kind.</p>
+<p>The answer, rather remarkably, is not always affirmative.</p>
+<p>An operation as elementary as forgetting the eigenvalues of a matrix thus leads to a geometric theory in its own right.</p>
+<h2>Further reading</h2>
+<ul><li>A. Hirschowitz and M. S. Narasimhan, <em>Vector bundles as direct images of line bundles</em>, Proc. Indian Acad. Sci. Math. Sci. 104 (1994), 191–200.</li><li>A. Beauville, M. S. Narasimhan, and S. Ramanan, <em>Spectral curves and the generalised theta divisor</em>, J. Reine Angew. Math. 398 (1989), 169–179.</li><li>R. Donagi and D. Gaitsgory, <em>The gerbe of Higgs bundles</em>, Transform. Groups 7 (2002), 109–153.</li></ul><section aria-label="References"><h2>References</h2><ol><li><a href="https://arxiv.org/abs/2610.38972v2">N. Nikolaev, Spectral Structures on Vector Bundles (2026), arXiv:2610.38972v2.</a></li><li><a href="https://arxiv.org/abs/1902.03384">N. Nikolaev, Abelianisation of Logarithmic sl₂-Connections, Selecta Mathematica 27 (2021), Paper 78.</a></li><li><a href="https://arxiv.org/abs/2507.02127">E. Boulter and S. Rayan, Spectral coverings without embeddings (2025).</a></li></ol></section><p><a href="/blog.html">← All articles</a></p></article></div><footer class="d-footer"><div class="d-container"><span>© Nikita Nikolaev</span><span><a href="/blog/rss.xml">RSS</a> · <a href="/blog/atom.xml">Atom</a></span></div></footer></main></body></html>
