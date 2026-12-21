@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>From Paths to Chains: The First Homology Groupoid — Nikita Nikolaev</title><meta name="description" content="Why the endpoints of integration deserve to be part of the geometry."><link rel="canonical" href="https://niknikol.github.io/blog/from-paths-to-chains/index.html"><link rel="alternate" type="application/rss+xml" title="Analytic Continuations" href="/blog/rss.xml"><link rel="alternate" type="application/atom+xml" title="Analytic Continuations" href="/blog/atom.xml"><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/blog/blog.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]'],['$$','$$']],tags:'ams',packages:{'[+]':['ams']}},svg:{fontCache:'global'}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script></head><body><main class="concept hybrid"><div class="d-top"><div class="d-container"><header class="d-header">
+          <a class="d-wordmark" href="/index.html">Nikita Nikolaev</a>
+          <nav aria-label="Main navigation">
+            <a href="/index.html">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/publications.html">Publications</a>
+            <a href="/talks.html">Talks &amp; Lectures</a>
+            <a href="/activities.html">Activities</a>
+            <a href="/genealogy.html">Genealogy</a>
+          
+            <a href="/blog.html" aria-current="page">Blog</a>
+          </nav>
+        </header><section class="d-page-hero blog-hero"><p class="d-overline"><a href="/blog.html">ANALYTIC CONTINUATIONS</a> / ARTICLE</p><h1>From Paths to Chains: The First Homology Groupoid</h1><div class="blog-meta"><time datetime="2026-12-21">21 December 2026</time> · Mathematical audience · 8 min read</div><p class="blog-tags">Mathematics · Research Notes</p><p class="blog-subtitle">Why the endpoints of integration deserve to be part of the geometry.</p></section></div></div><div class="d-container blog-article-wrap"><article class="blog-prose"><p>The fundamental group and the first homology group are amongst the most familiar invariants in algebraic topology. Their relationship is classical: for a path-connected space, the first homology group is canonically the abelianisation of the fundamental group.</p>
+<p>There is also a groupoid version of the fundamental group, which has the advantage of treating all points of a space on an equal footing, without requiring a choice of basepoint.</p>
+<p>But what about a groupoid version of the first homology group? And, more importantly, what would we gain from considering such an object?</p>
+<p>These are the questions behind my new paper, <a href="https://arxiv.org/abs/2612.30537"><em>The First Homology Groupoid</em></a>, which appeared on the arXiv today.</p>
+<h2>What periods do not tell us</h2>
+<p>Let us begin with a rather elementary example.</p>
+<p>Consider the following two holomorphic one-forms on the punctured complex plane \(\mathbb C^\times\):</p>
+\[\omega=\frac{dz}{z}\qquad\text{and}\qquad\omega'=\frac{dz}{z}+dz.\]
+<p>Integrating either of these forms around a positively oriented loop going once around the origin gives the same answer:</p>
+\[\oint_\gamma\omega=\oint_\gamma\omega'=2\pi i.\]
+<p>In fact, the two forms have exactly the same integrals along all closed contours. From the perspective of their period homomorphisms</p>
+\[\mathsf H_1(\mathbb C^\times;\mathbb Z)\longrightarrow\mathbb C,\]
+<p>they are indistinguishable.</p>
+<p>Yet they are certainly different one-forms.</p>
+<p>The problem, of course, is that integration along closed contours cannot detect exact one-forms. If we allow our integration contours to have distinct endpoints \(x_1\) and \(x_2\), then the difference becomes immediately apparent:</p>
+\[\int_\gamma\omega'-\int_\gamma\omega=x_2-x_1.\]
+<p>More generally, replacing a closed one-form \(\omega\) by \(\omega+df\) leaves its periods unchanged, but changes its integrals between two points by \(f(x_2)-f(x_1)\).</p>
+<p>This suggests that there is useful geometric information to be gained by incorporating the endpoints of integration into the homological picture.</p>
+<h2>From loops to paths, and from paths to chains</h2>
+<p>Recall that the fundamental groupoid</p>
+\[\Pi_1(\mathsf X)\rightrightarrows\mathsf X\]
+<p>of a topological space \(\mathsf X\) has the points of \(\mathsf X\) as its objects and homotopy classes of paths with prescribed endpoints as its arrows. Composition is given by concatenation of paths.</p>
+<p>To construct a homological counterpart, we replace paths by singular one-chains.</p>
+<p>A singular one-chain is a finite formal integer linear combination of paths. Unlike an individual path, a chain can have several pieces, can contain closed contours, and can be added to or subtracted from another chain.</p>
+<p>Given two points \(x_1,x_2\in\mathsf X\), we consider all singular one-chains \(c\) whose boundary is</p>
+\[\partial c=[x_2]-[x_1].\]
+<p>We then identify two such chains whenever their difference is the boundary of a singular two-chain.</p>
+<p>The resulting equivalence classes constitute the set</p>
+\[\mathsf H_1(\mathsf X)(x_1,x_2).\]
+<p>Taking these sets for all pairs of points produces the <em>first homology groupoid</em></p>
+\[\mathsf H_1(\mathsf X)\rightrightarrows\mathsf X.\]
+<p>One particularly pleasant feature of this construction is the simplicity of its composition law. Suppose we have arrows</p>
+\[x_1\xrightarrow{[c_1]}x_2\xrightarrow{[c_2]}x_3.\]
+<p>Their composition is just addition:</p>
+\[[c_2]\circ[c_1]=[c_1+c_2].\]
+<figure><img src="/blog/from-paths-to-chains/chain-composition.svg" alt="Two composable paths and an alternative second path bounding a shaded region with the first." loading="lazy" width="680" height="260"><figcaption>Figure 1. Composition by addition, with different representatives of the same chain class differing by a boundary.</figcaption></figure>
+<p>The inverse of an arrow is obtained by changing the sign of its chain, and the identity arrow at any point is represented by the zero chain with that point as both endpoints.</p>
+<p>In this sense, the algebra of chains is built directly into the groupoid structure.</p>
+<h2>A loop that cannot be reached</h2>
+<p>At first sight, one might expect the first homology groupoid to be nothing more than the abelianisation of the fundamental groupoid.</p>
+<p>For path-connected spaces, this is indeed the case:</p>
+\[\mathsf H_1(\mathsf X)\cong\Pi_1(\mathsf X)^{\mathrm{ab}}.\]
+<p>But something rather surprising happens when the space is disconnected.</p>
+<p>Consider a space consisting of a circle and an isolated point \(p\):</p>
+\[\mathsf X=\mathbb{S}^1\sqcup\{p\}.\]
+<figure><img src="/blog/from-paths-to-chains/disconnected.svg" alt="A circle carrying a nontrivial cycle c, disjoint from the isolated point p." loading="lazy" width="680" height="260"><figcaption>Figure 2. Although the circle \(\mathbb{S}^1\) is inaccessible from the isolated point, its fundamental cycle represents a nontrivial isotropy arrow there.</figcaption></figure>
+<p>Every path starting at \(p\) is constant. Consequently, the fundamental groupoid has no nontrivial arrows from \(p\) to itself.</p>
+<p>What about the first homology groupoid?</p>
+<p>Let \(c\) be a chain representing one circuit around the circle. Its boundary is zero, so in particular</p>
+\[\partial c=0=[p]-[p].\]
+<p>Therefore, \(c\) qualifies as a chain from \(p\) to itself, even though its entire support lies in a different connected component.</p>
+<p>The isotropy group of the first homology groupoid at \(p\) is thus isomorphic to \(\mathbb Z\), whilst the isotropy group of the fundamental groupoid at \(p\) is trivial.</p>
+<p>This is perhaps the most curious elementary feature of the construction. The first homology groupoid at a point can detect homological information about parts of the space that cannot be reached from that point by any path.</p>
+<p>Indeed, at every point \(x\in\mathsf X\), there is a canonical identification</p>
+\[\mathsf H_1(\mathsf X)(x,x)\cong\mathsf H_1(\mathsf X;\mathbb Z).\]
+<p>Notice that the group on the right is the homology group of the entire space, not merely the component containing \(x\).</p>
+<p>More generally, whenever there exists an arrow between two points, the set of all such arrows is a torsor for this same homology group.</p>
+<h2>The geometry of the logarithm</h2>
+<p>Let us return to the punctured complex plane.</p>
+<p>Given two nonzero complex numbers \(x_1\) and \(x_2\), the integral of \(dz/z\) between them is a value of</p>
+\[\log(x_2/x_1).\]
+<p>Which value we obtain depends on the homology class of the integration contour.</p>
+<p>Consequently, we can realise the first homology groupoid of the punctured plane as</p>
+\[\begin{gathered}\mathsf H_1(\mathbb C^\times)\cong\\
+\left\{(x_1,x_2,w)\in(\mathbb C^\times)^2\times\mathbb C\;\middle|\;e^w=x_2/x_1\right\}.\end{gathered}\]
+<p>The composition law is particularly transparent in these coordinates:</p>
+\[\begin{gathered}(x_2,x_3,w_2)\circ(x_1,x_2,w_1)\\=(x_1,x_3,w_1+w_2).\end{gathered}\]
+<p>Fixing \(x_1=1\) recovers the familiar Riemann surface of the logarithm. Allowing the initial point to vary as well produces the entire groupoid.</p>
+<figure><img src="/blog/from-paths-to-chains/logarithm.svg" alt="A helical schematic of the logarithmic covering, showing several lifts of the same nonzero point." loading="lazy" width="680" height="330"><figcaption>Figure 3. A schematic representation of the universal abelian cover of the punctured plane, with logarithmic values differing by multiples of \(2\pi i\) lying above the same point.</figcaption></figure>
+<p>Thus, we can think of the first homology groupoid as providing a simultaneous geometric framework for the different choices of starting point in a multivalued integral.</p>
+<p>This example is representative of a much more general phenomenon. For a differentiable manifold \(\mathsf X\), the paper establishes that the first homology groupoid carries a natural Hausdorff Lie groupoid structure. Its Lie algebroid is canonically the tangent Lie algebroid of \(\mathsf X\).</p>
+<p>For a connected manifold, fixing the source of an arrow recovers its universal abelian cover.</p>
+<p>In particular, when \(\mathsf X\) is a Riemann surface, its first homology groupoid is a complex manifold of dimension two, equipped with a holomorphic composition law.</p>
+<h2>Integration as a function on a geometric space</h2>
+<p>We are now in a position to reinterpret integration.</p>
+<p>Given a closed complex-valued one-form \(\omega\) on a differentiable manifold \(\mathsf X\), define</p>
+\[Z_\omega:\mathsf H_1(\mathsf X)\longrightarrow\mathbb C\]
+<p>by</p>
+\[Z_\omega([c]):=\int_c\omega.\]
+<p>Although integrating a closed one-form between two points is generally multivalued, \(Z_\omega\) is a perfectly ordinary single-valued function on the first homology groupoid.</p>
+<p>Moreover, it is additive with respect to the groupoid composition:</p>
+\[Z_\omega(b\circ a)=Z_\omega(a)+Z_\omega(b).\]
+<p>We can recover the periods of \(\omega\) by restricting this function to the isotropy groups.</p>
+<p>But we can also recover the one-form itself by differentiating \(Z_\omega\) along the source fibres at the identity arrows. More generally, the source and target maps \(s\) and \(t\) satisfy the identity</p>
+\[dZ_\omega=t^*\omega-s^*\omega.\]
+<figure><img src="/blog/from-paths-to-chains/integration.svg" alt="Two arrows from the integration function to periods by restriction and to the differential form by differentiation." loading="lazy" width="680" height="260"><figcaption>Figure 4. For functions arising from integration, restriction to isotropy recovers global periods, whilst differentiation at the identities recovers the local differential form.</figcaption></figure>
+<p>This brings us to one of the principal questions addressed in the paper: which additive functions on the first homology groupoid arise by integrating closed one-forms?</p>
+<p>For connected manifolds, the answer is particularly satisfying. Every differentiable complex-valued additive function on the first homology groupoid arises from a unique closed one-form.</p>
+<p>In other words, integration determines a canonical linear isomorphism</p>
+\[\Omega^1_{\mathrm{cl}}(\mathsf X)\cong Z^1_{\mathrm{diff}}\bigl(\mathsf H_1(\mathsf X)\bigr).\]
+<p>The same correspondence holds in the real analytic and holomorphic categories.</p>
+<p>For disconnected manifolds, the situation is subtler. An additive function can assign different values to the same homology class depending on the component containing the prescribed endpoints. Such a function cannot arise from integration.</p>
+<p>The paper characterises precisely this additional freedom: every differentiable additive function decomposes uniquely into an integration function and a locally constant additive function vanishing on all path classes.</p>
+<h2>What can integration distinguish?</h2>
+<p>There is another natural question one can ask about these functions.</p>
+<p>Suppose two arrows have the same endpoints but represent different chain classes. Can we find a closed one-form whose integrals distinguish them?</p>
+<p>On a Stein manifold, the answer depends precisely on whether their difference is a torsion class.</p>
+<p>Indeed, integration takes values in the additive group of complex numbers, which has no nonzero torsion elements. Consequently, periods necessarily vanish on torsion classes.</p>
+<p>The converse is more interesting: every homology class of infinite order can be detected by integrating a suitable closed holomorphic one-form.</p>
+<p>Yet the first homology groupoid of a Stein manifold is itself Stein. Its global holomorphic functions therefore separate points, even when the more special functions arising from integration do not.</p>
+<p>This distinction illustrates how the complex geometry of the first homology groupoid contains information beyond that which can be accessed by periods alone.</p>
+<h2>Why I became interested in this construction</h2>
+<p>My interest in the first homology groupoid arose whilst working on the <a href="https://arxiv.org/abs/2612.07845"><em>Geometric Convolution Product</em></a>.</p>
+<p>In that work, the integration contours live on varying complex curves, and their endpoints vary as well. It became natural to look for a geometric space parametrising the possible homological integration contours, rather than fixing a contour or a pair of endpoints in advance.</p>
+<p>Related constructions have appeared in the literature, notably in the work of Gaiotto, Moore, and Neitzke on spectral networks. The purpose of my paper is to develop the underlying groupoid systematically as an object of topology, differential geometry, and complex analysis, and to study its relationship with integration.</p>
+<p>What I find particularly appealing about this construction is that it brings together several familiar ideas: homology, covering spaces, multivalued functions, and integration.</p>
+<p>The operation of passing from paths to chains may seem quite modest. But it gives us a geometric object on which integrals become single-valued functions, periods become restrictions of those functions, and the original differential forms can be recovered by differentiation.</p><section aria-label="References"><h2>References</h2><ol><li><a href="https://arxiv.org/abs/2612.30537">N. Nikolaev, The First Homology Groupoid (2026), arXiv:2612.30537.</a></li><li><a href="https://arxiv.org/abs/2612.07845">N. Nikolaev, Geometric Convolution Product (2026), arXiv:2612.07845.</a></li><li><a href="https://arxiv.org/abs/1204.4824">D. Gaiotto, G. W. Moore, and A. Neitzke, Spectral Networks (2013), Appendix B.2.</a></li></ol></section><section><h2>Related articles</h2><ul><li><a href="/blog/eigenspaces-without-eigenvalues/index.html">Eigenspaces Without Eigenvalues</a> — Mathematical audience</li></ul></section><p><a href="/blog.html">← All articles</a></p></article></div><footer class="d-footer"><div class="d-container"><span>© Nikita Nikolaev</span><span><a href="/blog/rss.xml">RSS</a> · <a href="/blog/atom.xml">Atom</a></span></div></footer></main></body></html>
