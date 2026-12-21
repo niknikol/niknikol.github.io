@@ -4,7 +4,7 @@ const bibliography = {
   'pub-first-homology-groupoid': {
     kind: 'misc', key: 'Nikolaev2026FirstHomologyGroupoid',
     author: 'Nikolaev, Nikita', title: 'The First Homology Groupoid',
-    year: '2026', note: 'Preprint submitted to arXiv', url: 'https://arxiv.org/a/nikolaev_n_1.html'
+    year: '2026', doi: '10.48550/arXiv.2612.30537', eprint: '2612.30537', primaryClass: 'math.AT'
   },
   'pub-geometric-convolution': {
     kind: 'misc', key: 'Nikolaev2026GeometricConvolution',
